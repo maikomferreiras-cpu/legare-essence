@@ -1,0 +1,73 @@
+{
+  "_como_usar": "Textos curtos de venda por perfume (id igual ao de catalogo/estoque.json). gancho = frase de impacto; perfil = para quem é; curto = 3 notas para a arte. Produto novo sem entrada aqui usa as 3 primeiras notas da pesquisa e um gancho genérico.",
+  "afeef-lattafa": {
+    "gancho": "O mais sofisticado do estoque",
+    "perfil": "Para quem quer elegância do café da manhã ao jantar",
+    "curto": "pêssego · flores brancas · praliné"
+  },
+  "her-confession-lattafa": {
+    "gancho": "Delicado de perto, inesquecível de longe",
+    "perfil": "Para a mulher que não passa despercebida",
+    "curto": "canela · tuberosa · baunilha"
+  },
+  "tharwah-gold-lattafa-pride": {
+    "gancho": "Luxo dourado em forma de perfume",
+    "perfil": "Para quem ama cheiro de festa e de presente caro",
+    "curto": "flores brancas · lavanda · baunilha"
+  },
+  "club-de-nuit-woman-armaf": {
+    "gancho": "O clássico árabe que nunca sai de moda",
+    "perfil": "Para a mulher marcante, que gosta de rosa com personalidade",
+    "curto": "cítricos · rosa · patchouli"
+  },
+  "club-de-nuit-maleka-armaf": {
+    "gancho": "Só 1 unidade. Depois dela, acabou.",
+    "perfil": "Para quem quer o lançamento árabe mais comentado",
+    "curto": "lichia · íris · praliné"
+  },
+  "atheeri-lattafa": {
+    "gancho": "O queridinho que conquistou as redes",
+    "perfil": "Para quem ama doce elegante, nada enjoativo",
+    "curto": "flor da paixão · orquídea · baunilha"
+  },
+  "musamam-lattafa-pride": {
+    "gancho": "Hipnotizante, cremoso e impossível de esquecer",
+    "perfil": "Para quem quer cheiro de pele limpa e sofisticada",
+    "curto": "coco · ylang-ylang · sândalo"
+  },
+  "yara-lattafa": {
+    "gancho": "O frasco rosa mais famoso dos árabes",
+    "perfil": "Para quem ama doce, fofo e cheiroso o dia inteiro",
+    "curto": "orquídea · tangerina · baunilha"
+  },
+  "durrat-al-aroos-al-wataniah": {
+    "gancho": "Doce quente para as noites de dezembro",
+    "perfil": "Para quem gosta de âmbar, baunilha e presença",
+    "curto": "baunilha · açafrão · fava tonka"
+  },
+  "mayar-lattafa": {
+    "gancho": "Fruta fresca com flor: leve e viciante",
+    "perfil": "Para o calor de GV sem abrir mão do cheiro doce",
+    "curto": "framboesa · lichia · flores brancas"
+  },
+  "9pm-afnan": {
+    "gancho": "Doce, noturno e impossível de ignorar",
+    "perfil": "Para o homem que quer ser lembrado na festa",
+    "curto": "maçã · canela · baunilha"
+  },
+  "yeah-maison-alhambra": {
+    "gancho": "Fresco de verdade para o verão",
+    "perfil": "Para o dia a dia, o trabalho e o calor",
+    "curto": "maçã · gengibre · cedro"
+  },
+  "asad-lattafa": {
+    "gancho": "O leão que lembra Sauvage Elixir",
+    "perfil": "Para o homem de presença forte",
+    "curto": "pimenta · tabaco · baunilha"
+  },
+  "asad-bourbon-lattafa": {
+    "gancho": "O Asad mais gostoso: baunilha bourbon e cacau",
+    "perfil": "Para quem gosta de masculino doce e marcante",
+    "curto": "baunilha bourbon · cacau · noz-moscada"
+  }
+}

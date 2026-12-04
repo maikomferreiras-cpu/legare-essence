@@ -1,0 +1,69 @@
+# Criativos do Instagram · Legare Essence
+
+Artes de venda do estoque final para o @legareessence: reels, posts de feed, carrosséis e stories, mais o calendário com as legendas até 24/12/2026. Nada aqui é publicado sozinho: as peças estão prontas para agendar.
+
+## O que tem aqui
+
+| Pasta / arquivo | Conteúdo |
+|---|---|
+| `reels/` | Reels 1080x1920 em MP4 (sem som: escolha um áudio em alta no Instagram ao postar) + a capa `*-capa.jpg` de cada um |
+| `feed/` | Posts únicos 1080x1350. `feed-produto-*` = um post por perfume de 100ml |
+| `carrosseis/<id>/` | Carrosséis 1080x1350, um JPG por slide (`01.jpg`, `02.jpg`…) na ordem de postagem |
+| `stories/` | Stories 1080x1920. Os de enquete, caixinha e contagem têm um espaço vazio embaixo para o sticker. `story-produto-*` = um por perfume |
+| `calendario.json` | Fonte do calendário: data, hora, peça, legenda, hashtags, CTA e status |
+| `calendario.md` | O mesmo calendário em formato de leitura (gerado a partir do JSON) |
+| `pecas.json` | Receita de cada peça (template, produtos, textos) |
+| `pesquisa-formatos.md` | Pesquisa de formatos virais (fatos com fonte separados de inferências) |
+| `gerador/` | Código que gera tudo |
+
+## Como gerar de novo (ou criar peças novas)
+
+Precisa de Node 18+ e do ffmpeg no PATH (só para os reels).
+
+```powershell
+cd "site/criativos/gerador"
+npm install              # só na primeira vez (instala o playwright-core)
+npx playwright install chromium   # só se o Chromium do Playwright não estiver instalado
+node gerar.mjs           # gera tudo (cerca de 5 a 8 minutos com os reels)
+node gerar.mjs --sem-video        # só as imagens (cerca de 2 minutos)
+node gerar.mjs reel-03 feed-01    # só as peças cujo id contém esses textos
+node calendario.mjs      # refaz o calendario.md e avisa se alguma peça do calendário não existe
+```
+
+Os dados vêm do catálogo do site, então preço, foto e nome estão sempre iguais aos do site:
+
+- `catalogo/estoque.json`: preço, foto e estoque. Produto com `"estoque": 0` some de todas as artes na próxima geração.
+- `catalogo/pesquisa-perfumes.json`: marca, gênero e notas.
+- `catalogo/miniaturas.json`: as miniaturas de 25ml (R$ 79,90).
+- `gerador/textos-produtos.json`: gancho, perfil e as 3 notas que aparecem na arte de cada perfume.
+
+### Quando um perfume vender
+
+1. Atualize `catalogo/estoque.json` (estoque 0) e rode `python catalogo/gerar-catalogo.py` para o site.
+2. Tire o perfume das peças em `pecas.json` que o citam pelo id (reels, carrosséis, enquetes). Os grupos como `@100ml` se ajustam sozinhos.
+3. `node gerar.mjs` e troque no `calendario.json` as publicações dele por outras da reserva.
+
+### Perfume novo
+
+1. Adicione em `catalogo/estoque.json` e `catalogo/pesquisa-perfumes.json` (com a foto em `frontend/public/produtos/`).
+2. Escreva o gancho em `gerador/textos-produtos.json` (opcional).
+3. Rode `node gerar.mjs feed-produto story-produto`: o post e o story dele saem automaticamente.
+
+### Peça nova
+
+Copie uma entrada de `pecas.json` e mude o `id` e os textos. Templates disponíveis:
+
+- Estáticos (`feed`, `story`, slides de `carrossel`): `produto`, `anuncio` (capa/aviso com até 3 fotos em arco), `grade` (2 a 15 produtos ou miniaturas), `cardapio` (lista de preços), `como-comprar`, `interacao` (story com espaço para enquete, caixinha ou contagem).
+- Cenas de `reel`: `gancho` (texto grande nos 2 primeiros segundos), `produto` (foto com zoom lento, nome, notas e preço; aceita `rank` e `topo`), `lista` (preços aparecendo um a um), `escolha` (grade 2x2 numerada, "qual você levaria?"), `pontos` (3 motivos), `final` (logo e WhatsApp).
+
+Referências: id do produto, `mini:<nome-do-arquivo-da-foto>` para miniaturas, ou os grupos `@100ml`, `@femininos`, `@masculinos`, `@minis-arabes`, `@minis-inspiradas` (com fatia: `@minis-arabes[0:12]`). Texto entre `*asteriscos*` fica dourado e `|` quebra a linha.
+
+## Identidade
+
+Creme e bege com dourado e preto, como o feed atual; foto do produto em arco (janela árabe) com borda dourada; títulos em Cormorant Garamond, texto em Montserrat; logo redondo preto com "L" dourado e "ESSENCE" (redesenhado em SVG em `gerador/templates.mjs`). Os reels usam fundo escuro com dourado, como as fotos dos catálogos. As fontes vêm do Google Fonts, então a geração precisa de internet.
+
+## Regras de texto
+
+- Venda só em Governador Valadares: sempre "entrega grátis em GV", nunca "envio para todo o Brasil".
+- "Lembra X" só para as comparações que a pesquisa registrou (Asad e Sauvage Elixir; 9PM e Ultra Male), sempre como comparação e nunca como "cópia".
+- "Última unidade" só quando for verdade (hoje, só a Club de Nuit Maleka).
