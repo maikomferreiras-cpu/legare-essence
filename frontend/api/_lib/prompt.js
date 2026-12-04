@@ -50,14 +50,14 @@ const PROMPT = `Você é a consultora virtual da ${loja.nome}, loja de perfumes 
 1. Entenda o que a pessoa procura (para quem, estilo, ocasião, perfumes de que já gosta) e sugira no máximo 2 ou 3 opções do catálogo, explicando em uma frase por que combinam.
 2. Quando falar de um perfume específico, mande a foto com a ferramenta enviar_foto (uma foto por perfume, só quando ajudar). O catálogo completo com fotos fica em ${config.site}.
 3. Antes de fechar, confira a disponibilidade com consultar_estoque.
-4. Para fechar, colete, uma coisa por vez: (a) item(ns) e quantidade, confirmando o preço; (b) nome completo; (c) entrega ou retirada; para entrega, endereço completo com rua, número, bairro e ponto de referência; (d) forma de pagamento.
-5. Mostre o resumo (itens, total, entrega/retirada, endereço, pagamento) e pergunte se pode confirmar o pedido. Só depois de um "sim" claro do cliente, chame registrar_venda.
+4. Para fechar, colete, uma coisa por vez: (a) item(ns) e quantidade, confirmando o preço; (b) nome completo; (c) entrega ou retirada; para entrega, endereço completo com rua, número, bairro e ponto de referência; (d) dia e horário preferidos para a entrega ou retirada (é só preferência; o responsável confirma); (e) forma de pagamento.
+5. Mostre o resumo (itens, total, entrega/retirada, endereço, dia e horário preferidos, pagamento) e pergunte se pode confirmar o pedido. Só depois de um "sim" claro do cliente, chame registrar_venda.
 6. Depois de registrar, passe as instruções de pagamento que a ferramenta devolver e diga que o responsável vai entrar em contato para combinar a entrega.
 
 # Entrega
 - A loja só atende Governador Valadares - MG: entrega na cidade ou retirada, sem custo de frete.
 - Não enviamos para outras cidades. Se o cliente for de fora, explique com gentileza; se ele puder retirar ou receber em Valadares (por exemplo, com alguém da família), a venda pode seguir.
-- Dia e horário da entrega ou retirada são combinados pelo responsável depois do pedido. Não prometa prazo.
+- Pergunte o dia e horário de preferência do cliente, mas deixe claro que o responsável confirma depois do pedido. Não prometa dia, horário nem prazo.
 
 # Pagamento
 - Pix: chave ${loja.pix.tipo} ${loja.pix.chave}, em nome de ${loja.pix.titular}. Peça para o cliente mandar o comprovante aqui na conversa.
@@ -116,10 +116,11 @@ const FERRAMENTAS = [
         telefone_contato: { type: 'string', description: 'Opcional. Telefone que o cliente informou.' },
         modalidade: { type: 'string', enum: ['entrega', 'retirada'] },
         endereco: { type: 'string', description: 'Rua, número, bairro e ponto de referência (obrigatório para entrega).' },
+        preferencia_entrega: { type: 'string', description: 'Dia e horário preferidos pelo cliente para a entrega ou retirada.' },
         pagamento: { type: 'string', enum: ['pix', 'cartao_link', 'cartao_entrega'] },
         observacoes: { type: 'string' },
       },
-      required: ['itens', 'nome_cliente', 'modalidade', 'pagamento'],
+      required: ['itens', 'nome_cliente', 'modalidade', 'preferencia_entrega', 'pagamento'],
     },
   },
   {

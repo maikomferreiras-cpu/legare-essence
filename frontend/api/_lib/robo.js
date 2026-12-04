@@ -253,6 +253,7 @@ async function registrarVenda(e, ctx) {
     total,
     modalidade: e.modalidade,
     endereco: e.endereco || null,
+    preferencia_entrega: e.preferencia_entrega || null,
     pagamento: e.pagamento,
     observacoes: e.observacoes || null,
     status: 'aguardando pagamento',
@@ -268,6 +269,7 @@ async function registrarVenda(e, ctx) {
       ...venda.itens.map((i) => `• ${i.quantidade}x ${i.nome} (${preco(i.preco)})`),
       `Total: ${preco(total)}`,
       `${e.modalidade === 'entrega' ? `Entrega: ${venda.endereco}` : 'Retirada em Governador Valadares'}`,
+      `Preferência do cliente: ${venda.preferencia_entrega || 'não informada'}`,
       `Pagamento: ${PAG[e.pagamento]}`,
       venda.observacoes && `Obs.: ${venda.observacoes}`,
       '',
@@ -283,7 +285,7 @@ async function registrarVenda(e, ctx) {
     cartao_link: 'O responsável vai enviar o link de pagamento por aqui em breve.',
     cartao_entrega: 'O pagamento é feito no cartão na hora da entrega.',
   }[e.pagamento];
-  return `Pedido #${numero} registrado. Total ${preco(total)}. ${instrucoes} O responsável foi avisado e vai combinar o dia e horário da ${e.modalidade} por aqui.`;
+  return `Pedido #${numero} registrado. Total ${preco(total)}. ${instrucoes} O responsável foi avisado e vai confirmar o dia e horário da ${e.modalidade} por aqui (preferência do cliente: ${e.preferencia_entrega || 'não informada'}).`;
 }
 
 // Mensagem escrita pelo dono no Telegram para um cliente.
