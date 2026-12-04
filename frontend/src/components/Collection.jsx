@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { Search, Package } from 'lucide-react';
 import ProductCard from './ProductCard';
 import ProductDetail from './ProductDetail';
@@ -23,10 +23,20 @@ const Collection = () => {
   const [filtro, setFiltro] = useState('todos');
   const [busca, setBusca] = useState('');
   const [selecionado, setSelecionado] = useState(null);
+  const [estoqueVivo, setEstoqueVivo] = useState({});
+
+  // Quantidades atualizadas pelas vendas do robô (api/estoque); sem resposta, vale o catálogo.
+  useEffect(() => {
+    fetch('/api/estoque')
+      .then((r) => (r.ok ? r.json() : {}))
+      .then((dados) => setEstoqueVivo(dados && typeof dados === 'object' ? dados : {}))
+      .catch(() => {});
+  }, []);
 
   const visiveis = useMemo(() => {
     const termo = normalizar(busca);
     return produtos
+      .map((p) => (p.id in estoqueVivo ? { ...p, estoque: estoqueVivo[p.id] } : p))
       .filter((p) => p.ativo !== false)
       .filter((p) => {
         if (filtro === 'todos') return true;
@@ -55,7 +65,7 @@ const Collection = () => {
           Number(a.tipo === 'miniatura') - Number(b.tipo === 'miniatura') ||
           Number(!!b.destaque) - Number(!!a.destaque)
       );
-  }, [filtro, busca]);
+  }, [filtro, busca, estoqueVivo]);
 
   return (
     <section
@@ -81,8 +91,8 @@ const Collection = () => {
           </h2>
           <div style={{ width: '60px', height: '1px', background: 'var(--gold-primary)', margin: '0 auto 24px' }} />
           <p className="body-large">
-            Fragrâncias marcantes, de longa duração, com pronta entrega em Governador Valadares e
-            envio para todo o Brasil. Toque no perfume para ver as notas.
+            Fragrâncias marcantes, de longa duração, com entrega grátis ou retirada em Governador Valadares.
+            Toque no perfume para ver as notas.
           </p>
         </div>
 

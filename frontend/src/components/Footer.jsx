@@ -8,7 +8,7 @@ const Footer = () => (
       <span>LEGARE</span>
       <small>ESSENCE</small>
     </div>
-    <p className="rodape-frase">Perfumes árabes originais · envio para todo o Brasil</p>
+    <p className="rodape-frase">Perfumes árabes originais · Governador Valadares - MG</p>
     <div className="rodape-contatos">
       <a href={linkWhatsApp('Olá, Legare! Vim pelo catálogo.')} target="_blank" rel="noopener noreferrer">
         <MessageCircle size={16} strokeWidth={1.5} /> {loja.whatsappExibicao}

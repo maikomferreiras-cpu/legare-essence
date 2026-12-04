@@ -10,6 +10,7 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
 SAIDA = BASE.parent / "frontend" / "src" / "data" / "catalogo.js"
+SAIDA_ROBO = BASE.parent / "frontend" / "api" / "_lib" / "catalogo.json"  # lido pelo robô de vendas
 
 GENERO = {"feminino": "feminino", "masculino": "masculino"}  # resto vira compartilhavel
 
@@ -108,7 +109,9 @@ def main():
         + ";\n"
     )
     SAIDA.write_text(js, encoding="utf-8")
-    print(f"{len(produtos)} produtos -> {SAIDA}")
+    SAIDA_ROBO.parent.mkdir(parents=True, exist_ok=True)
+    SAIDA_ROBO.write_text(json.dumps(produtos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"{len(produtos)} produtos -> {SAIDA} e {SAIDA_ROBO}")
 
 
 if __name__ == "__main__":

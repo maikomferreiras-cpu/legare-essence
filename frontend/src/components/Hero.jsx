@@ -10,7 +10,7 @@ const Hero = () => (
     <p className="hero-frase">{loja.frase}</p>
     <p className="hero-texto">
       Perfumes árabes originais e miniaturas 25ml. Toque no perfume, veja as notas e chame no
-      WhatsApp. Entrega em Governador Valadares e envio para todo o Brasil.
+      WhatsApp. Entrega grátis ou retirada em Governador Valadares.
     </p>
     <a href="#collection" className="hero-botao">
       Ver catálogo <ChevronDown size={16} strokeWidth={1.5} />
