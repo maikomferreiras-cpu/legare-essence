@@ -1,0 +1,310 @@
+[
+  {
+    "nome": "Haya",
+    "marca": "Lattafa",
+    "preco": 269.9,
+    "arquivo": "haya.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Her Confession",
+    "marca": "Lattafa",
+    "preco": 359.9,
+    "arquivo": "her-confession.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Fakhar Rose",
+    "marca": "Lattafa",
+    "preco": 249.9,
+    "arquivo": "fakhar-rose.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Mayar Natural Intense",
+    "marca": "Lattafa",
+    "preco": 229.9,
+    "arquivo": "mayar-natural-intense.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Musamam White Intense",
+    "marca": "Lattafa",
+    "preco": 299.9,
+    "arquivo": "musamam-white-intense.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Atheeri",
+    "marca": "Lattafa",
+    "preco": 449.9,
+    "arquivo": "atheeri.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Afeef",
+    "marca": "Lattafa",
+    "preco": 459.9,
+    "arquivo": "afeef.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Sabah Al Ward",
+    "marca": "Alwataniah",
+    "preco": 229.9,
+    "arquivo": "sabah-al-ward.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Bade'E Al Oud Amethyst",
+    "marca": "Lattafa",
+    "preco": 249.9,
+    "arquivo": "bade-e-al-oud-amethyst.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Royal Rouge",
+    "marca": "Orientica",
+    "preco": 599.9,
+    "arquivo": "royal-rouge.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Bareeq Al Dhahab",
+    "marca": "Alwataniah",
+    "preco": 197.9,
+    "arquivo": "bareeq-al-dhahab.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Tharwah Gold",
+    "marca": "Lattafa",
+    "preco": 349.9,
+    "arquivo": "tharwah-gold.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Yara Tous",
+    "marca": "Lattafa",
+    "preco": 229.9,
+    "arquivo": "yara-tous.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Yara",
+    "marca": "Lattafa",
+    "preco": 229.9,
+    "arquivo": "yara.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Yara Moi",
+    "marca": "Lattafa",
+    "preco": 229.9,
+    "arquivo": "yara-moi.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Club De Nuit Woman",
+    "marca": "Armaf",
+    "preco": 299.9,
+    "arquivo": "club-de-nuit-woman.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Amber Noir",
+    "marca": "Orientica Premium",
+    "preco": 569.9,
+    "arquivo": "amber-noir.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Bade'E Al Oud Sublime",
+    "marca": "Lattafa",
+    "preco": 249.9,
+    "arquivo": "bade-e-al-oud-sublime.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Delilah",
+    "marca": "Maison Alhambra",
+    "preco": 249.9,
+    "arquivo": "delilah.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Durrat Al Aroos",
+    "marca": "Alwataniah",
+    "preco": 229.9,
+    "arquivo": "durrat-al-aroos.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Fakhar Gold Extrait",
+    "marca": "Lattafa",
+    "preco": 249.9,
+    "arquivo": "fakhar-gold-extrait.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Khamrah",
+    "marca": "Lattafa",
+    "preco": 249.9,
+    "arquivo": "khamrah.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Azure Fantasy",
+    "marca": "Orientica",
+    "preco": 599.9,
+    "arquivo": "azure-fantasy.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Royal Amber",
+    "marca": "Orientica",
+    "preco": 559.9,
+    "arquivo": "royal-amber.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "Vulcan Feu",
+    "marca": "Frenchavenue",
+    "preco": 399.9,
+    "arquivo": "vulcan-feu.jpg",
+    "pdf": "Arabes - femininos.pdf"
+  },
+  {
+    "nome": "9Pm",
+    "marca": "Afnan",
+    "preco": 299.9,
+    "arquivo": "9pm.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Turathi Blue",
+    "marca": "Afnan",
+    "preco": 349.9,
+    "arquivo": "turathi-blue.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Supremacy Not Only Intense",
+    "marca": "Afnan",
+    "preco": 449.9,
+    "arquivo": "supremacy-not-only-intense.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Club De Nuit Intense Man",
+    "marca": "Armaf",
+    "preco": 349.9,
+    "arquivo": "club-de-nuit-intense-man.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Club De Nuit Blue Iconic",
+    "marca": "Armaf",
+    "preco": 399.9,
+    "arquivo": "club-de-nuit-blue-iconic.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Hawas Black",
+    "marca": "Rasasi",
+    "preco": 299.9,
+    "arquivo": "hawas-black.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Asad",
+    "marca": "Lattafa",
+    "preco": 249.9,
+    "arquivo": "asad.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Asad Bourbon",
+    "marca": "Lattafa",
+    "preco": 299.9,
+    "arquivo": "asad-bourbon.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Khamrah",
+    "marca": "Lattafa",
+    "preco": 249.9,
+    "arquivo": "khamrah.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Liquid Brun",
+    "marca": "Frenchavenue",
+    "preco": 359.9,
+    "arquivo": "liquid-brun.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Fakhar Black",
+    "marca": "Lattafa",
+    "preco": 249.9,
+    "arquivo": "fakhar-black.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Fakhar Gold",
+    "marca": "Lattafa",
+    "preco": 249.9,
+    "arquivo": "fakhar-gold.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Bade'E Al Oud (Oud For Glory)",
+    "marca": "Lattafa",
+    "preco": 249.9,
+    "arquivo": "bade-e-al-oud-oud-for-glory.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Amber Noir",
+    "marca": "Orientica Premium",
+    "preco": 569.9,
+    "arquivo": "amber-noir.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Bareeq Al Dhahab",
+    "marca": "Alwataniah",
+    "preco": 197.9,
+    "arquivo": "bareeq-al-dhahab.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Maahir Legacy",
+    "marca": "Lattafa",
+    "preco": 249.9,
+    "arquivo": "maahir-legacy.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Vulcan Feu",
+    "marca": "Frenchavenue",
+    "preco": 399.9,
+    "arquivo": "vulcan-feu.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Orientica Azure Fantasy",
+    "marca": "Orientica",
+    "preco": 599.9,
+    "arquivo": "orientica-azure-fantasy.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  },
+  {
+    "nome": "Yeah!",
+    "marca": "Maisonalhambra",
+    "preco": 227.9,
+    "arquivo": "yeah.jpg",
+    "pdf": "ARABES - masculinos.pdf"
+  }
+]

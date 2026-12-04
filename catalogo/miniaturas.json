@@ -1,0 +1,324 @@
+[
+  {
+    "nome": "212 VIP",
+    "codigo": "009",
+    "genero": "feminino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/fem-212-vip.jpg"
+  },
+  {
+    "nome": "La Vie Est Belle",
+    "codigo": "012",
+    "genero": "feminino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/fem-la-vie-est-belle.jpg"
+  },
+  {
+    "nome": "Coco Chanel",
+    "codigo": "021",
+    "genero": "feminino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/fem-coco-chanel.jpg"
+  },
+  {
+    "nome": "Versace Crystal Noir",
+    "codigo": "023",
+    "genero": "feminino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/fem-versace-crystal-noir.jpg"
+  },
+  {
+    "nome": "Hypnotic Poison",
+    "codigo": "027",
+    "genero": "feminino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/fem-hypnotic-poison.jpg"
+  },
+  {
+    "nome": "212 VIP Rosé",
+    "codigo": "034",
+    "genero": "feminino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/fem-212-vip-rose.jpg"
+  },
+  {
+    "nome": "Olympéa",
+    "codigo": "087",
+    "genero": "feminino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/fem-olympea.jpg"
+  },
+  {
+    "nome": "Lady Million",
+    "codigo": "105",
+    "genero": "feminino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/fem-lady-million.jpg"
+  },
+  {
+    "nome": "Good Girl Tradicional",
+    "codigo": "126",
+    "genero": "feminino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/fem-good-girl-tradicional.jpg"
+  },
+  {
+    "nome": "Scandal",
+    "codigo": "136",
+    "genero": "feminino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/fem-scandal.jpg"
+  },
+  {
+    "nome": "Good Girl Legère",
+    "codigo": "173",
+    "genero": "feminino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/fem-good-girl-legere.jpg"
+  },
+  {
+    "nome": "Idôle",
+    "codigo": "238",
+    "genero": "feminino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/fem-idole.jpg"
+  },
+  {
+    "nome": "Miss Dior Rose Essence",
+    "codigo": "342",
+    "genero": "feminino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/fem-miss-dior-rose-essence.jpg"
+  },
+  {
+    "nome": "J'adore Parfum",
+    "codigo": "356",
+    "genero": "feminino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/fem-j-adore-parfum.jpg"
+  },
+  {
+    "nome": "Valaya",
+    "codigo": "367",
+    "genero": "feminino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/fem-valaya.jpg"
+  },
+  {
+    "nome": "Khamrah",
+    "codigo": "A005",
+    "genero": "feminino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/fem-khamrah.jpg"
+  },
+  {
+    "nome": "Fakhar Rose",
+    "codigo": "A006",
+    "genero": "feminino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/fem-fakhar-rose.jpg"
+  },
+  {
+    "nome": "Badee Al Oud Amethyst",
+    "codigo": "A009",
+    "genero": "feminino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/fem-badee-al-oud-amethyst.jpg"
+  },
+  {
+    "nome": "Badee Al Oud Honor & Glory",
+    "codigo": "A010",
+    "genero": "feminino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/fem-badee-al-oud-honor-glory.jpg"
+  },
+  {
+    "nome": "Tharwah Gold",
+    "codigo": "A017",
+    "genero": "feminino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/fem-tharwah-gold.jpg"
+  },
+  {
+    "nome": "Souvenir Bouquet",
+    "codigo": "A022",
+    "genero": "feminino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/fem-souvenir-bouquet.jpg"
+  },
+  {
+    "nome": "Royal Amber",
+    "codigo": "A024",
+    "genero": "feminino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/fem-royal-amber.jpg"
+  },
+  {
+    "nome": "Amber Rouge",
+    "codigo": "A026",
+    "genero": "feminino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/fem-amber-rouge.jpg"
+  },
+  {
+    "nome": "Nebras",
+    "codigo": "A032",
+    "genero": "feminino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/fem-nebras.jpg"
+  },
+  {
+    "nome": "Dania",
+    "codigo": "A040",
+    "genero": "feminino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/fem-dania.jpg"
+  },
+  {
+    "nome": "Al Noble Wazeer",
+    "codigo": null,
+    "genero": "feminino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/fem-al-noble-wazeer.jpg"
+  },
+  {
+    "nome": "One Million",
+    "codigo": "005",
+    "genero": "masculino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/mas-one-million.jpg"
+  },
+  {
+    "nome": "212 VIP Men",
+    "codigo": "008",
+    "genero": "masculino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/mas-212-vip-men.jpg"
+  },
+  {
+    "nome": "Phantom",
+    "codigo": "026",
+    "genero": "masculino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/mas-phantom.jpg"
+  },
+  {
+    "nome": "Bleu de Chanel",
+    "codigo": "070",
+    "genero": "masculino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/mas-bleu-de-chanel.jpg"
+  },
+  {
+    "nome": "Sauvage Dior",
+    "codigo": "100",
+    "genero": "masculino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/mas-sauvage-dior.jpg"
+  },
+  {
+    "nome": "Invictus",
+    "codigo": "116",
+    "genero": "masculino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/mas-invictus.jpg"
+  },
+  {
+    "nome": "Le Male Elixir",
+    "codigo": "323",
+    "genero": "masculino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/mas-le-male-elixir.jpg"
+  },
+  {
+    "nome": "Le Male Le Parfum",
+    "codigo": "325",
+    "genero": "masculino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/mas-le-male-le-parfum.jpg"
+  },
+  {
+    "nome": "Invictus Parfum",
+    "codigo": "423",
+    "genero": "masculino",
+    "colecao": "inspirada",
+    "imagem": "/produtos/mini/mas-invictus-parfum.jpg"
+  },
+  {
+    "nome": "Khamrah",
+    "codigo": "A005",
+    "genero": "masculino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/mas-khamrah.jpg"
+  },
+  {
+    "nome": "Fakhar Black",
+    "codigo": "A007",
+    "genero": "masculino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/mas-fakhar-black.jpg"
+  },
+  {
+    "nome": "Bade'e Al Oud Glory",
+    "codigo": "A010",
+    "genero": "masculino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/mas-bade-e-al-oud-glory.jpg"
+  },
+  {
+    "nome": "Al Noble Wazeer",
+    "codigo": "A019",
+    "genero": "masculino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/mas-al-noble-wazeer.jpg"
+  },
+  {
+    "nome": "Spectre Ghost",
+    "codigo": "A020",
+    "genero": "masculino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/mas-spectre-ghost.jpg"
+  },
+  {
+    "nome": "Club de Nuit Iconic",
+    "codigo": "A027",
+    "genero": "masculino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/mas-club-de-nuit-iconic.jpg"
+  },
+  {
+    "nome": "Club de Nuit Intense Man",
+    "codigo": "A028",
+    "genero": "masculino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/mas-club-de-nuit-intense-man.jpg"
+  },
+  {
+    "nome": "The Kingdom",
+    "codigo": "A031",
+    "genero": "masculino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/mas-the-kingdom.jpg"
+  },
+  {
+    "nome": "Nebras",
+    "codigo": "A032",
+    "genero": "masculino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/mas-nebras.jpg"
+  },
+  {
+    "nome": "Asad Bourbon",
+    "codigo": "A034",
+    "genero": "masculino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/mas-asad-bourbon.jpg"
+  },
+  {
+    "nome": "Noble Ameer",
+    "codigo": "A038",
+    "genero": "masculino",
+    "colecao": "arabe",
+    "imagem": "/produtos/mini/mas-noble-ameer.jpg"
+  }
+]

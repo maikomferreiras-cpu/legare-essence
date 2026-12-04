@@ -28,6 +28,34 @@
   --border-light: rgba(212, 175, 55, 0.2);
   --border-medium: rgba(212, 175, 55, 0.4);
   --border-strong: rgba(212, 175, 55, 0.6);
+  --nav-bg: rgba(10, 10, 10, 0.92);
+  --hero-brilho: rgba(212, 175, 55, 0.10);
+  --sem-foto: radial-gradient(circle at 50% 40%, #2a2416 0%, #0a0a0a 70%);
+}
+
+/* Tema claro (branco/creme, como o Instagram da Legare) */
+:root[data-tema="claro"] {
+  --bg-primary: #faf7f1;
+  --bg-secondary: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #f1ece2;
+  --gold-primary: #a8822a;
+  --gold-light: #c49a3c;
+  --gold-dark: #8a6a1e;
+  --gold-muted: #9a7d4a;
+  --text-primary: #161616;
+  --text-secondary: #474747;
+  --text-light: #7a7570;
+  --text-gold: #a8822a;
+  --interactive-base: #a8822a;
+  --interactive-hover: #c49a3c;
+  --focus-outline: #a8822a;
+  --border-light: rgba(168, 130, 42, 0.22);
+  --border-medium: rgba(168, 130, 42, 0.4);
+  --border-strong: rgba(168, 130, 42, 0.6);
+  --nav-bg: rgba(250, 247, 241, 0.94);
+  --hero-brilho: rgba(196, 154, 60, 0.14);
+  --sem-foto: radial-gradient(circle at 50% 40%, #fffaf0 0%, #efe6d4 75%);
 }
 
 * {

@@ -1,0 +1,96 @@
+{
+  "_como_usar": "preco (número), estoque (quantidade; 0 = esgotado; null = não mostrar), imagem (em frontend/public/produtos/), nome (opcional, sobrescreve). Depois: python catalogo/gerar-catalogo.py",
+  "afeef-lattafa": {
+    "preco": 459.9,
+    "estoque": null,
+    "imagem": "/produtos/afeef.jpg",
+    "destaque": false
+  },
+  "her-confession-lattafa": {
+    "preco": 359.9,
+    "estoque": null,
+    "imagem": "/produtos/her-confession.jpg",
+    "destaque": true
+  },
+  "tharwah-gold-lattafa-pride": {
+    "preco": 349.9,
+    "estoque": null,
+    "imagem": "/produtos/tharwah-gold.jpg",
+    "destaque": false,
+    "marca": "Lattafa"
+  },
+  "club-de-nuit-woman-armaf": {
+    "preco": 299.9,
+    "estoque": null,
+    "imagem": "/produtos/club-de-nuit-woman.jpg",
+    "destaque": false
+  },
+  "club-de-nuit-maleka-armaf": {
+    "preco": 299.9,
+    "estoque": 1,
+    "imagem": "/produtos/club-de-nuit-maleka.jpg",
+    "destaque": false
+  },
+  "atheeri-lattafa": {
+    "preco": 449.9,
+    "estoque": null,
+    "imagem": "/produtos/atheeri.jpg",
+    "destaque": true
+  },
+  "musamam-lattafa-pride": {
+    "preco": 299.9,
+    "estoque": null,
+    "imagem": "/produtos/musamam-white-intense.jpg",
+    "destaque": false,
+    "nome": "Musamam White Intense",
+    "marca": "Lattafa"
+  },
+  "yara-lattafa": {
+    "preco": 229.9,
+    "estoque": null,
+    "imagem": "/produtos/yara.jpg",
+    "destaque": true
+  },
+  "durrat-al-aroos-al-wataniah": {
+    "preco": 229.9,
+    "estoque": null,
+    "imagem": "/produtos/durrat-al-aroos.jpg",
+    "destaque": false
+  },
+  "mayar-lattafa": {
+    "preco": 229.9,
+    "estoque": null,
+    "imagem": "/produtos/mayar-natural-intense.jpg",
+    "destaque": false,
+    "nome": "Mayar Natural Intense"
+  },
+  "9pm-afnan": {
+    "preco": 299.9,
+    "estoque": null,
+    "imagem": "/produtos/9pm.jpg",
+    "destaque": true
+  },
+  "yeah-maison-alhambra": {
+    "preco": 227.9,
+    "estoque": null,
+    "imagem": "/produtos/yeah.jpg",
+    "destaque": false
+  },
+  "asad-lattafa": {
+    "preco": 249.9,
+    "estoque": null,
+    "imagem": "/produtos/asad.jpg",
+    "destaque": false
+  },
+  "asad-bourbon-lattafa": {
+    "preco": 299.9,
+    "estoque": null,
+    "imagem": "/produtos/asad-bourbon.jpg",
+    "destaque": false
+  },
+  "_miniaturas": {
+    "_como_usar": "Fotos e nomes vêm de catalogo/miniaturas.json (extrair-miniaturas.py). Aqui: preço geral e itens esgotados.",
+    "preco": 79.9,
+    "esgotadas": []
+  }
+}

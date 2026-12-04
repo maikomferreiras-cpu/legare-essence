@@ -1,46 +1,70 @@
-import React, { useState, useEffect } from 'react';
+import React, { useMemo, useState } from 'react';
+import { Search, Package } from 'lucide-react';
 import ProductCard from './ProductCard';
-import { productsAPI } from '../api';
-import { Package } from 'lucide-react';
+import ProductDetail from './ProductDetail';
+import { produtos } from '../data/catalogo';
 
-const Collection = ({ onAddToCart }) => {
-  const [products, setProducts] = useState([]);
-  const [loading, setLoading] = useState(true);
+const FILTROS = [
+  { id: 'todos', label: 'Todos' },
+  { id: 'feminino', label: 'Feminino' },
+  { id: 'masculino', label: 'Masculino' },
+  { id: 'compartilhavel', label: 'Compartilhável' },
+  { id: 'miniatura', label: 'Miniaturas' }
+];
 
-  useEffect(() => {
-    fetchProducts();
-  }, []);
+const normalizar = (texto) =>
+  (texto || '')
+    .toString()
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase();
 
-  const fetchProducts = async () => {
-    try {
-      const response = await productsAPI.getAll();
-      setProducts(response.data);
-    } catch (error) {
-      console.error('Error fetching products:', error);
-    } finally {
-      setLoading(false);
-    }
-  };
+const Collection = () => {
+  const [filtro, setFiltro] = useState('todos');
+  const [busca, setBusca] = useState('');
+  const [selecionado, setSelecionado] = useState(null);
+
+  const visiveis = useMemo(() => {
+    const termo = normalizar(busca);
+    return produtos
+      .filter((p) => p.ativo !== false)
+      .filter((p) => {
+        if (filtro === 'todos') return true;
+        if (filtro === 'miniatura') return p.tipo === 'miniatura';
+        return p.tipo !== 'miniatura' && p.genero === filtro;
+      })
+      .filter((p) => {
+        if (!termo) return true;
+        const alvo = [
+          p.nome,
+          p.marca,
+          p.familia,
+          p.lembra,
+          p.marca,
+          p.codigo,
+          p.notas?.topo,
+          p.notas?.coracao,
+          p.notas?.fundo
+        ]
+          .map(normalizar)
+          .join(' ');
+        return alvo.includes(termo);
+      })
+      .sort(
+        (a, b) =>
+          Number(a.tipo === 'miniatura') - Number(b.tipo === 'miniatura') ||
+          Number(!!b.destaque) - Number(!!a.destaque)
+      );
+  }, [filtro, busca]);
 
   return (
     <section
       id="collection"
       className="section-padding"
-      style={{
-        background: 'var(--bg-primary)',
-        position: 'relative'
-      }}
+      style={{ background: 'var(--bg-primary)', position: 'relative' }}
     >
       <div className="container">
-        {/* Section Header */}
-        <div
-          style={{
-            maxWidth: '700px',
-            margin: '0 auto 80px',
-            textAlign: 'center'
-          }}
-          className="fade-in"
-        >
+        <div style={{ maxWidth: '700px', margin: '0 auto 48px', textAlign: 'center' }} className="fade-in">
           <div
             style={{
               fontSize: '12px',
@@ -50,37 +74,45 @@ const Collection = ({ onAddToCart }) => {
               textTransform: 'uppercase'
             }}
           >
-            Nossa Coleção
+            Catálogo
           </div>
-
           <h2 className="heading-1" style={{ marginBottom: '24px' }}>
-            Fragrâncias Excepcionais
+            Árabes Originais
           </h2>
-
-          <div
-            style={{
-              width: '60px',
-              height: '1px',
-              background: 'var(--gold-primary)',
-              margin: '0 auto 24px'
-            }}
-          />
-
+          <div style={{ width: '60px', height: '1px', background: 'var(--gold-primary)', margin: '0 auto 24px' }} />
           <p className="body-large">
-            Cada perfume é uma obra-prima criada com ingredientes raros e preciosos, celebrando a
-            arte da perfumaria de luxo.
+            Fragrâncias marcantes, de longa duração, com pronta entrega em Governador Valadares e
+            envio para todo o Brasil. Toque no perfume para ver as notas.
           </p>
         </div>
 
-        {/* Loading State */}
-        {loading ? (
-          <div style={{ textAlign: 'center', padding: '80px 20px' }}>
-            <p className="body-large" style={{ color: 'var(--text-light)' }}>
-              Carregando produtos...
-            </p>
+        {/* Filtros e busca */}
+        <div className="catalogo-controles">
+          <div className="catalogo-filtros" role="tablist" aria-label="Filtrar perfumes">
+            {FILTROS.map((f) => (
+              <button
+                key={f.id}
+                role="tab"
+                aria-selected={filtro === f.id}
+                className={`catalogo-filtro ${filtro === f.id ? 'ativo' : ''}`}
+                onClick={() => setFiltro(f.id)}
+              >
+                {f.label}
+              </button>
+            ))}
           </div>
-        ) : products.length === 0 ? (
-          /* Empty State */
+          <label className="catalogo-busca">
+            <Search size={16} color="var(--gold-muted)" strokeWidth={1.5} />
+            <input
+              type="search"
+              placeholder="Buscar por nome, nota ou estilo…"
+              value={busca}
+              onChange={(e) => setBusca(e.target.value)}
+            />
+          </label>
+        </div>
+
+        {visiveis.length === 0 ? (
           <div
             style={{
               textAlign: 'center',
@@ -89,66 +121,72 @@ const Collection = ({ onAddToCart }) => {
               background: 'var(--bg-secondary)'
             }}
           >
-            <Package
-              size={64}
-              color="var(--text-light)"
-              strokeWidth={1}
-              style={{ marginBottom: '24px', opacity: 0.3 }}
-            />
+            <Package size={64} color="var(--text-light)" strokeWidth={1} style={{ marginBottom: '24px', opacity: 0.3 }} />
             <p className="body-large" style={{ color: 'var(--text-light)' }}>
-              Nenhum produto disponível no momento
+              Nenhum perfume encontrado. Chama no WhatsApp que a gente te ajuda a escolher.
             </p>
           </div>
         ) : (
-          /* Product Grid */
-          <>
-            <div
-              style={{
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-                gap: '40px',
-                marginBottom: '60px'
-              }}
-              className="product-grid"
-            >
-              {products.map((product) => (
-                <ProductCard key={product.id} product={product} onAddToCart={onAddToCart} />
-              ))}
-            </div>
-
-            {/* Bottom CTA */}
-            <div
-              style={{
-                textAlign: 'center',
-                paddingTop: '40px',
-                borderTop: '1px solid var(--border-light)'
-              }}
-            >
-              <p
-                className="body-regular"
-                style={{ marginBottom: '24px', color: 'var(--text-light)' }}
-              >
-                Cada fragrância LEGARE ESSENCE é produzida em edição limitada, garantindo
-                exclusividade e singularidade.
-              </p>
-            </div>
-          </>
+          <div className="product-grid">
+            {visiveis.map((product) => (
+              <ProductCard
+                key={product.id}
+                product={product}
+                onOpen={() => setSelecionado(product)}
+              />
+            ))}
+          </div>
         )}
       </div>
 
-      <style>{`
-        @media (max-width: 768px) {
-          .product-grid {
-            grid-template-columns: 1fr;
-            gap: 32px;
-          }
-        }
+      <ProductDetail
+        product={selecionado}
+        onClose={() => setSelecionado(null)}
+      />
 
-        @media (min-width: 769px) and (max-width: 1024px) {
-          .product-grid {
-            grid-template-columns: repeat(2, 1fr);
-            gap: 32px;
-          }
+      <style>{`
+        .catalogo-controles {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 16px;
+          justify-content: space-between;
+          align-items: center;
+          margin-bottom: 40px;
+        }
+        .catalogo-filtros { display: flex; flex-wrap: wrap; gap: 8px; }
+        .catalogo-filtro {
+          background: transparent;
+          border: 1px solid var(--border-light);
+          color: var(--text-secondary);
+          padding: 10px 18px;
+          font-family: 'Montserrat', sans-serif;
+          font-size: 12px;
+          letter-spacing: 0.12em;
+          text-transform: uppercase;
+          cursor: pointer;
+          transition: all 0.25s ease;
+        }
+        .catalogo-filtro:hover { border-color: var(--gold-primary); color: var(--gold-light); }
+        .catalogo-filtro.ativo { background: var(--gold-primary); border-color: var(--gold-primary); color: var(--bg-primary); }
+        .catalogo-busca {
+          display: flex; align-items: center; gap: 10px;
+          border: 1px solid var(--border-light);
+          padding: 10px 14px;
+          min-width: 280px;
+          flex: 0 1 360px;
+        }
+        .catalogo-busca input {
+          background: transparent; border: none; outline: none; width: 100%;
+          color: var(--text-primary); font-family: 'Montserrat', sans-serif; font-size: 14px;
+        }
+        .product-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+          gap: 32px;
+        }
+        @media (max-width: 768px) {
+          .product-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+          .catalogo-busca { min-width: 0; flex: 1 1 100%; }
         }
       `}</style>
     </section>

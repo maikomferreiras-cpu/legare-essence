@@ -1,154 +1,43 @@
 import React from 'react';
-import { ChevronRight } from 'lucide-react';
+import { ChevronDown } from 'lucide-react';
+import { loja } from '../data/loja';
 
-const Hero = () => {
-  const scrollToCollection = () => {
-    const element = document.getElementById('collection');
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
-  return (
-    <section
-      id="home"
-      style={{
-        minHeight: '100vh',
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        background: 'var(--bg-primary)',
-        position: 'relative',
-        paddingTop: '80px'
-      }}
-    >
-      {/* Subtle background pattern */}
-      <div
-        style={{
-          position: 'absolute',
-          top: 0,
-          left: 0,
-          right: 0,
-          bottom: 0,
-          opacity: 0.03,
-          backgroundImage: `radial-gradient(circle at 1px 1px, var(--gold-primary) 1px, transparent 0)`,
-          backgroundSize: '40px 40px',
-          pointerEvents: 'none'
-        }}
-      />
-
-      <div className="container">
-        <div
-          style={{
-            maxWidth: '900px',
-            margin: '0 auto',
-            textAlign: 'center'
-          }}
-          className="fade-in"
-        >
-          {/* Small badge */}
-          <div
-            style={{
-              marginBottom: '32px',
-              display: 'inline-block',
-              padding: '8px 24px',
-              border: '1px solid var(--border-light)',
-              fontSize: '12px',
-              letterSpacing: '0.15em',
-              color: 'var(--gold-muted)',
-              textTransform: 'uppercase'
-            }}
-          >
-            Parfumerie de Luxe
-          </div>
-
-          {/* Main heading */}
-          <h1 className="hero-large" style={{ marginBottom: '24px' }}>
-            LEGARE ESSENCE
-          </h1>
-
-          <div
-            style={{
-              width: '60px',
-              height: '1px',
-              background: 'var(--gold-primary)',
-              margin: '0 auto 32px'
-            }}
-          />
-
-          {/* Subheading */}
-          <p
-            className="hero-medium"
-            style={{
-              marginBottom: '40px',
-              color: 'var(--text-secondary)',
-              fontWeight: '300'
-            }}
-          >
-            L'Art de la Parfumerie Contemporaine
-          </p>
-
-          {/* Description */}
-          <p
-            className="body-large"
-            style={{
-              marginBottom: '56px',
-              maxWidth: '700px',
-              margin: '0 auto 56px',
-              lineHeight: '1.9'
-            }}
-          >
-            Fragrâncias exclusivas criadas com os ingredientes mais raros do mundo.
-            <br />
-            Uma celebração da elegância atemporal e do luxo discreto.
-          </p>
-
-          {/* CTA Buttons */}
-          <div
-            style={{
-              display: 'flex',
-              gap: '24px',
-              justifyContent: 'center',
-              flexWrap: 'wrap'
-            }}
-          >
-            <button onClick={scrollToCollection} className="btn-primary">
-              Explorar Coleção
-              <ChevronRight size={18} strokeWidth={1.5} />
-            </button>
-          </div>
-
-          {/* Scroll indicator */}
-          <div
-            style={{
-              marginTop: '100px',
-              animation: 'float 3s ease-in-out infinite'
-            }}
-          >
-            <div
-              style={{
-                width: '1px',
-                height: '50px',
-                background: 'linear-gradient(to bottom, transparent, var(--gold-primary))',
-                margin: '0 auto'
-              }}
-            />
-          </div>
-        </div>
-      </div>
-
-      <style>{`
-        @keyframes float {
-          0%, 100% {
-            transform: translateY(0);
-          }
-          50% {
-            transform: translateY(-10px);
-          }
-        }
-      `}</style>
-    </section>
-  );
-};
+const Hero = () => (
+  <section id="home" className="hero">
+    <div className="hero-badge">Estoque final · últimas unidades</div>
+    <h1 className="hero-titulo">Legare Essence</h1>
+    <div className="hero-linha" />
+    <p className="hero-frase">{loja.frase}</p>
+    <p className="hero-texto">
+      Perfumes árabes originais e miniaturas 25ml. Toque no perfume, veja as notas e chame no
+      WhatsApp. Entrega em Governador Valadares e envio para todo o Brasil.
+    </p>
+    <a href="#collection" className="hero-botao">
+      Ver catálogo <ChevronDown size={16} strokeWidth={1.5} />
+    </a>
+    <style>{`
+      .hero {
+        text-align: center; padding: clamp(56px, 10vw, 110px) 20px clamp(40px, 6vw, 70px);
+        background: radial-gradient(ellipse at 50% 0%, var(--hero-brilho) 0%, transparent 60%), var(--bg-primary);
+      }
+      .hero-badge {
+        display: inline-block; padding: 8px 20px; border: 1px solid var(--border-medium); color: var(--gold-light);
+        font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 28px;
+      }
+      .hero-titulo {
+        font-family: 'Cormorant Garamond', serif; font-weight: 300; color: var(--gold-primary);
+        font-size: clamp(44px, 8vw, 84px); letter-spacing: 0.06em; line-height: 1;
+      }
+      .hero-linha { width: 60px; height: 1px; background: var(--gold-primary); margin: 26px auto; }
+      .hero-frase { font-family: 'Cormorant Garamond', serif; font-size: clamp(22px, 3vw, 30px); color: var(--text-primary); margin-bottom: 14px; }
+      .hero-texto { max-width: 560px; margin: 0 auto 32px; color: var(--text-light); font-size: 15px; line-height: 1.7; }
+      .hero-botao {
+        display: inline-flex; align-items: center; gap: 8px; padding: 14px 28px; background: var(--gold-primary);
+        color: var(--bg-primary); text-decoration: none; font-size: 12px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase;
+      }
+      .hero-botao:hover { background: var(--gold-light); }
+    `}</style>
+  </section>
+);
 
 export default Hero;

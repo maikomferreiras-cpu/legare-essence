@@ -1,0 +1,623 @@
+[
+  {
+    "id": "afeef-lattafa",
+    "nome": "Afeef",
+    "marca": "Lattafa",
+    "certeza": "alta",
+    "genero": "compartilhável",
+    "concentracao": "EDP",
+    "ml": [
+      100
+    ],
+    "familia": "floral frutado amadeirado (pêssego, flores brancas, sândalo e praliné)",
+    "notas": {
+      "topo": [
+        "bergamota",
+        "pimenta rosa",
+        "pêssego"
+      ],
+      "coracao": [
+        "jasmim",
+        "flor de laranjeira",
+        "tuberosa"
+      ],
+      "fundo": [
+        "sândalo",
+        "âmbar",
+        "praliné",
+        "patchouli"
+      ]
+    },
+    "lembra": null,
+    "preco_mercado_brl": {
+      "min": null,
+      "max": null,
+      "fonte": null
+    },
+    "descricao": "Afeef abre com pêssego suculento e bergamota, e segue para um coração de flores brancas cremosas. Termina em um fundo quente de sândalo, âmbar e praliné, elegante e envolvente.",
+    "ocasiao": "dia a dia, trabalho e encontros",
+    "estacao": "primavera, outono e noites frescas",
+    "fontes": [
+      "https://perfumes.la/en-us/products/afeef-by-lattafa-for-unisex-3-4-oz-edp-spray",
+      "https://www.bjutip.com/unisex-perfumes/lattafa-afeef-edp-u-100-ml",
+      "https://lyko.com/en/lattafa/lattafa-afeef-edp-u-100-ml"
+    ],
+    "observacoes": "Varejistas divergem nas notas (alguns usam pirâmide genérica) e no gênero (unissex vs feminino). Pirâmide acima é a mais repetida; Fragrantica não foi acessada diretamente."
+  },
+  {
+    "id": "her-confession-lattafa",
+    "nome": "Her Confession",
+    "marca": "Lattafa",
+    "certeza": "alta",
+    "genero": "feminino",
+    "concentracao": "EDP",
+    "ml": [
+      100
+    ],
+    "familia": "floral baunilha cremoso (lactônico)",
+    "notas": {
+      "topo": [
+        "canela",
+        "acorde Mystikal"
+      ],
+      "coracao": [
+        "tuberosa",
+        "jasmim",
+        "incenso",
+        "mahonial"
+      ],
+      "fundo": [
+        "baunilha",
+        "almíscar",
+        "fava tonka"
+      ]
+    },
+    "lembra": null,
+    "preco_mercado_brl": {
+      "min": null,
+      "max": null,
+      "fonte": null
+    },
+    "descricao": "Her Confession é um floral cremoso com um toque de canela e fundo de baunilha e almíscar. Doce na medida, é uma fragrância acolhedora e feminina.",
+    "ocasiao": "noite, encontros e ocasiões especiais",
+    "estacao": "outono e inverno",
+    "fontes": [
+      "https://lattafa.com/?p=7654",
+      "https://www.lattafa-usa.com/products/her-confession",
+      "https://www.scento.com/perfumes/her-confession-lattafa"
+    ],
+    "observacoes": "Notas conforme a página oficial da Lattafa; lojas como FragranceX/Perfume.com listam notas diferentes (genéricas). Lançamento 2024."
+  },
+  {
+    "id": "tharwah-gold-lattafa-pride",
+    "nome": "Tharwah Gold",
+    "marca": "Lattafa Pride",
+    "certeza": "media",
+    "genero": "feminino",
+    "concentracao": "EDP",
+    "ml": [
+      100
+    ],
+    "familia": "floral oriental baunilha (flores brancas, lavanda, baunilha e âmbar)",
+    "notas": {
+      "topo": [
+        "lavanda",
+        "bergamota"
+      ],
+      "coracao": [
+        "flor de laranjeira",
+        "jasmim"
+      ],
+      "fundo": [
+        "baunilha",
+        "vetiver",
+        "âmbar"
+      ]
+    },
+    "lembra": null,
+    "preco_mercado_brl": {
+      "min": null,
+      "max": null,
+      "fonte": null
+    },
+    "descricao": "Tharwah Gold combina lavanda e flores brancas luminosas com um fundo de baunilha e âmbar. Uma fragrância sofisticada, com presença marcante e acabamento quente.",
+    "ocasiao": "noite e eventos; também encontros",
+    "estacao": "outono e inverno",
+    "fontes": [
+      "https://emiratesoud.co.uk/products/tharwah-gold-perfume-100ml-edp-lattafa-gold",
+      "https://www.aarfragrances.com/index.php/product/lattafa-pride-tharwah-gold",
+      "https://www.perfume.com/lattafa/lattafa-pride-tharwah-gold/women-perfume"
+    ],
+    "observacoes": "Candidato mais provável: Lattafa Pride Tharwah Gold (a linha também tem Tharwah Silver). Notas variam bastante entre varejistas. Um varejista (Anabis) cita YSL Libre como inspiração, mas não é comparação amplamente conhecida, então lembra=null."
+  },
+  {
+    "id": "club-de-nuit-woman-armaf",
+    "nome": "Club de Nuit Woman",
+    "marca": "Armaf",
+    "certeza": "alta",
+    "genero": "feminino",
+    "concentracao": "EDP",
+    "ml": [
+      105
+    ],
+    "familia": "floral frutado amadeirado (cítricos, rosa, patchouli e baunilha)",
+    "notas": {
+      "topo": [
+        "laranja",
+        "bergamota",
+        "toranja",
+        "pêssego"
+      ],
+      "coracao": [
+        "rosa",
+        "jasmim",
+        "gerânio",
+        "lichia"
+      ],
+      "fundo": [
+        "patchouli",
+        "baunilha",
+        "almíscar",
+        "vetiver"
+      ]
+    },
+    "lembra": null,
+    "preco_mercado_brl": {
+      "min": null,
+      "max": null,
+      "fonte": null
+    },
+    "descricao": "Club de Nuit Woman abre cítrico e frutado, com coração de rosa e jasmim e fundo suave de baunilha e almíscar. Uma assinatura feminina clássica da linha Club de Nuit.",
+    "ocasiao": "dia, trabalho e encontros",
+    "estacao": "primavera e verão; também meia-estação",
+    "fontes": [
+      "https://www.scento.com/perfume-database/perfumes/armaf-club-de-nuit-intense-woman",
+      "https://smytten.com/shop/product/perfumes/club-de-nuit-women-perfume/ARF0024AB1",
+      "https://www.fragrancex.com/products/armaf/club-de-nuit-perfume"
+    ],
+    "observacoes": "Cuidado para não confundir com Club de Nuit Intense Woman (outro perfume). Não foi encontrada comparação amplamente conhecida."
+  },
+  {
+    "id": "club-de-nuit-maleka-armaf",
+    "nome": "Club de Nuit Maleka",
+    "marca": "Armaf",
+    "certeza": "alta",
+    "genero": "feminino",
+    "concentracao": "EDP",
+    "ml": [
+      105
+    ],
+    "familia": "floral gourmand amadeirado (lichia, íris, praliné e sândalo)",
+    "notas": {
+      "topo": [
+        "lichia",
+        "bergamota",
+        "pimenta rosa"
+      ],
+      "coracao": [
+        "íris (orris)",
+        "gerânio",
+        "olíbano"
+      ],
+      "fundo": [
+        "praliné",
+        "sândalo",
+        "ambroxan"
+      ]
+    },
+    "lembra": null,
+    "preco_mercado_brl": {
+      "min": 313,
+      "max": 519.9,
+      "fonte": "Drogarias Pacheco (R$ 313 com desconto) e Pague Menos (R$ 519,90 preço cheio), 100ml; Magalu R$ 339 - pesquisa web dez/2026, valores variam"
+    },
+    "descricao": "Maleka une lichia fresca e pimenta rosa a um fundo empoado de íris, praliné e sândalo. Elegante e levemente doce, tem presença sem ser pesada.",
+    "ocasiao": "dia, trabalho e encontros",
+    "estacao": "primavera e outono",
+    "fontes": [
+      "https://www.scento.com/perfume-database/perfumes/armaf-club-de-nuit-maleka",
+      "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-maleka",
+      "https://www.khaleejtimes.com/kt-network/armaf-unveils-maleka-new-crown-to-the-club-de-nuit-collection?amp=1",
+      "https://www.drogariaspacheco.com.br/armaf-club-de-nuit-maleka-eau-de-parfum-perfume-feminino-w17f660783633h93/p",
+      "https://www.paguemenos.com.br/club-de-nuit-maleka-armaf-eau-de-parfum-feminino-175328058b617uk1/p"
+    ],
+    "observacoes": "Lançamento 2025, criado por Olivier Cresp. Frasco é 105ml internacionalmente; varejistas brasileiros anunciam como 100ml. Coração varia entre fontes."
+  },
+  {
+    "id": "atheeri-lattafa",
+    "nome": "Atheeri",
+    "marca": "Lattafa",
+    "certeza": "alta",
+    "genero": "feminino",
+    "concentracao": "EDP",
+    "ml": [
+      100
+    ],
+    "familia": "oriental floral (flor da paixão, orquídea, baunilha)",
+    "notas": {
+      "topo": [
+        "flor da paixão",
+        "gotas de orvalho"
+      ],
+      "coracao": [
+        "orquídea",
+        "jasmim"
+      ],
+      "fundo": [
+        "baunilha",
+        "amberwood"
+      ]
+    },
+    "lembra": null,
+    "preco_mercado_brl": {
+      "min": null,
+      "max": null,
+      "fonte": null
+    },
+    "descricao": "Atheeri é um oriental floral delicado, com flor da paixão e orquídea sobre um fundo cremoso de baunilha e madeira âmbar. Suave e feminino, é fácil de usar.",
+    "ocasiao": "dia e encontros leves",
+    "estacao": "primavera e verão",
+    "fontes": [
+      "https://www.lattafa-usa.com/products/atheeri",
+      "https://lattafa.com/product/atheeri/",
+      "https://www.nahdionline.com/en-sa/lattafa-atheeri-eau-de-parfum-unisex-100-ml/pdp/103945859"
+    ],
+    "observacoes": "Lançamento 2025. Alguns varejistas listam notas diferentes (genéricas)."
+  },
+  {
+    "id": "musamam-lattafa-pride",
+    "nome": "Musamam White Intense",
+    "marca": "Lattafa",
+    "certeza": "alta",
+    "genero": "compartilhável",
+    "concentracao": "EDP",
+    "ml": [
+      100
+    ],
+    "familia": "floral amadeirado cremoso (coco, ylang-ylang e sândalo)",
+    "notas": {
+      "topo": [
+        "bergamota",
+        "laranja",
+        "especiarias"
+      ],
+      "coracao": [
+        "ylang-ylang",
+        "coco",
+        "ambroxan"
+      ],
+      "fundo": [
+        "sândalo",
+        "benjoim",
+        "almíscar"
+      ]
+    },
+    "lembra": null,
+    "preco_mercado_brl": {
+      "min": null,
+      "max": null,
+      "fonte": null
+    },
+    "descricao": "Musamam White Intense é luminoso e cremoso: abre cítrico e especiado e revela um coração de coco e ylang-ylang. O fundo de sândalo e benjoim deixa um rastro limpo, sensual e muito elegante.",
+    "ocasiao": "dia, trabalho e encontros",
+    "estacao": "outono e inverno",
+    "fontes": [
+      "https://lattafa.com/?p=1277",
+      "https://www.notino.co.uk/lattafa/musamam-white-intense-eau-de-parfum-unisex/",
+      "https://www.scento.com/perfumes/musamam-white-intense-lattafa"
+    ],
+    "observacoes": "Corrigido 2026-12-04 para a versão White Intense (a que está no catálogo da loja); notas do site da Lattafa e Notino/Scento."
+  },
+  {
+    "id": "yara-lattafa",
+    "nome": "Yara",
+    "marca": "Lattafa",
+    "certeza": "alta",
+    "genero": "feminino",
+    "concentracao": "EDP",
+    "ml": [
+      100
+    ],
+    "familia": "oriental baunilha / gourmand empoado (rosa)",
+    "notas": {
+      "topo": [
+        "orquídea",
+        "heliotrópio",
+        "tangerina"
+      ],
+      "coracao": [
+        "acorde gourmand",
+        "frutas tropicais"
+      ],
+      "fundo": [
+        "baunilha",
+        "almíscar",
+        "sândalo"
+      ]
+    },
+    "lembra": null,
+    "preco_mercado_brl": {
+      "min": 184.41,
+      "max": 259,
+      "fonte": "Magalu R$ 184,41 (Pix), Drogasil R$ 220-239,90, Pague Menos R$ 259, 100ml - pesquisa web dez/2026, valores variam"
+    },
+    "descricao": "Yara é um doce empoado e cremoso, com orquídea, tangerina e baunilha suave. Feminino e confortável, tornou-se um dos queridinhos da Lattafa.",
+    "ocasiao": "dia a dia, encontros e passeios",
+    "estacao": "primavera, outono e verão ameno",
+    "fontes": [
+      "https://shop.app/products/7587247489081/yara",
+      "https://www.venbafragrance.com/collections/full-catalogue/products/lattafa-yara-edp",
+      "https://www.drogasil.com.br/yara-edp-lattafa-arabe-100ml-956211.html",
+      "https://www.paguemenos.com.br/yara-lattafa-eau-de-parfum-feminino-100ml-17r42854j4018a09/p",
+      "https://www.magazineluiza.com.br/busca/yara"
+    ],
+    "observacoes": "Lançamento 2020. Atenção a variantes (Yara Moi, Yara Elixir, Yara Tous) de preço e perfil diferentes. Nenhuma comparação com perfume de grife foi confirmada."
+  },
+  {
+    "id": "durrat-al-aroos-al-wataniah",
+    "nome": "Durrat Al Aroos",
+    "marca": "Al Wataniah",
+    "certeza": "baixa",
+    "genero": "feminino",
+    "concentracao": "EDP",
+    "ml": [
+      100
+    ],
+    "familia": "âmbar floral / oriental baunilha especiado",
+    "notas": {
+      "topo": [
+        "almíscar branco",
+        "óleo de cipriol (nagarmotha)"
+      ],
+      "coracao": [
+        "baunilha",
+        "cardamomo",
+        "açafrão"
+      ],
+      "fundo": [
+        "fava tonka",
+        "guaiaco"
+      ]
+    },
+    "lembra": null,
+    "preco_mercado_brl": {
+      "min": null,
+      "max": null,
+      "fonte": null
+    },
+    "descricao": "Durrat Al Aroos mistura almíscar branco, baunilha e especiarias suaves em um perfil quente e envolvente. Uma opção feminina e sofisticada para quem gosta de doces especiados.",
+    "ocasiao": "noite e encontros",
+    "estacao": "outono e inverno",
+    "fontes": [
+      "https://lyko.com/en/al-wataniah/al-wataniah-durrat-al-aroos-edp-85-ml",
+      "https://www.bjutip.com/women-eau-de-parfum/al-wataniah-durrat-al-aroos-edp-w-100-ml",
+      "https://www.fragplace.com/fragrances/34505/al-wataniah/durrat-al-aroos"
+    ],
+    "observacoes": "AMBIGUO: o nome 'Durrat' sozinho não foi encontrado em Lattafa/Afnan/Armaf. Único candidato encontrado: Durrat Al Aroos da Al Wataniah (2022; fundo varia: tonka+guaiaco vs cumarina+guaiaco). Confirmar com a loja pelo rótulo do frasco (marca). Lyko lista 85ml; outros 100ml."
+  },
+  {
+    "id": "mayar-lattafa",
+    "nome": "Mayar",
+    "marca": "Lattafa",
+    "certeza": "media",
+    "genero": "feminino",
+    "concentracao": "EDP",
+    "ml": [
+      100
+    ],
+    "familia": "floral frutado doce (framboesa, lichia, flores brancas, baunilha)",
+    "notas": {
+      "topo": [
+        "framboesa",
+        "folha de violeta",
+        "lichia"
+      ],
+      "coracao": [
+        "peônia",
+        "rosa branca",
+        "jasmim"
+      ],
+      "fundo": [
+        "baunilha",
+        "almíscar"
+      ]
+    },
+    "lembra": null,
+    "preco_mercado_brl": {
+      "min": null,
+      "max": null,
+      "fonte": null
+    },
+    "descricao": "Mayar é um floral frutado e doce, com framboesa e lichia sobre rosas e jasmim. Leve e alegre, tem um fundo macio de baunilha e almíscar.",
+    "ocasiao": "dia, trabalho e passeios",
+    "estacao": "primavera e verão",
+    "fontes": [
+      "https://www.scento.com/perfumes/mayar-lattafa",
+      "https://www.perfume.com/lattafa/lattafa-mayar/women-perfume",
+      "https://www.nahdionline.com/en-sa/lattafa-mayar-eau-de-parfum-for-women-100-ml/pdp/103564298"
+    ],
+    "observacoes": "Notas divergem: Scento lista framboesa/lichia/groselha no topo, rosa/magnólia/benjoim no coração, âmbar/patchouli no fundo; outros varejistas listam a versão usada aqui. Existem variantes (Mayar Natural Intense, Cherry Intense) com perfis diferentes. Fragrantica não acessada."
+  },
+  {
+    "id": "9pm-afnan",
+    "nome": "9PM",
+    "marca": "Afnan",
+    "certeza": "alta",
+    "genero": "masculino",
+    "concentracao": "EDP",
+    "ml": [
+      100
+    ],
+    "familia": "oriental baunilha / âmbar especiado doce",
+    "notas": {
+      "topo": [
+        "maçã",
+        "canela",
+        "lavanda",
+        "bergamota"
+      ],
+      "coracao": [
+        "flor de laranjeira",
+        "lírio-do-vale"
+      ],
+      "fundo": [
+        "baunilha",
+        "fava tonka",
+        "âmbar",
+        "patchouli"
+      ]
+    },
+    "lembra": "Jean Paul Gaultier Ultra Male (comparação amplamente citada pela comunidade; não confirmada em fonte oficial nesta pesquisa)",
+    "preco_mercado_brl": {
+      "min": null,
+      "max": null,
+      "fonte": null
+    },
+    "descricao": "9PM é um doce especiado com maçã, canela e lavanda sobre baunilha e âmbar. Feito para a noite, deixa um rastro marcante e sedutor.",
+    "ocasiao": "noite, balada e encontros",
+    "estacao": "outono, inverno e noites frescas",
+    "fontes": [
+      "https://www.justmylook.com/products/afnan-9pm-pour-homme-eau-de-parfum-100ml",
+      "https://www.bjutip.com/men-perfumes/afnan-9-pm-pour-homme-edp-m-100-ml",
+      "https://www.flannels.com/afnan-9pm-eau-de-parfum-100ml-381149"
+    ],
+    "observacoes": "Existem 9PM Pour Femme e 9PM Elixir (outros perfumes). Aqui assumido o 9PM masculino original. A comparação com Ultra Male vem do conhecimento geral, não de uma fonte desta busca; confirmar antes de usar no site."
+  },
+  {
+    "id": "yeah-maison-alhambra",
+    "nome": "Yeah!",
+    "marca": "Maison Alhambra",
+    "certeza": "media",
+    "genero": "masculino",
+    "concentracao": "EDP",
+    "ml": [
+      100
+    ],
+    "familia": "aromático amadeirado fresco (maçã, gengibre, sálvia, cedro)",
+    "notas": {
+      "topo": [
+        "maçã",
+        "bergamota",
+        "gengibre"
+      ],
+      "coracao": [
+        "sálvia",
+        "zimbro",
+        "gerânio"
+      ],
+      "fundo": [
+        "fava tonka",
+        "cedro",
+        "vetiver",
+        "olíbano"
+      ]
+    },
+    "lembra": null,
+    "preco_mercado_brl": {
+      "min": null,
+      "max": null,
+      "fonte": null
+    },
+    "descricao": "Yeah! abre fresco, com maçã, bergamota e gengibre, e se assenta em madeiras e vetiver com um toque de tonka. Uma fragrância versátil e moderna.",
+    "ocasiao": "dia, trabalho e uso casual",
+    "estacao": "primavera, verão e meia-estação",
+    "fontes": [
+      "https://fragplace.com/en/fragrances/4217/maison-alhambra/yeah",
+      "https://emiratesoud.co.uk/products/yeah-perfume-100ml-edp-maison-alhambra",
+      "https://www.fragrancenet.com/fn/cologne/maison-alhambra/maison-alhambra-yeah-man/eau-de-parfum"
+    ],
+    "observacoes": "Maison Alhambra é marca da Lattafa. Varejistas divergem nas notas; lista acima é o núcleo mais repetido. Comparação com perfume de grife não confirmada."
+  },
+  {
+    "id": "asad-lattafa",
+    "nome": "Asad",
+    "marca": "Lattafa",
+    "certeza": "alta",
+    "genero": "masculino",
+    "concentracao": "EDP",
+    "ml": [
+      100
+    ],
+    "familia": "âmbar especiado (tabaco, café, baunilha)",
+    "notas": {
+      "topo": [
+        "pimenta preta",
+        "tabaco",
+        "abacaxi"
+      ],
+      "coracao": [
+        "patchouli",
+        "café",
+        "íris"
+      ],
+      "fundo": [
+        "âmbar",
+        "baunilha",
+        "madeiras secas",
+        "benjoim",
+        "labdanum"
+      ]
+    },
+    "lembra": "Dior Sauvage Elixir (comparação muito citada em resenhas; avaliações divergem quanto ao grau de semelhança)",
+    "preco_mercado_brl": {
+      "min": null,
+      "max": null,
+      "fonte": null
+    },
+    "descricao": "Asad é um âmbar especiado, com pimenta, tabaco e café sobre uma base quente de baunilha e benjoim. Intenso e envolvente, entrega boa presença.",
+    "ocasiao": "noite e eventos",
+    "estacao": "outono e inverno",
+    "fontes": [
+      "https://www.ozhairandbeauty.com/products/lattafa-asad-edp-100ml",
+      "https://blog.flash.co/fragrance/asad-lattafa-edp/",
+      "https://www.scento.com/se/blog/best-sauvage-elixir-dupes-cheaper-clones"
+    ],
+    "observacoes": "Preço específico do Asad original não coletado (a busca BR misturou com Asad Bourbon). Existem variantes (Asad Zanzibar, Elixir etc.)."
+  },
+  {
+    "id": "asad-bourbon-lattafa",
+    "nome": "Asad Bourbon",
+    "marca": "Lattafa",
+    "certeza": "alta",
+    "genero": "masculino",
+    "concentracao": "EDP",
+    "ml": [
+      100
+    ],
+    "familia": "oriental especiado gourmand (baunilha bourbon, cacau, noz-moscada)",
+    "notas": {
+      "topo": [
+        "pimenta rosa",
+        "lavanda",
+        "ameixa mirabelle"
+      ],
+      "coracao": [
+        "cacau",
+        "davana",
+        "noz-moscada"
+      ],
+      "fundo": [
+        "vetiver",
+        "baunilha bourbon",
+        "âmbar"
+      ]
+    },
+    "lembra": null,
+    "preco_mercado_brl": {
+      "min": 150,
+      "max": 389,
+      "fonte": "Promobit/Mercado Livre (R$ 150-209, ofertas), Pague Menos R$ 255,90, Drogasil R$ 389, 100ml - pesquisa web dez/2026, valores variam bastante"
+    },
+    "descricao": "Asad Bourbon combina baunilha bourbon, cacau e noz-moscada com um toque de pimenta rosa e lavanda. Quente e levemente adocicado, é perfeito para os dias frios.",
+    "ocasiao": "noite e encontros",
+    "estacao": "outono e inverno",
+    "fontes": [
+      "https://lattafa.com/product/asad-bourbon/",
+      "https://www.scento.com/perfumes/asad-bourbon-lattafa.md",
+      "https://www.drogasil.com.br/asad-bourbon-lattafa-eau-de-parfum-masculino-100-ml-1509375.html",
+      "https://www.paguemenos.com.br/lattafa-asad-bourbon-masculino-eau-de-parfum-100ml-176r8495364c99d2-1/p",
+      "https://www.promobit.com.br/oferta/perfume-arabe-lattafa-asad-bourbon-100ml-3217674/"
+    ],
+    "observacoes": "Notas conforme página oficial da Lattafa. Lançamento 2025. Algumas lojas BR listam como unissex. Inspiração não confirmada."
+  }
+]
