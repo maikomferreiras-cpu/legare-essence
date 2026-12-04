@@ -1,14 +1,16 @@
-// Webhook do bot do Telegram do dono: avisos de venda e atendimento humano.
+// Webhook do bot do Telegram do dono: avisos de venda e instruções para o robô.
+const { waitUntil } = require('@vercel/functions');
 const { config } = require('./_lib/config');
 const { redis, lerEstoque, definirEstoque } = require('./_lib/redis');
 const { responderTelegram } = require('./_lib/canais');
-const { mensagemDoDono, lerMeta, rotulo } = require('./_lib/robo');
+const { mensagemDoDono, instrucaoDoDono } = require('./_lib/robo');
+const { avisarDono } = require('./_lib/canais');
 const segredo = require('./_lib/telegram-segredo');
 const catalogo = require('./_lib/catalogo.json');
 
 const AJUDA = `Comandos:
-• Responda (arrastar/Responder) um aviso para mandar sua mensagem ao cliente. O robô fica quieto nessa conversa por 2h.
-• /robo (respondendo um aviso): devolve a conversa ao robô.
+• Responda um aviso (deslize ou "Responder") com uma INSTRUÇÃO, ex.: "entrega amanhã às 15h". O robô escreve ao cliente no tom da loja, envia e te mostra o que mandou.
+• Comece com > para mandar o texto exato ao cliente, ex.: "> Oi Maria, saio agora para entregar!".
 • /vendas: últimas vendas.
 • /pago 12: marca a venda #12 como paga.
 • /estoque: itens com quantidade controlada.
@@ -43,13 +45,7 @@ async function POST(request) {
   const conversa = respondendo ? await r.get(`tg:msg:${respondendo}`) : null;
 
   if (cmd === '/start' || cmd === '/ajuda' || cmd === '/help') await resp(AJUDA);
-  else if (cmd === '/robo') {
-    if (!conversa) await resp('Use /robo respondendo um aviso da conversa.');
-    else {
-      await r.del(`humano:${conversa}`);
-      await resp(`🤖 O robô voltou a atender ${rotulo(await lerMeta(conversa), conversa)}.`);
-    }
-  } else if (cmd === '/pausar') {
+  else if (cmd === '/pausar') {
     await r.set('robo:pausado', 1);
     await resp('⏸️ Robô pausado. Todas as mensagens dos clientes vão chegar aqui. Use /ativar para religar.');
   } else if (cmd === '/ativar') {
@@ -96,9 +92,26 @@ async function POST(request) {
       await resp(`Quantidades controladas:\n${linhas.join('\n') || 'nenhuma'}\n(${esgotados} item(ns) esgotado(s))\n\nItens fora da lista estão como "disponível" sem contagem. Ids dos perfumes:\n${catalogo.filter((p) => p.tipo === 'perfume').map((p) => p.id).join('\n')}`);
     }
   } else if (conversa) {
-    if (!texto) await resp('Por enquanto só consigo repassar texto ao cliente.');
-    else if (await mensagemDoDono(conversa, texto)) await resp('✉️ Enviado. O robô fica quieto nessa conversa por 2h (ou responda /robo).');
-    else await resp('Não achei essa conversa.');
+    if (!texto) await resp('Por enquanto só consigo usar texto.');
+    else if (texto.startsWith('>')) {
+      const literal = texto.slice(1).trim();
+      if (literal && (await mensagemDoDono(conversa, literal))) await avisarDono(`✉️ Enviado exatamente:
+${literal}`, conversa);
+      else await resp('Não achei essa conversa.');
+    } else {
+      await resp('⏳ Entendido, escrevendo ao cliente...');
+      waitUntil(
+        instrucaoDoDono(conversa, texto)
+          .then((enviado) =>
+            avisarDono(enviado ? `✉️ Enviei ao cliente:
+${enviado}` : enviado === '' ? '⚠️ O robô não gerou mensagem; tente de novo ou use >.' : 'Não achei essa conversa (ou ela está ocupada); tente de novo.', conversa),
+          )
+          .catch((e) => {
+            console.error(e);
+            return resp('⚠️ Erro ao processar a instrução; use > para mandar o texto exato.');
+          }),
+      );
+    }
   } else {
     await resp(`Para falar com um cliente, responda o aviso da conversa dele.\n\n${AJUDA}`);
   }

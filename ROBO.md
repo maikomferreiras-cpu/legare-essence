@@ -43,10 +43,12 @@ O número **sai do app WhatsApp Business** e passa a ser só do robô. O histór
 5. WhatsApp → Configuração → Webhook: URL `https://legare-essence-projeto-4.vercel.app/api/whatsapp`, mesmo token de verificação. Assine o campo `messages`.
 
 ## Uso pelo Telegram
-- Cada venda chega com cliente, itens, total, endereço e pagamento.
-- **Responda** um aviso para escrever ao cliente. O robô fica quieto nessa conversa por 2h. Para devolver antes, responda `/robo`.
-- `/vendas`, `/pago 12`, `/estoque`, `/estoque <id> <quantidade|livre>`, `/pausar`, `/ativar`.
-- Comprovantes e fotos que o cliente manda são encaminhados para o Telegram.
+- O robô atende em nome da loja, sem dizer que é robô nem que vai "passar para um atendente". Se o cliente perguntar com sinceridade se é robô ou IA, ele não nega: diz que é a assistente virtual da Legare.
+- Quando fecha uma venda ou não sabe algo, ele te avisa aqui e segue a conversa com o cliente ("vou confirmar e já te retorno"), sem pausar.
+- **Responda** um aviso com uma instrução (ex.: "entrega amanhã às 15h"). O robô escreve ao cliente no tom da loja, envia e te mostra aqui o que mandou.
+- Comece com `>` para mandar o texto exato ao cliente.
+- `/vendas`, `/pago 12`, `/estoque`, `/estoque <id> <quantidade|livre>`, `/pausar` e `/ativar` (desliga e liga o robô em todas as conversas).
+- Comprovantes e fotos que o cliente manda são encaminhados para cá.
 
 ## Custos
 Sonnet 5.5 com o catálogo em cache sai por cerca de US$ 0,01 a 0,015 por resposta, ou US$ 0,15 a 0,25 por conversa de venda. US$ 100 dão para algo em torno de 7 a 10 mil respostas. Há um freio de 400 respostas por dia e 60 por conversa (variáveis `ROBO_LIMITE_DIARIO` e `ROBO_LIMITE_CONVERSA`).

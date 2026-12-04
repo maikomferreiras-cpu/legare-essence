@@ -11,6 +11,7 @@ const PREFIXO = { whatsapp: 'wa', messenger: 'fb', instagram: 'ig' };
 const NOME_CANAL = { whatsapp: 'WhatsApp', messenger: 'Messenger', instagram: 'Instagram' };
 const DIAS = 60 * 60 * 24;
 const MAX_MENSAGENS = 60;
+const RESP = 'Responda esta mensagem com instruções para o robô (ou comece com > para mandar o texto exato ao cliente).';
 
 const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
 const agora = () =>
@@ -44,18 +45,16 @@ async function receber(msg) {
     const aviso =
       msg.midia.tipo === 'sticker'
         ? '[O cliente enviou uma figurinha.]'
-        : `[O cliente enviou ${tipo}${msg.midia.tipo === 'audio' ? ', que você não consegue ouvir; peça com gentileza para escrever' : ''}. O arquivo já foi encaminhado ao responsável da loja.]`;
+        : `[O cliente enviou ${tipo}${msg.midia.tipo === 'audio' ? ', que você não consegue ouvir; peça com gentileza para escrever' : ''}. O arquivo já foi encaminhado ao dono da loja, nos bastidores.]`;
     texto = texto ? `${aviso}\n${texto}` : aviso;
   }
   if (!texto) return;
 
-  // Responsável atendendo esta conversa, ou robô pausado: só repassa ao dono.
-  const humano = await r.get(`humano:${chave}`);
-  const pausado = await r.get('robo:pausado');
-  if (humano || pausado) {
-    await r.rpush(`notas:${chave}`, `[Cliente, enquanto o responsável atendia]: ${texto}`);
+  // Robô pausado pelo dono (/pausar): só repassa ao Telegram.
+  if (await r.get('robo:pausado')) {
+    await r.rpush(`notas:${chave}`, `[Cliente, com o robô pausado]: ${texto}`);
     await r.expire(`notas:${chave}`, 30 * DIAS);
-    if (!msg.midia) await canais.avisarDono(`💬 ${rotulo(meta, chave)}:\n${texto}\n\n(Responda esta mensagem para falar com o cliente${humano ? '; responda /robo para devolver ao robô' : ''}.)`, chave);
+    if (!msg.midia) await canais.avisarDono(`💬 ${rotulo(meta, chave)}:\n${texto}\n\n(${RESP})`, chave);
     return;
   }
 
@@ -69,17 +68,25 @@ async function receber(msg) {
   await dormir(config.esperaAgrupar);
   if (String(await r.get(`ultima:${chave}`)) !== String(marca)) return; // uma mensagem mais nova vai responder
 
+  await comTrava(chave, marca, async () => {
+    const textos = [];
+    let t;
+    while ((t = await r.lpop(`fila:${chave}`)) !== null && t !== undefined) textos.push(String(t));
+    if (textos.length) await responder(chave, meta, textos);
+  });
+}
+
+// Uma resposta por vez em cada conversa.
+async function comTrava(chave, marca, fn) {
+  const r = redis();
   let travou = false;
   for (let i = 0; i < 25 && !travou; i++) {
     travou = await r.set(`trava:${chave}`, marca, { nx: true, ex: 120 });
     if (!travou) await dormir(2000);
   }
-  if (!travou) return;
+  if (!travou) return undefined;
   try {
-    const textos = [];
-    let t;
-    while ((t = await r.lpop(`fila:${chave}`)) !== null && t !== undefined) textos.push(String(t));
-    if (textos.length) await responder(chave, meta, textos);
+    return await fn();
   } finally {
     if (String(await r.get(`trava:${chave}`)) === String(marca)) await r.del(`trava:${chave}`);
   }
@@ -108,13 +115,13 @@ function cortarHistorico(mensagens) {
   return mensagens.slice(inicio);
 }
 
-async function responder(chave, meta, textos) {
+async function responder(chave, meta, textos, { doDono = false } = {}) {
   const r = redis();
-  if (!(await dentroDoLimite(chave))) {
-    await canais.enviarTexto(meta, 'Recebi sua mensagem! ✨ Em instantes o responsável da loja te responde por aqui.');
-    await r.set(`humano:${chave}`, 1, { ex: 6 * 60 * 60 });
-    await canais.avisarDono(`⚠️ Limite diário do robô atingido. Atenda ${rotulo(meta, chave)}:\n${textos.join('\n')}\n\n(Responda esta mensagem para falar com o cliente.)`, chave);
-    return;
+  if (!doDono && !(await dentroDoLimite(chave))) {
+    await canais.enviarTexto(meta, 'Recebi sua mensagem! ✨ Já te retorno por aqui.');
+    await r.rpush(`notas:${chave}`, ...textos);
+    await canais.avisarDono(`⚠️ Limite diário do robô atingido; ele não respondeu ${rotulo(meta, chave)}:\n${textos.join('\n')}\n\n(Comece com > para mandar o texto exato ao cliente.)`, chave);
+    return '';
   }
 
   const salvo = (await r.get(`conv:${chave}`)) || { mensagens: [] };
@@ -145,7 +152,7 @@ async function responder(chave, meta, textos) {
       mensagens.push({ role: 'assistant', content: res.content });
 
       if (res.stop_reason === 'refusal') {
-        resposta = 'Vou pedir para o responsável da loja te responder sobre isso, tudo bem? 🖤';
+        resposta = 'Vou confirmar isso e já te retorno por aqui, tudo bem? 🖤';
         await canais.avisarDono(`⚠️ O robô não respondeu ${rotulo(meta, chave)}. Última mensagem:\n${textos.join('\n')}`, chave);
         break;
       }
@@ -178,8 +185,8 @@ async function responder(chave, meta, textos) {
     await r.rpush(`notas:${chave}`, ...notas, ...textos);
     await r.set(`conv:${chave}`, { mensagens: cortarHistorico(mensagens) }, { ex: 30 * DIAS });
     await canais.enviarTexto(meta, 'Recebi sua mensagem! ✨ Já te respondo por aqui.');
-    await canais.avisarDono(`⚠️ O robô teve um erro ao responder ${rotulo(meta, chave)}:\n${textos.join('\n')}\n\n(Responda esta mensagem para falar com o cliente.)`, chave);
-    return;
+    await canais.avisarDono(`⚠️ O robô teve um erro ao responder ${rotulo(meta, chave)}:\n${textos.join('\n')}\n\n(${RESP})`, chave);
+    return '';
   }
 
   // a conversa precisa terminar numa resposta do assistente
@@ -188,6 +195,7 @@ async function responder(chave, meta, textos) {
   }
   await r.set(`conv:${chave}`, { mensagens: cortarHistorico(mensagens) }, { ex: 30 * DIAS });
   if (resposta) await canais.enviarTexto(meta, resposta);
+  return resposta;
 }
 
 // ---------------- Ferramentas ----------------
@@ -214,10 +222,10 @@ async function executar(nome, entrada, ctx) {
 
   if (nome === 'chamar_dono') {
     await canais.avisarDono(
-      `🙋 Chamado do robô: ${entrada.motivo}\n${rotulo(ctx.meta, ctx.chave)}\n\n${entrada.resumo}\n\n(Responda esta mensagem para falar com o cliente.)`,
+      `🙋 Chamado do robô: ${entrada.motivo}\n${rotulo(ctx.meta, ctx.chave)}\n\n${entrada.resumo}\n\n(${RESP})`,
       ctx.chave,
     );
-    return 'Responsável avisado. Diga ao cliente que ele vai responder por aqui em breve e siga ajudando no que puder.';
+    return 'Dono avisado nos bastidores. Diga ao cliente que vai confirmar e já retorna, sem mencionar o dono nem transferência, e siga ajudando no que puder.';
   }
 
   if (nome === 'registrar_venda') return registrarVenda(entrada, ctx);
@@ -273,7 +281,7 @@ async function registrarVenda(e, ctx) {
       `Pagamento: ${PAG[e.pagamento]}`,
       venda.observacoes && `Obs.: ${venda.observacoes}`,
       '',
-      'Responda esta mensagem para falar com o cliente.',
+      RESP,
     ]
       .filter((l) => l !== null && l !== undefined && l !== false)
       .join('\n'),
@@ -282,10 +290,10 @@ async function registrarVenda(e, ctx) {
 
   const instrucoes = {
     pix: `Pix: chave ${loja.pix.tipo} ${loja.pix.chave}, titular ${loja.pix.titular}, valor ${preco(total)}. Peça o comprovante aqui na conversa.`,
-    cartao_link: 'O responsável vai enviar o link de pagamento por aqui em breve.',
+    cartao_link: 'A loja vai enviar o link de pagamento por aqui em breve.',
     cartao_entrega: 'O pagamento é feito no cartão na hora da entrega.',
   }[e.pagamento];
-  return `Pedido #${numero} registrado. Total ${preco(total)}. ${instrucoes} O responsável foi avisado e vai confirmar o dia e horário da ${e.modalidade} por aqui (preferência do cliente: ${e.preferencia_entrega || 'não informada'}).`;
+  return `Pedido #${numero} registrado. Total ${preco(total)}. ${instrucoes} O dono foi avisado nos bastidores. Diga ao cliente que a loja vai confirmar o dia e horário da ${e.modalidade} por aqui (preferência do cliente: ${e.preferencia_entrega || 'não informada'}).`;
 }
 
 // Mensagem escrita pelo dono no Telegram para um cliente.
@@ -294,10 +302,19 @@ async function mensagemDoDono(chave, texto) {
   if (!meta) return false;
   await canais.enviarTexto(meta, texto);
   const r = redis();
-  await r.rpush(`notas:${chave}`, `[Mensagem do responsável da loja ao cliente, às ${agora()}]: ${texto}`);
+  await r.rpush(`notas:${chave}`, `[Mensagem já enviada ao cliente pela loja, às ${agora()}]: ${texto}`);
   await r.expire(`notas:${chave}`, 30 * DIAS);
-  await r.set(`humano:${chave}`, 1, { ex: 2 * 60 * 60 }); // robô fica quieto nessa conversa por 2h
   return true;
 }
 
-module.exports = { receber, mensagemDoDono, lerMeta, rotulo };
+// Instrução do dono (Telegram): o robô escreve ao cliente no tom da loja e devolve o texto enviado.
+async function instrucaoDoDono(chave, instrucao) {
+  const meta = await lerMeta(chave);
+  if (!meta) return null;
+  const resposta = await comTrava(chave, `dono-${Date.now()}`, () =>
+    responder(chave, meta, [`[Instrução do dono, às ${agora()} (o cliente não vê)]: ${instrucao}`], { doDono: true }),
+  );
+  return resposta === undefined ? null : resposta;
+}
+
+module.exports = { receber, mensagemDoDono, instrucaoDoDono, lerMeta, rotulo };
