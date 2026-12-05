@@ -14,9 +14,13 @@ function GET(request) {
 
 async function POST(request) {
   const bruto = await request.text();
-  if (!assinaturaMetaValida(bruto, request.headers.get('x-hub-signature-256'))) return new Response('assinatura inválida', { status: 401 });
+  if (!assinaturaMetaValida(bruto, request.headers.get('x-hub-signature-256'))) {
+    console.warn('[messenger] assinatura inválida', bruto.slice(0, 120));
+    return new Response('assinatura inválida', { status: 401 });
+  }
   const corpo = JSON.parse(bruto);
   const canal = corpo.object === 'instagram' ? 'instagram' : 'messenger';
+  console.log(`[messenger] evento ${corpo.object}: ${(corpo.entry || []).length} entrada(s)`);
   const tarefas = [];
   for (const entrada of corpo.entry || []) {
     for (const ev of entrada.messaging || []) {
