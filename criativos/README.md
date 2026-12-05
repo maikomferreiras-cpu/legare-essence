@@ -6,7 +6,7 @@ Artes de venda para o @legareessence: reels, posts de feed, carrosséis e storie
 
 | Pasta / arquivo | Conteúdo |
 |---|---|
-| `reels/` | Reels 1080x1920 em MP4 (sem som: escolha um áudio em alta no Instagram ao postar) + a capa `*-capa.jpg` de cada um |
+| `reels/` | Reels 1080x1920 em MP4 prontos para postar: narração em português (voz feminina) + trilha de fundo, mais a capa `*-capa.jpg` de cada um |
 | `feed/` | Posts únicos 1080x1350. `feed-produto-*` = um post por perfume de 100ml |
 | `carrosseis/<id>/` | Carrosséis 1080x1350, um JPG por slide (`01.jpg`, `02.jpg`…) na ordem de postagem |
 | `stories/` | Stories 1080x1920. Os de enquete, caixinha e contagem têm um espaço vazio embaixo para o sticker. `story-produto-*` = um por perfume |
@@ -18,7 +18,7 @@ Artes de venda para o @legareessence: reels, posts de feed, carrosséis e storie
 
 ## Como gerar de novo (ou criar peças novas)
 
-Precisa de Node 18+ e do ffmpeg no PATH (só para os reels).
+Precisa de Node 18+, do ffmpeg no PATH e, para a narração, de `python -m pip install edge-tts` (voz neural da Microsoft, grátis e sem chave).
 
 ```powershell
 cd "site/criativos/gerador"
@@ -58,9 +58,15 @@ Copie uma entrada de `pecas.json` e mude o `id` e os textos. Templates disponív
 
 Referências: id do produto, `mini:<nome-do-arquivo-da-foto>` para miniaturas, ou os grupos `@100ml`, `@femininos`, `@masculinos`, `@minis-arabes`, `@minis-inspiradas` (com fatia: `@minis-arabes[0:12]`). Texto entre `*asteriscos*` fica dourado e `|` quebra a linha.
 
+## Áudio dos reels
+
+- **Narração:** cada cena do reel tem um campo `fala` em `pecas.json`. A voz é `pt-BR-FranciscaNeural` (ritmo +15%), gerada por `gerador/narrar.py`. A cena se estica sozinha até a fala terminar. Nomes estrangeiros vão escritos como se falam (`Atiêri`, `Náine pi ém`, `Rér Confécham`, `Assád`). A fala não aparece na tela.
+- **Trilha:** campo `trilha` do reel (`arquivo` em `gerador/trilhas/`, `inicio` em segundos, `volume`). A música abaixa sozinha quando a voz entra (ducking) e some no final. Faixas e licença em `gerador/trilhas/CREDITOS.md`.
+- Para trocar a música por um áudio em alta do Instagram, basta baixar o volume do som original no editor do app ao postar. A narração continua.
+
 ## Identidade
 
-Creme e bege com dourado e preto, como o feed atual; foto do produto em arco (janela árabe) com borda dourada; títulos em Cormorant Garamond, texto em Montserrat; logo redondo preto com "L" dourado e "ESSENCE" (redesenhado em SVG em `gerador/templates.mjs`). Os reels usam fundo escuro com dourado, como as fotos dos catálogos. As fontes vêm do Google Fonts, então a geração precisa de internet.
+Creme e bege com dourado e preto, como o feed atual; foto do produto em arco (janela árabe) com borda dourada; títulos em Cormorant Garamond, texto em Montserrat; logo oficial (foto de perfil da página, recortada em círculo em `gerador/logo.png`). Os reels usam fundo escuro com dourado, como as fotos dos catálogos. As fontes vêm do Google Fonts e a narração do serviço da Microsoft, então a geração precisa de internet.
 
 ## Regras de texto
 

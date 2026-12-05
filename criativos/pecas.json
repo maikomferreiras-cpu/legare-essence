@@ -1,97 +1,437 @@
 {
-  "_como_usar": "Cada peça vira um arquivo em feed/, stories/, carrosseis/<id>/ ou reels/. Referências: id do produto (catalogo/estoque.json), 'mini:<nome-da-foto>' para miniaturas, ou grupos '@100ml', '@femininos', '@masculinos', '@minis-arabes', '@minis-inspiradas' (com fatia opcional, ex.: '@minis-arabes[0:12]'). Texto entre *asteriscos* fica dourado; | quebra a linha. 'serie' gera uma peça por produto do grupo. Gerar: cd criativos/gerador && node gerar.mjs",
+  "_como_usar": "Cada peça vira um arquivo em feed/, stories/, carrosseis/<id>/ ou reels/. Referências: id do produto (catalogo/estoque.json), 'mini:<nome-da-foto>' para miniaturas, ou grupos '@100ml', '@femininos', '@masculinos', '@minis-arabes', '@minis-inspiradas' (com fatia opcional, ex.: '@minis-arabes[0:12]'). Texto entre *asteriscos* fica dourado; | quebra a linha. 'serie' gera uma peça por produto do grupo. Gerar: cd criativos/gerador && node gerar.mjs Reels: cada cena pode ter 'fala' (narração; escreva nomes estrangeiros como se pronunciam, ex.: 'Atiêri', 'Náine pi ém'), e a cena se estica até a fala acabar; 'trilha' = {arquivo em gerador/trilhas, inicio em segundos, volume}.",
   "pecas": [
     {
       "id": "reel-01-queridinhos",
       "formato": "reel",
       "capa": 1.2,
       "cenas": [
-        { "tipo": "gancho", "dur": 2.4, "kicker": "Legare Essence · GV", "texto": "Os perfumes que *todo mundo* está pedindo", "sub": "e o motivo é simples: cheiro de rico", "fundo": "atheeri-lattafa", "sem_anim": true, "tam": 104 },
-        { "tipo": "produto", "dur": 2.2, "p": "her-confession-lattafa", "topo": "O *queridinho* delas", "t_preco": 0.7 },
-        { "tipo": "produto", "dur": 2.2, "p": "atheeri-lattafa", "topo": "O que *viralizou*", "t_preco": 0.7 },
-        { "tipo": "produto", "dur": 2.2, "p": "9pm-afnan", "topo": "O *preferido* deles", "t_preco": 0.7 },
-        { "tipo": "produto", "dur": 2.2, "p": "asad-lattafa", "topo": "O que *chama atenção*", "t_preco": 0.7 },
-        { "tipo": "final", "dur": 3.0, "texto": "Garanta o *seu*", "sub": "Entrega grátis em GV|Pix ou cartão" }
-      ]
+        {
+          "tipo": "gancho",
+          "dur": 2.4,
+          "kicker": "Legare Essence · GV",
+          "texto": "Os perfumes que *todo mundo* está pedindo",
+          "sub": "e o motivo é simples: cheiro de rico",
+          "fundo": "atheeri-lattafa",
+          "sem_anim": true,
+          "tam": 104,
+          "fala": "Para tudo: esses são os perfumes que todo mundo está pedindo aqui em Valadares."
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.2,
+          "p": "her-confession-lattafa",
+          "topo": "O *queridinho* delas",
+          "t_preco": 0.7,
+          "fala": "Rér Confécham: delicado de perto, inesquecível de longe."
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.2,
+          "p": "atheeri-lattafa",
+          "topo": "O que *viralizou*",
+          "t_preco": 0.7,
+          "fala": "Atiêri, o queridinho que viralizou. Doce na medida, nada enjoativo."
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.2,
+          "p": "9pm-afnan",
+          "topo": "O *preferido* deles",
+          "t_preco": 0.7,
+          "fala": "Náine pi ém, o preferido deles pras noites de festa."
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.2,
+          "p": "asad-lattafa",
+          "topo": "O que *chama atenção*",
+          "t_preco": 0.7,
+          "fala": "E o Assád, que chama atenção por onde passa."
+        },
+        {
+          "tipo": "final",
+          "dur": 3.0,
+          "texto": "Garanta o *seu*",
+          "sub": "Entrega grátis em GV|Pix ou cartão",
+          "fala": "Garanta o seu: chama no WhatsApp. A entrega em Governador Valadares é grátis."
+        }
+      ],
+      "trilha": {
+        "arquivo": "luxo-pop.mp3",
+        "inicio": 8
+      }
     },
     {
       "id": "reel-02-lembra-sauvage-elixir",
       "formato": "reel",
       "capa": 1.0,
       "cenas": [
-        { "tipo": "gancho", "dur": 2.6, "texto": "O perfume árabe que *lembra Sauvage Elixir*", "sub": "e custa bem menos", "fundo": "asad-lattafa", "sem_anim": true, "tam": 104 },
-        { "tipo": "produto", "dur": 3.2, "p": "asad-lattafa", "legenda": "pimenta · tabaco · café · baunilha", "t_preco": 1.4 },
-        { "tipo": "pontos", "dur": 3.6, "titulo": "Por que *todo mundo* fala dele", "itens": ["Comparação famosa entre quem testou os dois", "Presença forte, de perfume árabe", "Original, frasco de 100ml"], "fundo": "asad-lattafa" },
-        { "tipo": "final", "dur": 3.0, "texto": "Asad por *R$ 249,90*", "sub": "Entrega grátis em GV|Pix ou cartão" }
-      ]
+        {
+          "tipo": "gancho",
+          "dur": 2.6,
+          "texto": "O perfume árabe que *lembra Sauvage Elixir*",
+          "sub": "e custa bem menos",
+          "fundo": "asad-lattafa",
+          "sem_anim": true,
+          "tam": 104,
+          "fala": "Ama Sovage Elixír, mas não quer pagar preço de grife? Presta atenção."
+        },
+        {
+          "tipo": "produto",
+          "dur": 3.2,
+          "p": "asad-lattafa",
+          "legenda": "pimenta · tabaco · café · baunilha",
+          "t_preco": 1.4,
+          "fala": "Esse é o Assád, da Latáfa. Pimenta, tabaco, café e baunilha."
+        },
+        {
+          "tipo": "pontos",
+          "dur": 3.6,
+          "titulo": "Por que *todo mundo* fala dele",
+          "itens": [
+            "Comparação famosa entre quem testou os dois",
+            "Presença forte, de perfume árabe",
+            "Original, frasco de 100ml"
+          ],
+          "fundo": "asad-lattafa",
+          "fala": "Quem testou os dois vive comparando. Presença forte de perfume árabe, original, cem mililitros."
+        },
+        {
+          "tipo": "final",
+          "dur": 3.0,
+          "texto": "Asad por *R$ 249,90*",
+          "sub": "Entrega grátis em GV|Pix ou cartão",
+          "fala": "Duzentos e quarenta e nove e noventa, com entrega grátis em Valadares. Chama no WhatsApp."
+        }
+      ],
+      "trilha": {
+        "arquivo": "arabe-fashion.mp3",
+        "inicio": 12
+      }
     },
     {
       "id": "reel-03-top5-femininos",
       "formato": "reel",
       "capa": 1.0,
       "cenas": [
-        { "tipo": "gancho", "dur": 2.3, "kicker": "Legare Essence", "texto": "Top 5 femininos que *arrancam elogio*", "sub": "o nº 1 está voando", "fundo": "her-confession-lattafa", "sem_anim": true, "tam": 104 },
-        { "tipo": "produto", "dur": 2.2, "p": "yara-lattafa", "rank": 5, "t_preco": 0.7 },
-        { "tipo": "produto", "dur": 2.2, "p": "tharwah-gold-lattafa-pride", "rank": 4, "t_preco": 0.7 },
-        { "tipo": "produto", "dur": 2.2, "p": "her-confession-lattafa", "rank": 3, "t_preco": 0.7 },
-        { "tipo": "produto", "dur": 2.2, "p": "atheeri-lattafa", "rank": 2, "t_preco": 0.7 },
-        { "tipo": "produto", "dur": 2.6, "p": "club-de-nuit-maleka-armaf", "rank": 1, "topo": "*o mais disputado*", "t_preco": 0.7 },
-        { "tipo": "final", "dur": 3.0, "texto": "Qual é o *seu*?", "sub": "Comenta aqui ou chama no WhatsApp|Entrega grátis em GV" }
-      ]
+        {
+          "tipo": "gancho",
+          "dur": 2.3,
+          "kicker": "Legare Essence",
+          "texto": "Top 5 femininos que *arrancam elogio*",
+          "sub": "o nº 1 está voando",
+          "fundo": "her-confession-lattafa",
+          "sem_anim": true,
+          "tam": 104,
+          "fala": "Os cinco femininos que mais arrancam elogio. E o número um está voando."
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.2,
+          "p": "yara-lattafa",
+          "rank": 5,
+          "t_preco": 0.7,
+          "fala": "Número cinco: Iára, doce e fofo."
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.2,
+          "p": "tharwah-gold-lattafa-pride",
+          "rank": 4,
+          "t_preco": 0.7,
+          "fala": "Quatro: Tárua Gôld, luxo dourado."
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.2,
+          "p": "her-confession-lattafa",
+          "rank": 3,
+          "t_preco": 0.7,
+          "fala": "Três: Rér Confécham, delicado e marcante."
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.2,
+          "p": "atheeri-lattafa",
+          "rank": 2,
+          "t_preco": 0.7,
+          "fala": "Dois: Atiêri, o queridinho das redes."
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.6,
+          "p": "club-de-nuit-maleka-armaf",
+          "rank": 1,
+          "topo": "*o mais disputado*",
+          "t_preco": 0.7,
+          "fala": "E o número um: Clâb de Nuí Malêca. Lichia, íris e praliné."
+        },
+        {
+          "tipo": "final",
+          "dur": 3.0,
+          "texto": "Qual é o *seu*?",
+          "sub": "Comenta aqui ou chama no WhatsApp|Entrega grátis em GV",
+          "fala": "Qual é o seu? Comenta aqui, ou chama no WhatsApp."
+        }
+      ],
+      "trilha": {
+        "arquivo": "luxo-pop.mp3",
+        "inicio": 8
+      }
     },
     {
       "id": "reel-04-qual-voce-levaria",
       "formato": "reel",
       "capa": 1.6,
       "cenas": [
-        { "tipo": "escolha", "dur": 4.2, "titulo": "Qual você *levaria?*", "itens": ["9pm-afnan", "asad-lattafa", "asad-bourbon-lattafa", "yeah-maison-alhambra"], "rodape": "Comenta 1, 2, 3 ou 4 👇" },
-        { "tipo": "produto", "dur": 2.0, "p": "9pm-afnan", "topo": "1 · doce e noturno", "t_preco": 0.6 },
-        { "tipo": "produto", "dur": 2.0, "p": "asad-lattafa", "topo": "2 · forte e marcante", "t_preco": 0.6 },
-        { "tipo": "produto", "dur": 2.0, "p": "asad-bourbon-lattafa", "topo": "3 · baunilha e cacau", "t_preco": 0.6 },
-        { "tipo": "produto", "dur": 2.0, "p": "yeah-maison-alhambra", "topo": "4 · fresco pro calor", "t_preco": 0.6 },
-        { "tipo": "final", "dur": 3.0, "texto": "Comenta o *número*", "sub": "Ou chama no WhatsApp|Entrega grátis em GV" }
-      ]
+        {
+          "tipo": "escolha",
+          "dur": 4.2,
+          "titulo": "Qual você *levaria?*",
+          "itens": [
+            "9pm-afnan",
+            "asad-lattafa",
+            "asad-bourbon-lattafa",
+            "yeah-maison-alhambra"
+          ],
+          "rodape": "Comenta 1, 2, 3 ou 4 👇",
+          "fala": "Presente pra ele. Qual desses você levaria? Um, dois, três ou quatro?"
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.0,
+          "p": "9pm-afnan",
+          "topo": "1 · doce e noturno",
+          "t_preco": 0.6,
+          "fala": "Um: Náine pi ém, doce e noturno."
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.0,
+          "p": "asad-lattafa",
+          "topo": "2 · forte e marcante",
+          "t_preco": 0.6,
+          "fala": "Dois: Assád, forte e marcante."
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.0,
+          "p": "asad-bourbon-lattafa",
+          "topo": "3 · baunilha e cacau",
+          "t_preco": 0.6,
+          "fala": "Três: Assád Burbon, baunilha e cacau."
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.0,
+          "p": "yeah-maison-alhambra",
+          "topo": "4 · fresco pro calor",
+          "t_preco": 0.6,
+          "fala": "Quatro: Iê, fresco pro calor."
+        },
+        {
+          "tipo": "final",
+          "dur": 3.0,
+          "texto": "Comenta o *número*",
+          "sub": "Ou chama no WhatsApp|Entrega grátis em GV",
+          "fala": "Comenta o número, que eu te conto tudo sobre ele."
+        }
+      ],
+      "trilha": {
+        "arquivo": "arabe-fashion.mp3",
+        "inicio": 12
+      }
     },
     {
       "id": "reel-05-presente-de-natal",
       "formato": "reel",
       "capa": 1.0,
       "cenas": [
-        { "tipo": "gancho", "dur": 2.4, "kicker": "Natal 2026", "texto": "Não sabe o que *dar de presente?*", "sub": "Escolho pra você em 15 segundos", "fundo": "tharwah-gold-lattafa-pride", "sem_anim": true, "tam": 104 },
-        { "tipo": "produto", "dur": 2.3, "p": "yara-lattafa", "topo": "Pra ela que ama *doce*", "t_preco": 0.7 },
-        { "tipo": "produto", "dur": 2.3, "p": "afeef-lattafa", "topo": "Pra ela que é *chique*", "t_preco": 0.7 },
-        { "tipo": "produto", "dur": 2.3, "p": "9pm-afnan", "topo": "Pra ele que gosta de *chamar atenção*", "t_preco": 0.7, "tamTopo": 68 },
-        { "tipo": "produto", "dur": 2.3, "p": "yeah-maison-alhambra", "topo": "Pra ele que é *discreto*", "t_preco": 0.7 },
-        { "tipo": "produto", "dur": 2.3, "p": "mini:fem-khamrah", "topo": "Pro *amigo secreto*", "legenda": "miniaturas de 25ml · R$ 79,90", "t_preco": 0.7 },
-        { "tipo": "final", "dur": 3.0, "texto": "Presente *resolvido*", "sub": "Entrega grátis em GV|Pix ou cartão" }
-      ]
+        {
+          "tipo": "gancho",
+          "dur": 2.4,
+          "kicker": "Natal 2026",
+          "texto": "Não sabe o que *dar de presente?*",
+          "sub": "Escolho pra você em 15 segundos",
+          "fundo": "tharwah-gold-lattafa-pride",
+          "sem_anim": true,
+          "tam": 104,
+          "fala": "Não sabe o que dar de Natal? Eu escolho pra você."
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.3,
+          "p": "yara-lattafa",
+          "topo": "Pra ela que ama *doce*",
+          "t_preco": 0.7,
+          "fala": "Pra ela que ama doce: Iára."
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.3,
+          "p": "afeef-lattafa",
+          "topo": "Pra ela que é *chique*",
+          "t_preco": 0.7,
+          "fala": "Pra ela que é chique: Afíf."
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.3,
+          "p": "9pm-afnan",
+          "topo": "Pra ele que gosta de *chamar atenção*",
+          "t_preco": 0.7,
+          "tamTopo": 68,
+          "fala": "Pra ele que gosta de chamar atenção: Náine pi ém."
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.3,
+          "p": "yeah-maison-alhambra",
+          "topo": "Pra ele que é *discreto*",
+          "t_preco": 0.7,
+          "fala": "Pra ele que é mais discreto: Iê."
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.3,
+          "p": "mini:fem-khamrah",
+          "topo": "Pro *amigo secreto*",
+          "legenda": "miniaturas de 25ml · R$ 79,90",
+          "t_preco": 0.7,
+          "fala": "E pro amigo secreto, miniaturas por setenta e nove e noventa."
+        },
+        {
+          "tipo": "final",
+          "dur": 3.0,
+          "texto": "Presente *resolvido*",
+          "sub": "Entrega grátis em GV|Pix ou cartão",
+          "fala": "Presente resolvido. Chama no WhatsApp, com entrega grátis em Valadares."
+        }
+      ],
+      "trilha": {
+        "arquivo": "natal.mp3",
+        "inicio": 14
+      }
     },
     {
       "id": "reel-06-lembra-ultra-male",
       "formato": "reel",
       "capa": 1.0,
       "cenas": [
-        { "tipo": "gancho", "dur": 2.6, "texto": "Ama *Ultra Male*?", "sub": "Então você precisa sentir esse árabe", "fundo": "9pm-afnan", "sem_anim": true },
-        { "tipo": "produto", "dur": 3.2, "p": "9pm-afnan", "legenda": "maçã · canela · lavanda · baunilha", "t_preco": 1.4 },
-        { "tipo": "pontos", "dur": 3.6, "titulo": "O que dizem *do 9PM*", "itens": ["Lembrado sempre que se fala de Ultra Male", "Doce na medida, perfeito pra noite", "Original, frasco de 100ml"], "fundo": "9pm-afnan" },
-        { "tipo": "final", "dur": 3.0, "texto": "9PM por *R$ 299,90*", "sub": "Entrega grátis em GV|Pix ou cartão" }
-      ]
+        {
+          "tipo": "gancho",
+          "dur": 2.6,
+          "texto": "Ama *Ultra Male*?",
+          "sub": "Então você precisa sentir esse árabe",
+          "fundo": "9pm-afnan",
+          "sem_anim": true,
+          "fala": "Se você ama Últra Mêil, precisa sentir esse árabe."
+        },
+        {
+          "tipo": "produto",
+          "dur": 3.2,
+          "p": "9pm-afnan",
+          "legenda": "maçã · canela · lavanda · baunilha",
+          "t_preco": 1.4,
+          "fala": "Náine pi ém, da Afnã. Maçã, canela, lavanda e baunilha."
+        },
+        {
+          "tipo": "pontos",
+          "dur": 3.6,
+          "titulo": "O que dizem *do 9PM*",
+          "itens": [
+            "Lembrado sempre que se fala de Ultra Male",
+            "Doce na medida, perfeito pra noite",
+            "Original, frasco de 100ml"
+          ],
+          "fundo": "9pm-afnan",
+          "fala": "É o árabe mais lembrado quando o assunto é Últra Mêil. Doce na medida, perfeito pra noite."
+        },
+        {
+          "tipo": "final",
+          "dur": 3.0,
+          "texto": "9PM por *R$ 299,90*",
+          "sub": "Entrega grátis em GV|Pix ou cartão",
+          "fala": "Duzentos e noventa e nove e noventa. Entrega grátis em Valadares."
+        }
+      ],
+      "trilha": {
+        "arquivo": "arabe-fashion.mp3",
+        "inicio": 12
+      }
     },
     {
       "id": "reel-07-miniaturas-79",
       "formato": "reel",
       "capa": 1.0,
       "cenas": [
-        { "tipo": "gancho", "dur": 2.4, "texto": "Cheiro de árabe por *R$ 79,90?*", "sub": "Miniaturas de 25ml inspiradas nos árabes famosos", "fundo": "mini:mas-khamrah", "sem_anim": true },
-        { "tipo": "produto", "dur": 2.0, "p": "mini:fem-khamrah", "legenda": "inspirada no árabe · 25ml", "t_preco": 0.6 },
-        { "tipo": "produto", "dur": 2.0, "p": "mini:fem-fakhar-rose", "legenda": "inspirada no árabe · 25ml", "t_preco": 0.6 },
-        { "tipo": "produto", "dur": 2.0, "p": "mini:mas-club-de-nuit-intense-man", "legenda": "inspirada no árabe · 25ml", "t_preco": 0.6 },
-        { "tipo": "produto", "dur": 2.0, "p": "mini:mas-asad-bourbon", "legenda": "inspirada no árabe · 25ml", "t_preco": 0.6 },
-        { "tipo": "pontos", "dur": 3.4, "titulo": "Perfeita *pra:*", "itens": ["Amigo secreto", "Lembrancinha de Natal", "Levar na bolsa"], "fundo": "mini:fem-tharwah-gold" },
-        { "tipo": "final", "dur": 3.0, "texto": "Mais de *40 opções*", "sub": "Pergunta pelo seu favorito|Entrega grátis em GV" }
-      ]
+        {
+          "tipo": "gancho",
+          "dur": 2.4,
+          "texto": "Cheiro de árabe por *R$ 79,90?*",
+          "sub": "Miniaturas de 25ml inspiradas nos árabes famosos",
+          "fundo": "mini:mas-khamrah",
+          "sem_anim": true,
+          "fala": "Cheiro de perfume árabe por setenta e nove e noventa? Sim!"
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.0,
+          "p": "mini:fem-khamrah",
+          "legenda": "inspirada no árabe · 25ml",
+          "t_preco": 0.6,
+          "fala": "Miniaturas de vinte e cinco mililitros,"
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.0,
+          "p": "mini:fem-fakhar-rose",
+          "legenda": "inspirada no árabe · 25ml",
+          "t_preco": 0.6,
+          "fala": "inspiradas nos árabes mais desejados,"
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.0,
+          "p": "mini:mas-club-de-nuit-intense-man",
+          "legenda": "inspirada no árabe · 25ml",
+          "t_preco": 0.6,
+          "fala": "cheirosas e lindas,"
+        },
+        {
+          "tipo": "produto",
+          "dur": 2.0,
+          "p": "mini:mas-asad-bourbon",
+          "legenda": "inspirada no árabe · 25ml",
+          "t_preco": 0.6,
+          "fala": "que cabem na bolsa."
+        },
+        {
+          "tipo": "pontos",
+          "dur": 3.4,
+          "titulo": "Perfeita *pra:*",
+          "itens": [
+            "Amigo secreto",
+            "Lembrancinha de Natal",
+            "Levar na bolsa"
+          ],
+          "fundo": "mini:fem-tharwah-gold",
+          "fala": "Perfeitas pro amigo secreto, pra lembrancinha de Natal e pra levar com você."
+        },
+        {
+          "tipo": "final",
+          "dur": 3.0,
+          "texto": "Mais de *40 opções*",
+          "sub": "Pergunta pelo seu favorito|Entrega grátis em GV",
+          "fala": "São mais de quarenta opções. Pergunta pelo seu favorito no WhatsApp."
+        }
+      ],
+      "trilha": {
+        "arquivo": "luxo-pop.mp3",
+        "inicio": 8
+      }
     },
-
     {
       "id": "feed-01-arabes-originais",
       "formato": "feed",
@@ -99,7 +439,11 @@
       "dados": {
         "titulo": "Os árabes que|*GV inteira* está usando",
         "sub": "Perfumes árabes originais com entrega grátis|em Governador Valadares.",
-        "fotos": ["atheeri-lattafa", "her-confession-lattafa", "9pm-afnan"],
+        "fotos": [
+          "atheeri-lattafa",
+          "her-confession-lattafa",
+          "9pm-afnan"
+        ],
         "faixa": "Chama no WhatsApp e garanta o seu"
       }
     },
@@ -111,7 +455,14 @@
         "kicker": "Amigo secreto · lembrancinha",
         "titulo": "Miniaturas *R$ 79,90*",
         "sub": "Inspiradas nos perfumes famosos: o presente que cabe no bolso",
-        "itens": ["mini:fem-khamrah", "mini:fem-fakhar-rose", "mini:fem-tharwah-gold", "mini:mas-club-de-nuit-intense-man", "mini:mas-asad-bourbon", "mini:mas-the-kingdom"],
+        "itens": [
+          "mini:fem-khamrah",
+          "mini:fem-fakhar-rose",
+          "mini:fem-tharwah-gold",
+          "mini:mas-club-de-nuit-intense-man",
+          "mini:mas-asad-bourbon",
+          "mini:mas-the-kingdom"
+        ],
         "semPreco": true
       }
     },
@@ -122,93 +473,426 @@
       "itens": "@100ml",
       "dados": {}
     },
-
     {
       "id": "carrossel-01-guia-presente-natal",
       "formato": "carrossel",
       "slides": [
-        { "template": "anuncio", "dados": { "kicker": "Guia de Natal 2026", "titulo": "O perfume certo|pra *cada pessoa*", "sub": "Salva pra não esquecer na hora de comprar", "fotos": ["tharwah-gold-lattafa-pride", "yara-lattafa", "asad-bourbon-lattafa"], "seta": true } },
-        { "template": "produto", "dados": { "p": "yara-lattafa", "rotulo": "Pra ela que ama *doce*", "texto": "Orquídea, baunilha e aquele cheiro fofo que dura" } },
-        { "template": "produto", "dados": { "p": "afeef-lattafa", "rotulo": "Pra ela que é *chique*", "texto": "Pêssego, flores brancas e praliné: elegância pura" } },
-        { "template": "produto", "dados": { "p": "tharwah-gold-lattafa-pride", "rotulo": "Pra ela que ama *luxo*", "texto": "Frasco dourado e cheiro de festa" } },
-        { "template": "produto", "dados": { "p": "9pm-afnan", "rotulo": "Pra ele que quer *ser notado*", "texto": "Doce, noturno e marcante" } },
-        { "template": "produto", "dados": { "p": "yeah-maison-alhambra", "rotulo": "Pra ele que é *discreto*", "texto": "Fresco, limpo e perfeito pro calor" } },
-        { "template": "produto", "dados": { "p": "asad-bourbon-lattafa", "rotulo": "Pra ele que ama *baunilha*", "texto": "Bourbon, cacau e noz-moscada" } },
-        { "template": "grade", "dados": { "kicker": "Amigo secreto", "titulo": "Até *R$ 80*: miniaturas", "sub": "Miniaturas de 25ml por R$ 79,90", "itens": ["mini:fem-khamrah", "mini:fem-royal-amber", "mini:mas-fakhar-black", "mini:mas-club-de-nuit-iconic", "mini:fem-badee-al-oud-amethyst", "mini:mas-noble-ameer"], "semPreco": true } },
-        { "template": "como-comprar", "dados": {} }
+        {
+          "template": "anuncio",
+          "dados": {
+            "kicker": "Guia de Natal 2026",
+            "titulo": "O perfume certo|pra *cada pessoa*",
+            "sub": "Salva pra não esquecer na hora de comprar",
+            "fotos": [
+              "tharwah-gold-lattafa-pride",
+              "yara-lattafa",
+              "asad-bourbon-lattafa"
+            ],
+            "seta": true
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "yara-lattafa",
+            "rotulo": "Pra ela que ama *doce*",
+            "texto": "Orquídea, baunilha e aquele cheiro fofo que dura"
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "afeef-lattafa",
+            "rotulo": "Pra ela que é *chique*",
+            "texto": "Pêssego, flores brancas e praliné: elegância pura"
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "tharwah-gold-lattafa-pride",
+            "rotulo": "Pra ela que ama *luxo*",
+            "texto": "Frasco dourado e cheiro de festa"
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "9pm-afnan",
+            "rotulo": "Pra ele que quer *ser notado*",
+            "texto": "Doce, noturno e marcante"
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "yeah-maison-alhambra",
+            "rotulo": "Pra ele que é *discreto*",
+            "texto": "Fresco, limpo e perfeito pro calor"
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "asad-bourbon-lattafa",
+            "rotulo": "Pra ele que ama *baunilha*",
+            "texto": "Bourbon, cacau e noz-moscada"
+          }
+        },
+        {
+          "template": "grade",
+          "dados": {
+            "kicker": "Amigo secreto",
+            "titulo": "Até *R$ 80*: miniaturas",
+            "sub": "Miniaturas de 25ml por R$ 79,90",
+            "itens": [
+              "mini:fem-khamrah",
+              "mini:fem-royal-amber",
+              "mini:mas-fakhar-black",
+              "mini:mas-club-de-nuit-iconic",
+              "mini:fem-badee-al-oud-amethyst",
+              "mini:mas-noble-ameer"
+            ],
+            "semPreco": true
+          }
+        },
+        {
+          "template": "como-comprar",
+          "dados": {}
+        }
       ]
     },
     {
       "id": "carrossel-02-doce-fresco-marcante",
       "formato": "carrossel",
       "slides": [
-        { "template": "anuncio", "dados": { "kicker": "Descubra o seu", "titulo": "Doce, fresco|ou *marcante?*", "sub": "Arrasta e veja qual perfume combina com você", "fotos": ["atheeri-lattafa", "mayar-lattafa", "asad-lattafa"], "seta": true } },
-        { "template": "grade", "dados": { "kicker": "Time doce", "titulo": "Se você ama *doce*", "sub": "Baunilha, âmbar e flores cremosas", "itens": ["yara-lattafa", "atheeri-lattafa", "durrat-al-aroos-al-wataniah"] } },
-        { "template": "grade", "dados": { "kicker": "Time fresco", "titulo": "Se você ama *fresco*", "sub": "Leves, limpos e perfeitos pro calor de GV", "itens": ["mayar-lattafa", "yeah-maison-alhambra", "musamam-lattafa-pride"] } },
-        { "template": "grade", "dados": { "kicker": "Time marcante", "titulo": "Se você ama *presença*", "sub": "Pra ser lembrado depois que sai", "itens": ["asad-lattafa", "9pm-afnan", "club-de-nuit-woman-armaf"] } },
-        { "template": "como-comprar", "dados": { "titulo": "Qual é o *seu time?*" } }
+        {
+          "template": "anuncio",
+          "dados": {
+            "kicker": "Descubra o seu",
+            "titulo": "Doce, fresco|ou *marcante?*",
+            "sub": "Arrasta e veja qual perfume combina com você",
+            "fotos": [
+              "atheeri-lattafa",
+              "mayar-lattafa",
+              "asad-lattafa"
+            ],
+            "seta": true
+          }
+        },
+        {
+          "template": "grade",
+          "dados": {
+            "kicker": "Time doce",
+            "titulo": "Se você ama *doce*",
+            "sub": "Baunilha, âmbar e flores cremosas",
+            "itens": [
+              "yara-lattafa",
+              "atheeri-lattafa",
+              "durrat-al-aroos-al-wataniah"
+            ]
+          }
+        },
+        {
+          "template": "grade",
+          "dados": {
+            "kicker": "Time fresco",
+            "titulo": "Se você ama *fresco*",
+            "sub": "Leves, limpos e perfeitos pro calor de GV",
+            "itens": [
+              "mayar-lattafa",
+              "yeah-maison-alhambra",
+              "musamam-lattafa-pride"
+            ]
+          }
+        },
+        {
+          "template": "grade",
+          "dados": {
+            "kicker": "Time marcante",
+            "titulo": "Se você ama *presença*",
+            "sub": "Pra ser lembrado depois que sai",
+            "itens": [
+              "asad-lattafa",
+              "9pm-afnan",
+              "club-de-nuit-woman-armaf"
+            ]
+          }
+        },
+        {
+          "template": "como-comprar",
+          "dados": {
+            "titulo": "Qual é o *seu time?*"
+          }
+        }
       ]
     },
     {
       "id": "carrossel-03-femininos",
       "formato": "carrossel",
       "slides": [
-        { "template": "anuncio", "dados": { "kicker": "Coleção feminina", "titulo": "Femininos|*árabes originais*", "sub": "10 perfumes de 100ml. Arrasta e escolha o seu.", "fotos": ["her-confession-lattafa", "club-de-nuit-maleka-armaf", "yara-lattafa"], "seta": true } },
-        { "template": "produto", "dados": { "p": "club-de-nuit-maleka-armaf", "selo": { "grande": "Hit", "pequeno": "do momento" } } },
-        { "template": "produto", "dados": { "p": "her-confession-lattafa" } },
-        { "template": "produto", "dados": { "p": "atheeri-lattafa" } },
-        { "template": "produto", "dados": { "p": "afeef-lattafa" } },
-        { "template": "produto", "dados": { "p": "tharwah-gold-lattafa-pride" } },
-        { "template": "produto", "dados": { "p": "club-de-nuit-woman-armaf" } },
-        { "template": "produto", "dados": { "p": "musamam-lattafa-pride" } },
-        { "template": "produto", "dados": { "p": "yara-lattafa" } },
-        { "template": "produto", "dados": { "p": "durrat-al-aroos-al-wataniah" } },
-        { "template": "produto", "dados": { "p": "mayar-lattafa" } },
-        { "template": "como-comprar", "dados": {} }
+        {
+          "template": "anuncio",
+          "dados": {
+            "kicker": "Coleção feminina",
+            "titulo": "Femininos|*árabes originais*",
+            "sub": "10 perfumes de 100ml. Arrasta e escolha o seu.",
+            "fotos": [
+              "her-confession-lattafa",
+              "club-de-nuit-maleka-armaf",
+              "yara-lattafa"
+            ],
+            "seta": true
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "club-de-nuit-maleka-armaf",
+            "selo": {
+              "grande": "Hit",
+              "pequeno": "do momento"
+            }
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "her-confession-lattafa"
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "atheeri-lattafa"
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "afeef-lattafa"
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "tharwah-gold-lattafa-pride"
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "club-de-nuit-woman-armaf"
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "musamam-lattafa-pride"
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "yara-lattafa"
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "durrat-al-aroos-al-wataniah"
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "mayar-lattafa"
+          }
+        },
+        {
+          "template": "como-comprar",
+          "dados": {}
+        }
       ]
     },
     {
       "id": "carrossel-04-masculinos",
       "formato": "carrossel",
       "slides": [
-        { "template": "anuncio", "dados": { "kicker": "Coleção masculina", "titulo": "Masculinos|*árabes originais*", "sub": "4 perfumes de 100ml com entrega grátis em GV", "fotos": ["asad-lattafa", "9pm-afnan", "asad-bourbon-lattafa"], "seta": true } },
-        { "template": "produto", "dados": { "p": "9pm-afnan", "texto": "Lembrado sempre que se fala de Ultra Male" } },
-        { "template": "produto", "dados": { "p": "asad-lattafa", "texto": "A comparação famosa com Sauvage Elixir" } },
-        { "template": "produto", "dados": { "p": "asad-bourbon-lattafa" } },
-        { "template": "produto", "dados": { "p": "yeah-maison-alhambra" } },
-        { "template": "como-comprar", "dados": {} }
+        {
+          "template": "anuncio",
+          "dados": {
+            "kicker": "Coleção masculina",
+            "titulo": "Masculinos|*árabes originais*",
+            "sub": "4 perfumes de 100ml com entrega grátis em GV",
+            "fotos": [
+              "asad-lattafa",
+              "9pm-afnan",
+              "asad-bourbon-lattafa"
+            ],
+            "seta": true
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "9pm-afnan",
+            "texto": "Lembrado sempre que se fala de Ultra Male"
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "asad-lattafa",
+            "texto": "A comparação famosa com Sauvage Elixir"
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "asad-bourbon-lattafa"
+          }
+        },
+        {
+          "template": "produto",
+          "dados": {
+            "p": "yeah-maison-alhambra"
+          }
+        },
+        {
+          "template": "como-comprar",
+          "dados": {}
+        }
       ]
     },
     {
       "id": "carrossel-05-miniaturas",
       "formato": "carrossel",
       "slides": [
-        { "template": "anuncio", "dados": { "kicker": "Miniaturas 25ml", "titulo": "Mais de 40 perfumes|por *R$ 79,90*", "sub": "Inspiradas nos árabes e nos importados famosos. Ideal pra amigo secreto.", "fotos": ["mini:fem-khamrah", "mini:fem-tharwah-gold", "mini:mas-club-de-nuit-intense-man"], "seta": true } },
-        { "template": "grade", "dados": { "kicker": "Versões árabes · 25ml", "titulo": "Árabes *femininos*", "itens": ["mini:fem-khamrah", "mini:fem-fakhar-rose", "mini:fem-badee-al-oud-amethyst", "mini:fem-badee-al-oud-honor-glory", "mini:fem-tharwah-gold", "mini:fem-souvenir-bouquet", "mini:fem-royal-amber", "mini:fem-amber-rouge", "mini:fem-nebras", "mini:fem-dania", "mini:fem-al-noble-wazeer"], "colunas": 4, "semPreco": true, "rodape": "R$ 79,90 cada · entrega grátis em GV" } },
-        { "template": "grade", "dados": { "kicker": "Versões árabes · 25ml", "titulo": "Árabes *masculinos*", "itens": ["mini:mas-khamrah", "mini:mas-fakhar-black", "mini:mas-bade-e-al-oud-glory", "mini:mas-al-noble-wazeer", "mini:mas-spectre-ghost", "mini:mas-club-de-nuit-iconic", "mini:mas-club-de-nuit-intense-man", "mini:mas-the-kingdom", "mini:mas-nebras", "mini:mas-asad-bourbon", "mini:mas-noble-ameer"], "colunas": 4, "semPreco": true, "rodape": "R$ 79,90 cada · entrega grátis em GV" } },
-        { "template": "grade", "dados": { "kicker": "Inspiradas · 25ml", "titulo": "Inspiradas *femininas*", "itens": "@minis-inspiradas[0:15]", "colunas": 5, "semPreco": true, "rodape": "R$ 79,90 cada · entrega grátis em GV" } },
-        { "template": "grade", "dados": { "kicker": "Inspiradas · 25ml", "titulo": "Inspiradas *masculinas*", "itens": "@minis-inspiradas[15:]", "colunas": 3, "semPreco": true, "rodape": "R$ 79,90 cada · entrega grátis em GV" } },
-        { "template": "como-comprar", "dados": { "titulo": "Garanta a *sua*", "rodape": "Pergunte a disponibilidade no WhatsApp" } }
+        {
+          "template": "anuncio",
+          "dados": {
+            "kicker": "Miniaturas 25ml",
+            "titulo": "Mais de 40 perfumes|por *R$ 79,90*",
+            "sub": "Inspiradas nos árabes e nos importados famosos. Ideal pra amigo secreto.",
+            "fotos": [
+              "mini:fem-khamrah",
+              "mini:fem-tharwah-gold",
+              "mini:mas-club-de-nuit-intense-man"
+            ],
+            "seta": true
+          }
+        },
+        {
+          "template": "grade",
+          "dados": {
+            "kicker": "Versões árabes · 25ml",
+            "titulo": "Árabes *femininos*",
+            "itens": [
+              "mini:fem-khamrah",
+              "mini:fem-fakhar-rose",
+              "mini:fem-badee-al-oud-amethyst",
+              "mini:fem-badee-al-oud-honor-glory",
+              "mini:fem-tharwah-gold",
+              "mini:fem-souvenir-bouquet",
+              "mini:fem-royal-amber",
+              "mini:fem-amber-rouge",
+              "mini:fem-nebras",
+              "mini:fem-dania",
+              "mini:fem-al-noble-wazeer"
+            ],
+            "colunas": 4,
+            "semPreco": true,
+            "rodape": "R$ 79,90 cada · entrega grátis em GV"
+          }
+        },
+        {
+          "template": "grade",
+          "dados": {
+            "kicker": "Versões árabes · 25ml",
+            "titulo": "Árabes *masculinos*",
+            "itens": [
+              "mini:mas-khamrah",
+              "mini:mas-fakhar-black",
+              "mini:mas-bade-e-al-oud-glory",
+              "mini:mas-al-noble-wazeer",
+              "mini:mas-spectre-ghost",
+              "mini:mas-club-de-nuit-iconic",
+              "mini:mas-club-de-nuit-intense-man",
+              "mini:mas-the-kingdom",
+              "mini:mas-nebras",
+              "mini:mas-asad-bourbon",
+              "mini:mas-noble-ameer"
+            ],
+            "colunas": 4,
+            "semPreco": true,
+            "rodape": "R$ 79,90 cada · entrega grátis em GV"
+          }
+        },
+        {
+          "template": "grade",
+          "dados": {
+            "kicker": "Inspiradas · 25ml",
+            "titulo": "Inspiradas *femininas*",
+            "itens": "@minis-inspiradas[0:15]",
+            "colunas": 5,
+            "semPreco": true,
+            "rodape": "R$ 79,90 cada · entrega grátis em GV"
+          }
+        },
+        {
+          "template": "grade",
+          "dados": {
+            "kicker": "Inspiradas · 25ml",
+            "titulo": "Inspiradas *masculinas*",
+            "itens": "@minis-inspiradas[15:]",
+            "colunas": 3,
+            "semPreco": true,
+            "rodape": "R$ 79,90 cada · entrega grátis em GV"
+          }
+        },
+        {
+          "template": "como-comprar",
+          "dados": {
+            "titulo": "Garanta a *sua*",
+            "rodape": "Pergunte a disponibilidade no WhatsApp"
+          }
+        }
       ]
     },
-
     {
       "id": "story-01-enquete-arvore",
       "formato": "story",
       "template": "interacao",
-      "dados": { "titulo": "Qual vai pra *sua árvore*?", "fotos": ["her-confession-lattafa", "atheeri-lattafa"], "dica": "VOTE AQUI ↓" }
+      "dados": {
+        "titulo": "Qual vai pra *sua árvore*?",
+        "fotos": [
+          "her-confession-lattafa",
+          "atheeri-lattafa"
+        ],
+        "dica": "VOTE AQUI ↓"
+      }
     },
     {
       "id": "story-02-caixinha-parecido",
       "formato": "story",
       "template": "interacao",
-      "dados": { "titulo": "Me conta o perfume|que você *ama*", "sub": "Eu te indico um árabe da Legare|com a mesma vibe.", "dica": "RESPONDE AQUI ↓" }
+      "dados": {
+        "titulo": "Me conta o perfume|que você *ama*",
+        "sub": "Eu te indico um árabe da Legare|com a mesma vibe.",
+        "dica": "RESPONDE AQUI ↓"
+      }
     },
     {
       "id": "story-03-contagem-natal",
       "formato": "story",
       "template": "interacao",
-      "dados": { "kicker": "Natal 2026", "titulo": "Presente *garantido*|antes do Natal", "sub": "Entrega grátis em Governador Valadares.|Ative o lembrete e não fique sem.", "dica": "ATIVE O LEMBRETE ↓" }
+      "dados": {
+        "kicker": "Natal 2026",
+        "titulo": "Presente *garantido*|antes do Natal",
+        "sub": "Entrega grátis em Governador Valadares.|Ative o lembrete e não fique sem.",
+        "dica": "ATIVE O LEMBRETE ↓"
+      }
     },
     {
       "id": "story-04-como-comprar",
@@ -220,25 +904,61 @@
       "id": "story-05-maleka",
       "formato": "story",
       "template": "produto",
-      "dados": { "p": "club-de-nuit-maleka-armaf", "selo": { "grande": "Hit", "pequeno": "do momento" }, "kicker": "*O mais disputado*" }
+      "dados": {
+        "p": "club-de-nuit-maleka-armaf",
+        "selo": {
+          "grande": "Hit",
+          "pequeno": "do momento"
+        },
+        "kicker": "*O mais disputado*"
+      }
     },
     {
       "id": "story-06-pedido-saindo",
       "formato": "story",
       "template": "interacao",
-      "dados": { "kicker": "Entrega grátis em GV", "titulo": "Seu perfume|*chega hoje?*", "sub": "Pediu pelo WhatsApp, a gente entrega|em Governador Valadares sem custo.", "fotos": ["yara-lattafa", "asad-bourbon-lattafa"], "dica": "CHAMA NO LINK ↓" }
+      "dados": {
+        "kicker": "Entrega grátis em GV",
+        "titulo": "Seu perfume|*chega hoje?*",
+        "sub": "Pediu pelo WhatsApp, a gente entrega|em Governador Valadares sem custo.",
+        "fotos": [
+          "yara-lattafa",
+          "asad-bourbon-lattafa"
+        ],
+        "dica": "CHAMA NO LINK ↓"
+      }
     },
     {
       "id": "story-07-miniaturas",
       "formato": "story",
       "template": "grade",
-      "dados": { "kicker": "Amigo secreto", "titulo": "Miniaturas *R$ 79,90*", "sub": "Miniaturas de 25ml", "itens": ["mini:fem-khamrah", "mini:fem-fakhar-rose", "mini:fem-tharwah-gold", "mini:mas-club-de-nuit-intense-man", "mini:mas-asad-bourbon", "mini:mas-the-kingdom"], "semPreco": true }
+      "dados": {
+        "kicker": "Amigo secreto",
+        "titulo": "Miniaturas *R$ 79,90*",
+        "sub": "Miniaturas de 25ml",
+        "itens": [
+          "mini:fem-khamrah",
+          "mini:fem-fakhar-rose",
+          "mini:fem-tharwah-gold",
+          "mini:mas-club-de-nuit-intense-man",
+          "mini:mas-asad-bourbon",
+          "mini:mas-the-kingdom"
+        ],
+        "semPreco": true
+      }
     },
     {
       "id": "story-08-enquete-masculino",
       "formato": "story",
       "template": "interacao",
-      "dados": { "titulo": "Presente pra ele:|*doce ou fresco?*", "fotos": ["asad-bourbon-lattafa", "yeah-maison-alhambra"], "dica": "VOTE AQUI ↓" }
+      "dados": {
+        "titulo": "Presente pra ele:|*doce ou fresco?*",
+        "fotos": [
+          "asad-bourbon-lattafa",
+          "yeah-maison-alhambra"
+        ],
+        "dica": "VOTE AQUI ↓"
+      }
     },
     {
       "serie": "story-produto",

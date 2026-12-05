@@ -145,8 +145,55 @@ function renderEstatico(template, dados, formato) {
   }
 }
 
+// ------------------------------------------------------------ áudio dos reels
+// Narração: voz neural pt-BR (edge-tts). Trilha: MP3 de gerador/trilhas (Pixabay, licença livre).
+const VOZ = 'pt-BR-FranciscaNeural';
+const RITMO = '+15%';
+const duracaoAudio = (f) => +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString().trim();
+function narrar(texto) {
+  const dir = path.join(TMP, 'voz');
+  fs.mkdirSync(dir, { recursive: true });
+  const chave = Buffer.from(`${VOZ}|${RITMO}|${texto}`).toString('base64url').slice(-60);
+  const arq = path.join(dir, `${chave}.mp3`);
+  if (!fs.existsSync(arq)) execFileSync('python', [path.join(AQUI, 'narrar.py'), arq, VOZ, RITMO], { input: Buffer.from(texto, 'utf8') });
+  return { arq, dur: duracaoAudio(arq) };
+}
+// estica cada cena para caber a fala e devolve a lista de falas com o início de cada uma
+function encaixarFalas(cenas) {
+  const falas = [];
+  let t = 0;
+  for (const [i, c] of cenas.entries()) {
+    if (c.fala) {
+      const f = narrar(c.fala);
+      const ini = c.t_fala ?? (i === 0 ? 0.05 : 0.15);
+      c.dur = Math.max(c.dur, ini + f.dur + 0.3);
+      falas.push({ ...f, em: t + ini });
+    }
+    t += c.dur;
+  }
+  return { falas, total: t };
+}
+function mixarAudio(peca, falas, total, saida) {
+  const args = ['-y', '-loglevel', 'error'];
+  const tr = peca.trilha;
+  if (tr) args.push('-ss', String(tr.inicio || 0), '-t', String(total + 0.5), '-i', path.join(AQUI, 'trilhas', tr.arquivo));
+  for (const f of falas) args.push('-i', f.arq);
+  const base = tr ? 1 : 0;
+  const partes = falas.map((f, i) => `[${base + i}:a]adelay=${Math.round(f.em * 1000)}|${Math.round(f.em * 1000)}[v${i}]`);
+  const vozes = falas.map((_, i) => `[v${i}]`).join('');
+  partes.push(`${vozes}amix=inputs=${falas.length}:normalize=0,volume=1.15,asplit=2[voz][chave]`);
+  if (tr) {
+    partes.push(`[0:a]volume=${tr.volume ?? 0.5},afade=t=in:d=0.3,afade=t=out:st=${(total - 1.6).toFixed(2)}:d=1.6[mus]`);
+    partes.push(`[mus][chave]sidechaincompress=threshold=0.03:ratio=7:attack=15:release=350[duck]`);
+    partes.push(`[duck][voz]amix=inputs=2:normalize=0,alimiter=limit=0.95,atrim=0:${total.toFixed(2)}[a]`);
+  } else partes.push(`[voz]anull[a]`);
+  args.push('-filter_complex', partes.join(';'), '-map', '[a]', '-c:a', 'aac', '-b:a', '160k', '-ar', '44100', saida);
+  execFileSync('ffmpeg', args);
+}
+
 async function gerarReel(peca) {
   const cenas = peca.cenas.map((c) => resolver(c));
+  const { falas } = encaixarFalas(cenas);
   const { html, duracao } = T.reel(cenas);
   const tam = T.TAMANHOS.reel;
   const { page, fim } = await abrir(pagina(html, tam, T.RUNTIME), tam);
@@ -165,10 +212,18 @@ async function gerarReel(peca) {
   await page.screenshot({ path: path.join(dir, `${peca.id}-capa.jpg`), type: 'jpeg', quality: 90 });
   await fim();
   const saida = path.join(dir, `${peca.id}.mp4`);
+  const mudo = path.join(TMP, `${peca.id}-mudo.mp4`);
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(fps), '-i', path.join(pastaQ, 'q%04d.jpg'),
-    '-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', saida]);
+    '-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-pix_fmt', 'yuv420p', mudo]);
+  if (falas.length || peca.trilha) {
+    const audio = path.join(TMP, `${peca.id}.m4a`);
+    mixarAudio(peca, falas, duracao, audio);
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', mudo, '-i', audio, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'copy', '-shortest', '-movflags', '+faststart', saida]);
+    fs.rmSync(audio, { force: true });
+  } else fs.copyFileSync(mudo, saida);
+  fs.rmSync(mudo, { force: true });
   fs.rmSync(pastaQ, { recursive: true, force: true });
-  console.log(`  ✓ reels/${peca.id}.mp4 (${duracao.toFixed(1)}s, ${(fs.statSync(saida).size / 1e6).toFixed(1)} MB)`);
+  console.log(`  ✓ reels/${peca.id}.mp4 (${duracao.toFixed(1)}s, ${falas.length} falas, ${(fs.statSync(saida).size / 1e6).toFixed(1)} MB)`);
 }
 
 // ------------------------------------------------------------ peças

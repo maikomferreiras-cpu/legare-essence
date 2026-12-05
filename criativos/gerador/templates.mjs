@@ -11,19 +11,10 @@ const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').r
 // permite *destaque* em dourado e quebra de linha com |
 const rich = (s = '') => esc(s).replace(/\*(.+?)\*/g, '<span class="dourado">$1</span>').replace(/\|/g, '<br>');
 
-let seq = 0;
+// Logo oficial (foto de perfil da página, recortada em círculo): gerador/logo.png
+const LOGO = new URL('./logo.png', import.meta.url).href;
 export function logo(tam = 90) {
-  const id = 'lg' + seq++;
-  return `<svg width="${tam}" height="${tam}" viewBox="0 0 200 200" style="display:block">
-  <defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#a8822f"/><stop offset=".4" stop-color="#f3d88a"/><stop offset=".6" stop-color="#d4af37"/><stop offset="1" stop-color="#8f6b24"/></linearGradient>
-    <path id="${id}a" d="M 36 104 A 64 64 0 0 0 164 104"/></defs>
-  <circle cx="100" cy="100" r="100" fill="#0b0a09"/>
-  <circle cx="100" cy="100" r="90" fill="none" stroke="url(#${id})" stroke-width="2.2"/>
-  <circle cx="100" cy="100" r="84" fill="none" stroke="url(#${id})" stroke-width=".8" opacity=".6"/>
-  <text x="103" y="124" text-anchor="middle" font-family="Great Vibes" font-size="118" fill="url(#${id})">L</text>
-  <text font-family="Cormorant Garamond" font-weight="700" font-size="17" letter-spacing="5" fill="url(#${id})"><textPath href="#${id}a" startOffset="50%" text-anchor="middle">ESSENCE</textPath></text>
-</svg>`;
+  return `<img src="${LOGO}" width="${tam}" height="${tam}" style="display:block;border-radius:50%;box-shadow:0 6px 18px -6px rgba(0,0,0,.45)">`;
 }
 
 function topo({ y = 64, tam = 86, kicker = 'Árabes originais · Governador Valadares' } = {}) {
@@ -50,7 +41,7 @@ export function produto(p, o = {}, formato = 'feed') {
   if (!story && o.texto) { L.notas = 1078; L.texto = 1124; L.preco = 1168; L.rodape = 1268; L.arco.h = 580; L.marca = 920; L.nome = 956; }
   const kicker = o.rotulo ? null : (o.kicker ?? 'Árabes originais · Governador Valadares');
   return `<div class="tela creme moldura">
-    ${topo({ y: L.topo, kicker, tam: story ? 96 : 76 })}
+    ${topo({ y: L.topo, kicker, tam: story ? 132 : 92 })}
     ${o.rotulo ? `<div style="position:absolute;top:${story ? 300 : 196}px;left:80px;right:80px;text-align:center">
         <div class="nome" data-fit="880" style="font-size:${story ? 64 : 56}px;font-style:italic;font-weight:500;color:var(--marrom)">${rich(o.rotulo)}</div></div>` : ''}
     ${arco(p.img, L.arco)}
@@ -81,7 +72,7 @@ export function anuncio(o, formato = 'feed') {
       : fotos.map((img) => ({ img, x: 0, w: 520, h: hF, y: yFotos }));
   const arcos = lados.map((f) => `<div class="arco" style="top:${f.y}px;width:${f.w}px;height:${f.h}px;margin-left:${f.x}px;border:3px solid var(--creme);outline:2px solid var(--ouro)"><img src="${f.img}"></div>`).join('');
   return `<div class="tela creme moldura">
-    ${topo({ y: story ? 150 : 62, tam: story ? 96 : 76, kicker: o.kicker ?? 'Árabes originais · Governador Valadares' })}
+    ${topo({ y: story ? 150 : 62, tam: story ? 132 : 92, kicker: o.kicker ?? 'Árabes originais · Governador Valadares' })}
     <div style="position:absolute;left:70px;right:70px;top:${yTit}px;text-align:center">
       <div class="nome" style="font-size:${o.tamTitulo || (story ? 118 : 96)}px;line-height:.98">${rich(o.titulo)}</div>
       ${o.sub ? `<div class="ornamento" style="margin:26px 0 22px;font-size:26px">✦</div>
@@ -116,7 +107,7 @@ export function grade(o, formato = 'feed') {
         ${it.preco && !o.semPreco ? `<div style="font-size:${cols > 2 ? 20 : 26}px;font-weight:700;color:var(--ouro2);margin-top:4px">${fmt(it.preco)}</div>` : ''}
       </div></div>`).join('');
   return `<div class="tela creme moldura">
-    ${topo({ y: story ? 150 : 62, tam: story ? 96 : 70, kicker: o.kicker ?? 'Árabes originais · Governador Valadares' })}
+    ${topo({ y: story ? 150 : 62, tam: story ? 132 : 84, kicker: o.kicker ?? 'Árabes originais · Governador Valadares' })}
     <div style="position:absolute;left:70px;right:70px;top:${story ? 360 : 222}px;text-align:center">
       <div class="nome" data-fit="940" style="font-size:${story ? 92 : 74}px">${rich(o.titulo)}</div>
       ${o.sub ? `<div style="font-size:${story ? 30 : 25}px;margin-top:14px;font-weight:500">${rich(o.sub)}</div>` : ''}
@@ -137,7 +128,7 @@ export function cardapio(o, formato = 'feed') {
       <span style="flex:1;border-bottom:2px dotted rgba(184,145,63,.6);transform:translateY(-6px)"></span>
       <span style="font-weight:700;white-space:nowrap">${fmt(p.preco)}</span></div>`).join('');
   return `<div class="tela creme moldura">
-    ${topo({ y: story ? 150 : 62, tam: story ? 96 : 70, kicker: o.kicker ?? 'Árabes originais · Governador Valadares' })}
+    ${topo({ y: story ? 150 : 62, tam: story ? 132 : 84, kicker: o.kicker ?? 'Árabes originais · Governador Valadares' })}
     <div class="nome" style="position:absolute;left:0;right:0;top:${story ? 360 : 222}px;font-size:${story ? 96 : 76}px">${rich(o.titulo)}</div>
     <div style="position:absolute;left:110px;right:110px;top:${story ? 520 : 330}px;display:flex;flex-direction:column;gap:${story ? 16 : 17}px">${linhas}</div>
     <div class="rodape" style="top:${story ? 1560 : 1252}px">${o.rodape ? rich(o.rodape) : 'Originais · 100ml · ' + ENTREGA}</div>
@@ -174,7 +165,7 @@ export function interacao(o) {
   const fotos = o.fotos || [];
   const temFotos = fotos.length > 0;
   return `<div class="tela creme moldura">
-    ${topo({ y: 150, tam: 90, kicker: o.kicker ?? 'Árabes originais · Governador Valadares' })}
+    ${topo({ y: 150, tam: 132, kicker: o.kicker ?? 'Árabes originais · Governador Valadares' })}
     <div style="position:absolute;left:80px;right:80px;top:${temFotos ? 370 : 470}px;text-align:center">
       <div class="nome" style="font-size:${o.tamTitulo || (temFotos ? 96 : 120)}px;line-height:1">${rich(o.titulo)}</div>
       ${o.sub ? `<div style="font-size:${temFotos ? 32 : 40}px;margin-top:28px;font-weight:500;line-height:1.4">${rich(o.sub)}</div>` : ''}
