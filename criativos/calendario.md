@@ -10,21 +10,22 @@ Hashtags base (somar às de cada post): `#perfumearabe #perfumesarabes #governad
 
 | Data | Hora | Tipo | Peça | Status |
 |---|---|---|---|---|
-| 05/12 (sáb) | 10:00 | story | [story-06-cardapio-precos.jpg](stories/story-06-cardapio-precos.jpg) | pronto |
-| 05/12 (sáb) | 19:30 | reel | [reel-01-estoque-final.mp4](reels/reel-01-estoque-final.mp4) | pronto |
+| 05/12 (sáb) | 10:00 | story | [story-produto-atheeri.jpg](stories/story-produto-atheeri.jpg) | pronto |
+| 05/12 (sáb) | 19:30 | reel | [reel-01-queridinhos.mp4](reels/reel-01-queridinhos.mp4) | pronto |
 | 05/12 (sáb) | 20:00 | story | [story-04-como-comprar.jpg](stories/story-04-como-comprar.jpg) | pronto |
 | 06/12 (dom) | 12:00 | carrossel | [carrossel-03-femininos](carrosseis/carrossel-03-femininos/) | pronto |
 | 06/12 (dom) | 18:00 | story | [story-01-enquete-arvore.jpg](stories/story-01-enquete-arvore.jpg) | pronto |
 | 07/12 (seg) | 12:00 | story | [story-produto-asad.jpg](stories/story-produto-asad.jpg) | pronto |
 | 07/12 (seg) | 19:30 | reel | [reel-02-lembra-sauvage-elixir.mp4](reels/reel-02-lembra-sauvage-elixir.mp4) | pronto |
 | 07/12 (seg) | 20:00 | story | [story-02-caixinha-parecido.jpg](stories/story-02-caixinha-parecido.jpg) | pronto |
-| 08/12 (ter) | 12:00 | feed | [feed-02-cardapio-precos.jpg](feed/feed-02-cardapio-precos.jpg) | pronto |
+| 08/12 (ter) | 12:00 | feed | [feed-produto-yara.jpg](feed/feed-produto-yara.jpg) | pronto |
 | 08/12 (ter) | 19:00 | story | [story-produto-her-confession.jpg](stories/story-produto-her-confession.jpg) | pronto |
-| 09/12 (qua) | 12:00 | story | [story-05-maleka-ultima.jpg](stories/story-05-maleka-ultima.jpg) | pronto |
+| 09/12 (qua) | 12:00 | story | [story-05-maleka.jpg](stories/story-05-maleka.jpg) | pronto |
 | 09/12 (qua) | 19:30 | reel | [reel-03-top5-femininos.mp4](reels/reel-03-top5-femininos.mp4) | pronto |
 | 10/12 (qui) | 12:00 | carrossel | [carrossel-01-guia-presente-natal](carrosseis/carrossel-01-guia-presente-natal/) | pronto |
 | 10/12 (qui) | 19:00 | story | [story-08-enquete-masculino.jpg](stories/story-08-enquete-masculino.jpg) | pronto |
 | 11/12 (sex) | 12:00 | story | [story-07-miniaturas.jpg](stories/story-07-miniaturas.jpg) | pronto |
+| 11/12 (sex) | 19:00 | story | [story-06-pedido-saindo.jpg](stories/story-06-pedido-saindo.jpg) | pronto |
 | 11/12 (sex) | 19:30 | reel | [reel-07-miniaturas-79.mp4](reels/reel-07-miniaturas-79.mp4) | pronto |
 | 12/12 (sáb) | 12:00 | carrossel | [carrossel-04-masculinos](carrosseis/carrossel-04-masculinos/) | pronto |
 | 12/12 (sáb) | 19:00 | story | [story-produto-9pm.jpg](stories/story-produto-9pm.jpg) | pronto |
@@ -42,8 +43,8 @@ Hashtags base (somar às de cada post): `#perfumearabe #perfumesarabes #governad
 | 18/12 (sex) | 19:30 | reel | [reel-06-lembra-ultra-male.mp4](reels/reel-06-lembra-ultra-male.mp4) | pronto |
 | 19/12 (sáb) | 12:00 | feed | [feed-produto-club-de-nuit-maleka.jpg](feed/feed-produto-club-de-nuit-maleka.jpg) | pronto |
 | 19/12 (sáb) | 19:00 | story | [story-03-contagem-natal.jpg](stories/story-03-contagem-natal.jpg) | pronto |
-| 20/12 (dom) | 12:00 | story | [story-06-cardapio-precos.jpg](stories/story-06-cardapio-precos.jpg) | pronto |
-| 20/12 (dom) | 19:30 | feed | [feed-01-estoque-final.jpg](feed/feed-01-estoque-final.jpg) | pronto |
+| 20/12 (dom) | 12:00 | story | [story-06-pedido-saindo.jpg](stories/story-06-pedido-saindo.jpg) | pronto |
+| 20/12 (dom) | 19:30 | feed | [feed-01-arabes-originais.jpg](feed/feed-01-arabes-originais.jpg) | pronto |
 | 21/12 (seg) | 12:00 | feed | [feed-03-miniaturas.jpg](feed/feed-03-miniaturas.jpg) | pronto |
 | 21/12 (seg) | 19:00 | story | [story-07-miniaturas.jpg](stories/story-07-miniaturas.jpg) | pronto |
 | 22/12 (ter) | 12:00 | story | [story-01-enquete-arvore.jpg](stories/story-01-enquete-arvore.jpg) | pronto |
@@ -56,22 +57,25 @@ Hashtags base (somar às de cada post): `#perfumearabe #perfumesarabes #governad
 
 ### 05/12 (sáb) · 19:30 · reel
 
-**Peça:** [reels/reel-01-estoque-final.mp4](reels/reel-01-estoque-final.mp4) · capa: [reels/reel-01-estoque-final-capa.jpg](reels/reel-01-estoque-final-capa.jpg)  
+**Peça:** [reels/reel-01-queridinhos.mp4](reels/reel-01-queridinhos.mp4) · capa: [reels/reel-01-queridinhos-capa.jpg](reels/reel-01-queridinhos-capa.jpg)  
 **CTA:** WhatsApp + link da bio · **Status:** pronto
 **Obs.:** Colocar um áudio em alta do Instagram ao publicar (o vídeo vai sem som).
 
 ```text
-A Legare Essence vai encerrar as atividades. 🤍
+Os perfumes que todo mundo está pedindo aqui na Legare 🔥
 
-Foram meses trazendo perfumes árabes originais para Governador Valadares, e agora chegou a hora de dizer até logo. O que está no vídeo é tudo o que sobrou: os últimos frascos de 100ml, com preço de estoque final.
+💛 Her Confession: o queridinho delas
+✨ Atheeri: o que viralizou
+🖤 9PM: o preferido deles
+🦁 Asad: o que chama atenção por onde passa
 
-Quando acabar, acabou. Não vamos repor.
-
-📍 Entrega grátis em GV ou retirada
+Todos árabes originais, 100ml, com entrega grátis em Governador Valadares.
 💳 Pix, link de cartão ou cartão na entrega
-📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio para ver o catálogo
+📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio
 
-#estoquefinal #lattafa #armaf #presentedenatal #perfumearabe #perfumesarabes #governadorvaladares #gv #valadares #perfumeoriginal #legareessence
+Qual desses é o seu? Comenta 👇
+
+#maispedidos #lattafa #afnan #perfumeimportado #presentedenatal #perfumearabe #perfumesarabes #governadorvaladares #gv #valadares #perfumeoriginal #legareessence
 ```
 
 ### 06/12 (dom) · 12:00 · carrossel
@@ -80,11 +84,9 @@ Quando acabar, acabou. Não vamos repor.
 **CTA:** WhatsApp + link da bio · **Status:** pronto
 
 ```text
-Femininos árabes originais: o que ainda tem no estoque final 👇
+Femininos árabes originais que estão saindo muito por aqui 👇
 
-Arrasta e escolhe o seu. Tem doce (Yara, Atheeri, Durrat), tem fresco (Mayar, Musamam), tem marcante (Club de Nuit Woman) e tem o queridinho Her Confession.
-
-⚠️ Club de Nuit Maleka: só 1 unidade.
+Arrasta e escolhe o seu. Tem doce (Yara, Atheeri, Durrat), tem fresco (Mayar, Musamam), tem marcante (Club de Nuit Woman), tem o queridinho Her Confession e o disputado Club de Nuit Maleka.
 
 Todos com 100ml e entrega grátis em Governador Valadares.
 📲 (33) 99805-6536 · catálogo no link da bio
@@ -113,19 +115,19 @@ Você já sentiu o Asad? Conta aqui 👇
 
 ### 08/12 (ter) · 12:00 · feed
 
-**Peça:** [feed/feed-02-cardapio-precos.jpg](feed/feed-02-cardapio-precos.jpg)  
-**CTA:** Salvar + WhatsApp · **Status:** pronto
+**Peça:** [feed/feed-produto-yara.jpg](feed/feed-produto-yara.jpg)  
+**CTA:** WhatsApp · **Status:** pronto
 
 ```text
-Todos os preços do estoque final, sem precisar perguntar 💛
+Yara, da Lattafa: o frasco rosa mais famoso dos perfumes árabes 💗
 
-Salva esse post pra consultar depois.
+Orquídea, tangerina e baunilha. Doce, fofo e cheiroso o dia inteiro, do tipo que faz perguntarem "que cheiro bom é esse?".
 
-Todos originais, frasco de 100ml, com entrega grátis em Governador Valadares. Pagamento por Pix, link de cartão ou cartão na entrega.
+100ml original · R$ 229,90
+📍 Entrega grátis em GV · Pix ou cartão
+📲 (33) 99805-6536
 
-📲 (33) 99805-6536 · catálogo com fotos e notas no link da bio
-
-#lattafa #armaf #afnan #maisonalhambra #presentedenatal #perfumearabe #perfumesarabes #governadorvaladares #gv #valadares #perfumeoriginal #legareessence
+#yara #lattafa #perfumefeminino #perfumedoce #perfumearabe #perfumesarabes #governadorvaladares #gv #valadares #perfumeoriginal #legareessence
 ```
 
 ### 09/12 (qua) · 19:30 · reel
@@ -135,13 +137,13 @@ Todos originais, frasco de 100ml, com entrega grátis em Governador Valadares. P
 **Obs.:** Áudio em alta, ritmo rápido.
 
 ```text
-Top 5 femininos do nosso estoque final ✨
+Top 5 femininos que mais arrancam elogio ✨
 
 5. Yara: o rosa fofo e doce
 4. Tharwah Gold: luxo dourado
 3. Her Confession: delicado e inesquecível
 2. Atheeri: o queridinho das redes
-1. Club de Nuit Maleka: lichia, íris e praliné… e só 1 unidade
+1. Club de Nuit Maleka: lichia, íris e praliné, o mais disputado do momento
 
 Qual seria o seu nº 1? Comenta aqui 👇
 
@@ -199,7 +201,7 @@ Pergunta pelo seu favorito:
 ```text
 Presente pra ele resolvido 🖤
 
-Os 4 masculinos árabes do estoque final:
+Os 4 masculinos árabes que eles mais pedem:
 • 9PM (Afnan): doce e noturno, sempre lembrado quando se fala de Ultra Male
 • Asad (Lattafa): forte, a comparação famosa com Sauvage Elixir
 • Asad Bourbon (Lattafa): baunilha bourbon e cacau
@@ -326,35 +328,35 @@ O 9PM, da Afnan, é sempre lembrado quando o assunto é Ultra Male: maçã, cane
 
 **Peça:** [feed/feed-produto-club-de-nuit-maleka.jpg](feed/feed-produto-club-de-nuit-maleka.jpg)  
 **CTA:** WhatsApp · **Status:** pronto
-**Obs.:** Se a Maleka já tiver sido vendida, trocar por feed/feed-produto-her-confession.jpg.
+**Obs.:** Se a Maleka já tiver sido vendida, trocar por feed/feed-produto-her-confession.jpg (e adiantar a do dia 23).
 
 ```text
-Club de Nuit Maleka: última unidade 👑
+Club de Nuit Maleka: o mais disputado do momento 👑
 
-Lichia, íris e praliné. Um dos lançamentos árabes mais comentados, e aqui só sobrou 1 frasco.
+Lichia, íris e praliné. Um dos lançamentos árabes mais comentados, e aqui ele não para na prateleira.
 
 R$ 299,90 · 100ml original
 📍 Entrega grátis em GV
-📲 Quem chamar primeiro leva: (33) 99805-6536
+📲 Garanta o seu: (33) 99805-6536
 
-#maleka #clubdenuit #armaf #perfumefeminino #ultimaunidade #perfumearabe #perfumesarabes #governadorvaladares #gv #valadares #perfumeoriginal #legareessence
+#maleka #clubdenuit #armaf #perfumefeminino #lancamento #perfumearabe #perfumesarabes #governadorvaladares #gv #valadares #perfumeoriginal #legareessence
 ```
 
 ### 20/12 (dom) · 19:30 · feed
 
-**Peça:** [feed/feed-01-estoque-final.jpg](feed/feed-01-estoque-final.jpg)  
+**Peça:** [feed/feed-01-arabes-originais.jpg](feed/feed-01-arabes-originais.jpg)  
 **CTA:** WhatsApp + link da bio · **Status:** pronto
 
 ```text
-Faltam poucos dias para o Natal, e poucos frascos no estoque 🎄
+Os árabes que GV inteira está usando 🔥
 
-A Legare Essence está encerrando, e esses são os últimos perfumes árabes originais da loja. Garanta o seu presente (ou o seu mimo) antes que acabe.
+Perfume árabe original, com cheiro de importado de luxo, presença e fixação de quem não passa despercebido. Pra dar de presente no Natal ou pra se dar de presente.
 
 📍 Entrega grátis em Governador Valadares
 💳 Pix, link de cartão ou cartão na entrega
 📲 (33) 99805-6536 · catálogo no link da bio
 
-#estoquefinal #presentedenatal #natal2026 #perfumearabe #perfumesarabes #governadorvaladares #gv #valadares #perfumeoriginal #legareessence
+#perfumeimportado #presentedenatal #natal2026 #perfumearabe #perfumesarabes #governadorvaladares #gv #valadares #perfumeoriginal #legareessence
 ```
 
 ### 21/12 (seg) · 12:00 · feed
@@ -411,15 +413,16 @@ Her Confession, da Lattafa: canela, tuberosa e baunilha. Delicado de perto, ines
 
 | Data | Hora | Peça | O que fazer |
 |---|---|---|---|
-| 05/12 (sáb) | 10:00 | [story-06-cardapio-precos.jpg](stories/story-06-cardapio-precos.jpg) | Sticker de link: catálogo (link da bio). |
+| 05/12 (sáb) | 10:00 | [story-produto-atheeri.jpg](stories/story-produto-atheeri.jpg) | Sticker de link: WhatsApp. Compartilhar o reel do dia em seguida. |
 | 05/12 (sáb) | 20:00 | [story-04-como-comprar.jpg](stories/story-04-como-comprar.jpg) | Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo antes. |
 | 06/12 (dom) | 18:00 | [story-01-enquete-arvore.jpg](stories/story-01-enquete-arvore.jpg) | Sticker de enquete no espaço de baixo: "Her Confession" x "Atheeri". Depois, responder quem votou. |
 | 07/12 (seg) | 12:00 | [story-produto-asad.jpg](stories/story-produto-asad.jpg) | Sticker de link: WhatsApp. Texto opcional: "lembra Sauvage Elixir 👀". |
 | 07/12 (seg) | 20:00 | [story-02-caixinha-parecido.jpg](stories/story-02-caixinha-parecido.jpg) | Caixinha de perguntas: "Qual perfume você ama?". Responder cada uma com um árabe do estoque, em story (prova de atendimento). |
 | 08/12 (ter) | 19:00 | [story-produto-her-confession.jpg](stories/story-produto-her-confession.jpg) | Sticker de link: WhatsApp. |
-| 09/12 (qua) | 12:00 | [story-05-maleka-ultima.jpg](stories/story-05-maleka-ultima.jpg) | Sticker de link: WhatsApp. Se vender, postar "Vendida! 🖤" por cima (prova social). |
+| 09/12 (qua) | 12:00 | [story-05-maleka.jpg](stories/story-05-maleka.jpg) | Sticker de link: WhatsApp. Texto opcional: "o mais disputado 👑". |
 | 10/12 (qui) | 19:00 | [story-08-enquete-masculino.jpg](stories/story-08-enquete-masculino.jpg) | Sticker de enquete: "Doce (Asad Bourbon)" x "Fresco (Yeah!)". |
 | 11/12 (sex) | 12:00 | [story-07-miniaturas.jpg](stories/story-07-miniaturas.jpg) | Sticker de link: WhatsApp. Texto: "amigo secreto resolvido". |
+| 11/12 (sex) | 19:00 | [story-06-pedido-saindo.jpg](stories/story-06-pedido-saindo.jpg) | Sticker de link: WhatsApp. |
 | 12/12 (sáb) | 19:00 | [story-produto-9pm.jpg](stories/story-produto-9pm.jpg) | Sticker de link: WhatsApp. |
 | 13/12 (dom) | 12:00 | [story-03-contagem-natal.jpg](stories/story-03-contagem-natal.jpg) | Sticker de contagem regressiva "Natal" (25/12) no espaço de baixo. |
 | 14/12 (seg) | 12:00 | [story-produto-yara.jpg](stories/story-produto-yara.jpg) | Sticker de link: WhatsApp. |
@@ -428,7 +431,7 @@ Her Confession, da Lattafa: canela, tuberosa e baunilha. Delicado de perto, ines
 | 17/12 (qui) | 19:00 | [story-produto-mayar.jpg](stories/story-produto-mayar.jpg) | Sticker de link: WhatsApp. Texto: "fresco pro calor de GV". |
 | 18/12 (sex) | 12:00 | [story-04-como-comprar.jpg](stories/story-04-como-comprar.jpg) | Sticker de link: WhatsApp. |
 | 19/12 (sáb) | 19:00 | [story-03-contagem-natal.jpg](stories/story-03-contagem-natal.jpg) | Contagem regressiva para o Natal + sticker de link WhatsApp. |
-| 20/12 (dom) | 12:00 | [story-06-cardapio-precos.jpg](stories/story-06-cardapio-precos.jpg) | Riscar com o pincel os perfumes que já esgotaram (prova de que está acabando de verdade). Sticker de link: WhatsApp. |
+| 20/12 (dom) | 12:00 | [story-06-pedido-saindo.jpg](stories/story-06-pedido-saindo.jpg) | Sticker de link: WhatsApp https://wa.me/5533998056536. Se tiver entrega no dia, postar foto real do pacote saindo (com autorização do cliente, sem dados dele). |
 | 21/12 (seg) | 19:00 | [story-07-miniaturas.jpg](stories/story-07-miniaturas.jpg) | Sticker de link: WhatsApp. |
 | 22/12 (ter) | 12:00 | [story-01-enquete-arvore.jpg](stories/story-01-enquete-arvore.jpg) | Enquete de novo, agora com os que ainda restam (gerar outra versão se algum esgotar). |
 | 23/12 (qua) | 19:00 | [story-03-contagem-natal.jpg](stories/story-03-contagem-natal.jpg) | Última chamada: "ainda dá tempo pra entrega em GV amanhã" (só se o dono confirmar que entrega no dia 24). |

@@ -1,6 +1,6 @@
 # Criativos do Instagram · Legare Essence
 
-Artes de venda do estoque final para o @legareessence: reels, posts de feed, carrosséis e stories, mais o calendário com as legendas até 24/12/2026. Nada aqui é publicado sozinho: as peças estão prontas para agendar.
+Artes de venda para o @legareessence: reels, posts de feed, carrosséis e stories, mais o calendário com as legendas até 24/12/2026. Nada aqui é publicado sozinho: as peças estão prontas para agendar.
 
 ## O que tem aqui
 
@@ -53,8 +53,8 @@ Os dados vêm do catálogo do site, então preço, foto e nome estão sempre igu
 
 Copie uma entrada de `pecas.json` e mude o `id` e os textos. Templates disponíveis:
 
-- Estáticos (`feed`, `story`, slides de `carrossel`): `produto`, `anuncio` (capa/aviso com até 3 fotos em arco), `grade` (2 a 15 produtos ou miniaturas), `cardapio` (lista de preços), `como-comprar`, `interacao` (story com espaço para enquete, caixinha ou contagem).
-- Cenas de `reel`: `gancho` (texto grande nos 2 primeiros segundos), `produto` (foto com zoom lento, nome, notas e preço; aceita `rank` e `topo`), `lista` (preços aparecendo um a um), `escolha` (grade 2x2 numerada, "qual você levaria?"), `pontos` (3 motivos), `final` (logo e WhatsApp).
+- Estáticos (`feed`, `story`, slides de `carrossel`): `produto`, `anuncio` (capa/aviso com até 3 fotos em arco), `grade` (2 a 15 produtos ou miniaturas), `como-comprar`, `interacao` (story com espaço para enquete, caixinha ou contagem).
+- Cenas de `reel`: `gancho` (texto grande nos 2 primeiros segundos), `produto` (foto com zoom lento, nome, notas e preço; aceita `rank` e `topo`), `escolha` (grade 2x2 numerada, "qual você levaria?"), `pontos` (3 motivos), `final` (logo e WhatsApp).
 
 Referências: id do produto, `mini:<nome-do-arquivo-da-foto>` para miniaturas, ou os grupos `@100ml`, `@femininos`, `@masculinos`, `@minis-arabes`, `@minis-inspiradas` (com fatia: `@minis-arabes[0:12]`). Texto entre `*asteriscos*` fica dourado e `|` quebra a linha.
 
@@ -66,4 +66,4 @@ Creme e bege com dourado e preto, como o feed atual; foto do produto em arco (ja
 
 - Venda só em Governador Valadares: sempre "entrega grátis em GV", nunca "envio para todo o Brasil".
 - "Lembra X" só para as comparações que a pesquisa registrou (Asad e Sauvage Elixir; 9PM e Ultra Male), sempre como comparação e nunca como "cópia".
-- "Última unidade" só quando for verdade (hoje, só a Club de Nuit Maleka).
+- Tom de loja em ritmo forte, vendendo muito: sem falar em encerramento, "estoque final" ou "últimas unidades", e sem post de lista de preços (decisão do dono em 05/12/2026). O preço aparece só na arte de cada perfume.

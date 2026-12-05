@@ -26,7 +26,7 @@ export function logo(tam = 90) {
 </svg>`;
 }
 
-function topo({ y = 64, tam = 86, kicker = 'Estoque final · últimas unidades' } = {}) {
+function topo({ y = 64, tam = 86, kicker = 'Árabes originais · Governador Valadares' } = {}) {
   return `<div class="topo" style="top:${y}px">${logo(tam)}
     <div class="marca">LEGARE ESSENCE</div>
     ${kicker ? `<div class="kicker">${rich(kicker)}</div>` : ''}</div>`;
@@ -48,7 +48,7 @@ export function produto(p, o = {}, formato = 'feed') {
     ? { topo: 150, arco: { top: 380, w: 700, h: 760 }, marca: 1190, nome: 1232, notas: 1356, texto: 1412, preco: 1500, rodape: 1610 }
     : { topo: 62, arco: { top: 300, w: 640, h: 600 }, marca: 940, nome: 976, notas: 1082, texto: null, preco: 1140, rodape: 1252 };
   if (!story && o.texto) { L.notas = 1078; L.texto = 1124; L.preco = 1168; L.rodape = 1268; L.arco.h = 580; L.marca = 920; L.nome = 956; }
-  const kicker = o.rotulo ? null : (o.kicker ?? 'Estoque final · últimas unidades');
+  const kicker = o.rotulo ? null : (o.kicker ?? 'Árabes originais · Governador Valadares');
   return `<div class="tela creme moldura">
     ${topo({ y: L.topo, kicker, tam: story ? 96 : 76 })}
     ${o.rotulo ? `<div style="position:absolute;top:${story ? 300 : 196}px;left:80px;right:80px;text-align:center">
@@ -81,7 +81,7 @@ export function anuncio(o, formato = 'feed') {
       : fotos.map((img) => ({ img, x: 0, w: 520, h: hF, y: yFotos }));
   const arcos = lados.map((f) => `<div class="arco" style="top:${f.y}px;width:${f.w}px;height:${f.h}px;margin-left:${f.x}px;border:3px solid var(--creme);outline:2px solid var(--ouro)"><img src="${f.img}"></div>`).join('');
   return `<div class="tela creme moldura">
-    ${topo({ y: story ? 150 : 62, tam: story ? 96 : 76, kicker: o.kicker ?? 'Estoque final · últimas unidades' })}
+    ${topo({ y: story ? 150 : 62, tam: story ? 96 : 76, kicker: o.kicker ?? 'Árabes originais · Governador Valadares' })}
     <div style="position:absolute;left:70px;right:70px;top:${yTit}px;text-align:center">
       <div class="nome" style="font-size:${o.tamTitulo || (story ? 118 : 96)}px;line-height:.98">${rich(o.titulo)}</div>
       ${o.sub ? `<div class="ornamento" style="margin:26px 0 22px;font-size:26px">✦</div>
@@ -116,7 +116,7 @@ export function grade(o, formato = 'feed') {
         ${it.preco && !o.semPreco ? `<div style="font-size:${cols > 2 ? 20 : 26}px;font-weight:700;color:var(--ouro2);margin-top:4px">${fmt(it.preco)}</div>` : ''}
       </div></div>`).join('');
   return `<div class="tela creme moldura">
-    ${topo({ y: story ? 150 : 62, tam: story ? 96 : 70, kicker: o.kicker ?? 'Estoque final · últimas unidades' })}
+    ${topo({ y: story ? 150 : 62, tam: story ? 96 : 70, kicker: o.kicker ?? 'Árabes originais · Governador Valadares' })}
     <div style="position:absolute;left:70px;right:70px;top:${story ? 360 : 222}px;text-align:center">
       <div class="nome" data-fit="940" style="font-size:${story ? 92 : 74}px">${rich(o.titulo)}</div>
       ${o.sub ? `<div style="font-size:${story ? 30 : 25}px;margin-top:14px;font-weight:500">${rich(o.sub)}</div>` : ''}
@@ -137,7 +137,7 @@ export function cardapio(o, formato = 'feed') {
       <span style="flex:1;border-bottom:2px dotted rgba(184,145,63,.6);transform:translateY(-6px)"></span>
       <span style="font-weight:700;white-space:nowrap">${fmt(p.preco)}</span></div>`).join('');
   return `<div class="tela creme moldura">
-    ${topo({ y: story ? 150 : 62, tam: story ? 96 : 70, kicker: o.kicker ?? 'Estoque final · últimas unidades' })}
+    ${topo({ y: story ? 150 : 62, tam: story ? 96 : 70, kicker: o.kicker ?? 'Árabes originais · Governador Valadares' })}
     <div class="nome" style="position:absolute;left:0;right:0;top:${story ? 360 : 222}px;font-size:${story ? 96 : 76}px">${rich(o.titulo)}</div>
     <div style="position:absolute;left:110px;right:110px;top:${story ? 520 : 330}px;display:flex;flex-direction:column;gap:${story ? 16 : 17}px">${linhas}</div>
     <div class="rodape" style="top:${story ? 1560 : 1252}px">${o.rodape ? rich(o.rodape) : 'Originais · 100ml · ' + ENTREGA}</div>
@@ -164,7 +164,7 @@ export function comoComprar(o = {}, formato = 'feed') {
         <div><div style="font-size:${story ? 36 : 31}px;font-weight:700;color:#fbf3e2">${rich(t)}</div>
         <div style="font-size:${story ? 28 : 24}px;color:#d9c7a4;margin-top:6px">${rich(s)}</div></div></div>`).join('')}
     </div>
-    <div class="rodape" style="top:${story ? 1600 : 1210}px">${rich(o.rodape || 'Estoque final: *quando acabar, acabou*')}</div>
+    <div class="rodape" style="top:${story ? 1600 : 1210}px">${rich(o.rodape || 'Entrega grátis em *Governador Valadares*')}</div>
   </div>`;
 }
 
@@ -174,7 +174,7 @@ export function interacao(o) {
   const fotos = o.fotos || [];
   const temFotos = fotos.length > 0;
   return `<div class="tela creme moldura">
-    ${topo({ y: 150, tam: 90, kicker: o.kicker ?? 'Estoque final · últimas unidades' })}
+    ${topo({ y: 150, tam: 90, kicker: o.kicker ?? 'Árabes originais · Governador Valadares' })}
     <div style="position:absolute;left:80px;right:80px;top:${temFotos ? 370 : 470}px;text-align:center">
       <div class="nome" style="font-size:${o.tamTitulo || (temFotos ? 96 : 120)}px;line-height:1">${rich(o.titulo)}</div>
       ${o.sub ? `<div style="font-size:${temFotos ? 32 : 40}px;margin-top:28px;font-weight:500;line-height:1.4">${rich(o.sub)}</div>` : ''}
@@ -184,7 +184,7 @@ export function interacao(o) {
         <div class="serif" style="font-size:46px;font-weight:600;margin-top:24px;color:var(--preto)">${esc(f.nome)}</div>
         ${f.preco ? `<div style="font-size:26px;font-weight:700;color:var(--ouro)">${fmt(f.preco)}</div>` : ''}</div>`).join('')}
     </div>` : ''}
-    <div style="position:absolute;left:0;right:0;top:${temFotos ? 1500 : 960}px;text-align:center;font-size:22px;letter-spacing:.3em;font-weight:700;color:var(--ouro)">${esc(o.dica || '')}</div>
+    <div style="position:absolute;left:0;right:0;top:${temFotos ? 1500 : 1180}px;text-align:center;font-size:22px;letter-spacing:.3em;font-weight:700;color:var(--ouro)">${esc(o.dica || '')}</div>
   </div>`;
 }
 

@@ -2,14 +2,16 @@
   "_como_usar": "Cada peça vira um arquivo em feed/, stories/, carrosseis/<id>/ ou reels/. Referências: id do produto (catalogo/estoque.json), 'mini:<nome-da-foto>' para miniaturas, ou grupos '@100ml', '@femininos', '@masculinos', '@minis-arabes', '@minis-inspiradas' (com fatia opcional, ex.: '@minis-arabes[0:12]'). Texto entre *asteriscos* fica dourado; | quebra a linha. 'serie' gera uma peça por produto do grupo. Gerar: cd criativos/gerador && node gerar.mjs",
   "pecas": [
     {
-      "id": "reel-01-estoque-final",
+      "id": "reel-01-queridinhos",
       "formato": "reel",
       "capa": 1.2,
       "cenas": [
-        { "tipo": "gancho", "dur": 2.4, "kicker": "Legare Essence · GV", "texto": "A loja vai *fechar.*", "sub": "Esses são os últimos frascos.", "fundo": "atheeri-lattafa", "sem_anim": true },
-        { "tipo": "lista", "dur": 6.4, "titulo": "Estoque *final*", "itens": "@100ml", "passo": 0.3, "gap": 18, "topoLista": 400 },
-        { "tipo": "produto", "dur": 2.6, "p": "club-de-nuit-maleka-armaf", "topo": "Maleka: *só 1 unidade*" },
-        { "tipo": "final", "dur": 3.2, "texto": "Quando acabar, *acabou.*", "sub": "WhatsApp ou link na bio|Entrega grátis em GV" }
+        { "tipo": "gancho", "dur": 2.4, "kicker": "Legare Essence · GV", "texto": "Os perfumes que *todo mundo* está pedindo", "sub": "e o motivo é simples: cheiro de rico", "fundo": "atheeri-lattafa", "sem_anim": true, "tam": 104 },
+        { "tipo": "produto", "dur": 2.2, "p": "her-confession-lattafa", "topo": "O *queridinho* delas", "t_preco": 0.7 },
+        { "tipo": "produto", "dur": 2.2, "p": "atheeri-lattafa", "topo": "O que *viralizou*", "t_preco": 0.7 },
+        { "tipo": "produto", "dur": 2.2, "p": "9pm-afnan", "topo": "O *preferido* deles", "t_preco": 0.7 },
+        { "tipo": "produto", "dur": 2.2, "p": "asad-lattafa", "topo": "O que *chama atenção*", "t_preco": 0.7 },
+        { "tipo": "final", "dur": 3.0, "texto": "Garanta o *seu*", "sub": "Entrega grátis em GV|Pix ou cartão" }
       ]
     },
     {
@@ -28,12 +30,12 @@
       "formato": "reel",
       "capa": 1.0,
       "cenas": [
-        { "tipo": "gancho", "dur": 2.3, "kicker": "Estoque final", "texto": "Top 5 femininos que *arrancam elogio*", "sub": "o nº 1 só tem 1 unidade", "fundo": "her-confession-lattafa", "sem_anim": true, "tam": 104 },
+        { "tipo": "gancho", "dur": 2.3, "kicker": "Legare Essence", "texto": "Top 5 femininos que *arrancam elogio*", "sub": "o nº 1 está voando", "fundo": "her-confession-lattafa", "sem_anim": true, "tam": 104 },
         { "tipo": "produto", "dur": 2.2, "p": "yara-lattafa", "rank": 5, "t_preco": 0.7 },
         { "tipo": "produto", "dur": 2.2, "p": "tharwah-gold-lattafa-pride", "rank": 4, "t_preco": 0.7 },
         { "tipo": "produto", "dur": 2.2, "p": "her-confession-lattafa", "rank": 3, "t_preco": 0.7 },
         { "tipo": "produto", "dur": 2.2, "p": "atheeri-lattafa", "rank": 2, "t_preco": 0.7 },
-        { "tipo": "produto", "dur": 2.6, "p": "club-de-nuit-maleka-armaf", "rank": 1, "topo": "*última unidade*", "t_preco": 0.7 },
+        { "tipo": "produto", "dur": 2.6, "p": "club-de-nuit-maleka-armaf", "rank": 1, "topo": "*o mais disputado*", "t_preco": 0.7 },
         { "tipo": "final", "dur": 3.0, "texto": "Qual é o *seu*?", "sub": "Comenta aqui ou chama no WhatsApp|Entrega grátis em GV" }
       ]
     },
@@ -91,21 +93,15 @@
     },
 
     {
-      "id": "feed-01-estoque-final",
+      "id": "feed-01-arabes-originais",
       "formato": "feed",
       "template": "anuncio",
       "dados": {
-        "titulo": "Os *últimos frascos*|da Legare Essence",
-        "sub": "A loja vai encerrar. Perfumes árabes originais|com entrega grátis em Governador Valadares.",
+        "titulo": "Os árabes que|*GV inteira* está usando",
+        "sub": "Perfumes árabes originais com entrega grátis|em Governador Valadares.",
         "fotos": ["atheeri-lattafa", "her-confession-lattafa", "9pm-afnan"],
-        "faixa": "Quando acabar, acabou"
+        "faixa": "Chama no WhatsApp e garanta o seu"
       }
-    },
-    {
-      "id": "feed-02-cardapio-precos",
-      "formato": "feed",
-      "template": "cardapio",
-      "dados": { "titulo": "Todos os *preços*", "itens": "@100ml" }
     },
     {
       "id": "feed-03-miniaturas",
@@ -157,8 +153,8 @@
       "id": "carrossel-03-femininos",
       "formato": "carrossel",
       "slides": [
-        { "template": "anuncio", "dados": { "kicker": "Estoque final", "titulo": "Femininos|*árabes originais*", "sub": "10 perfumes de 100ml. Arrasta e escolha o seu.", "fotos": ["her-confession-lattafa", "club-de-nuit-maleka-armaf", "yara-lattafa"], "seta": true } },
-        { "template": "produto", "dados": { "p": "club-de-nuit-maleka-armaf", "selo": { "grande": "1", "pequeno": "unidade" } } },
+        { "template": "anuncio", "dados": { "kicker": "Coleção feminina", "titulo": "Femininos|*árabes originais*", "sub": "10 perfumes de 100ml. Arrasta e escolha o seu.", "fotos": ["her-confession-lattafa", "club-de-nuit-maleka-armaf", "yara-lattafa"], "seta": true } },
+        { "template": "produto", "dados": { "p": "club-de-nuit-maleka-armaf", "selo": { "grande": "Hit", "pequeno": "do momento" } } },
         { "template": "produto", "dados": { "p": "her-confession-lattafa" } },
         { "template": "produto", "dados": { "p": "atheeri-lattafa" } },
         { "template": "produto", "dados": { "p": "afeef-lattafa" } },
@@ -175,7 +171,7 @@
       "id": "carrossel-04-masculinos",
       "formato": "carrossel",
       "slides": [
-        { "template": "anuncio", "dados": { "kicker": "Estoque final", "titulo": "Masculinos|*árabes originais*", "sub": "4 perfumes de 100ml com entrega grátis em GV", "fotos": ["asad-lattafa", "9pm-afnan", "asad-bourbon-lattafa"], "seta": true } },
+        { "template": "anuncio", "dados": { "kicker": "Coleção masculina", "titulo": "Masculinos|*árabes originais*", "sub": "4 perfumes de 100ml com entrega grátis em GV", "fotos": ["asad-lattafa", "9pm-afnan", "asad-bourbon-lattafa"], "seta": true } },
         { "template": "produto", "dados": { "p": "9pm-afnan", "texto": "Lembrado sempre que se fala de Ultra Male" } },
         { "template": "produto", "dados": { "p": "asad-lattafa", "texto": "A comparação famosa com Sauvage Elixir" } },
         { "template": "produto", "dados": { "p": "asad-bourbon-lattafa" } },
@@ -206,7 +202,7 @@
       "id": "story-02-caixinha-parecido",
       "formato": "story",
       "template": "interacao",
-      "dados": { "titulo": "Me conta o perfume|que você *ama*", "sub": "Eu te indico um árabe do estoque final|com a mesma vibe.", "dica": "RESPONDE AQUI ↓" }
+      "dados": { "titulo": "Me conta o perfume|que você *ama*", "sub": "Eu te indico um árabe da Legare|com a mesma vibe.", "dica": "RESPONDE AQUI ↓" }
     },
     {
       "id": "story-03-contagem-natal",
@@ -221,16 +217,16 @@
       "dados": {}
     },
     {
-      "id": "story-05-maleka-ultima",
+      "id": "story-05-maleka",
       "formato": "story",
       "template": "produto",
-      "dados": { "p": "club-de-nuit-maleka-armaf", "selo": { "grande": "1", "pequeno": "unidade" }, "kicker": "*Última unidade*" }
+      "dados": { "p": "club-de-nuit-maleka-armaf", "selo": { "grande": "Hit", "pequeno": "do momento" }, "kicker": "*O mais disputado*" }
     },
     {
-      "id": "story-06-cardapio-precos",
+      "id": "story-06-pedido-saindo",
       "formato": "story",
-      "template": "cardapio",
-      "dados": { "titulo": "Todos os *preços*", "itens": "@100ml" }
+      "template": "interacao",
+      "dados": { "kicker": "Entrega grátis em GV", "titulo": "Seu perfume|*chega hoje?*", "sub": "Pediu pelo WhatsApp, a gente entrega|em Governador Valadares sem custo.", "fotos": ["yara-lattafa", "asad-bourbon-lattafa"], "dica": "CHAMA NO LINK ↓" }
     },
     {
       "id": "story-07-miniaturas",
