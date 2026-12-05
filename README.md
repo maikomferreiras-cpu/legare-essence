@@ -1,6 +1,6 @@
 # Legare Essence — catálogo
 
-Catálogo de uma página com o estoque final da Legare Essence (perfumes árabes originais e miniaturas 25ml).
+Catálogo de uma página da Legare Essence (perfumes árabes originais e miniaturas 25ml).
 Cada perfume tem foto, notas e preço, e o botão leva direto para o WhatsApp com a mensagem pronta.
 
 ## Atualizar o catálogo

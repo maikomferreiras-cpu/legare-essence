@@ -4,7 +4,7 @@ import { loja } from '../data/loja';
 
 const Hero = () => (
   <section id="home" className="hero">
-    <div className="hero-badge">Estoque final · últimas unidades</div>
+    <div className="hero-badge">Árabes originais · entrega grátis em GV</div>
     <h1 className="hero-titulo">Legare Essence</h1>
     <div className="hero-linha" />
     <p className="hero-frase">{loja.frase}</p>
