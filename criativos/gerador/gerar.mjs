@@ -20,6 +20,7 @@ fs.mkdirSync(TMP, { recursive: true });
 
 const args = process.argv.slice(2);
 const semVideo = args.includes('--sem-video');
+const previa = args.includes('--previa'); // reels: só um quadro por cena em .tmp/previa (para revisar sem gerar o vídeo)
 const fps = args.includes('--fps') ? +args[args.indexOf('--fps') + 1] : 24;
 const filtros = args.filter((a, i) => !a.startsWith('--') && args[i - 1] !== '--fps');
 
@@ -84,6 +85,7 @@ function lista(ref) {
 function resolver(d) {
   const o = { ...d };
   if (o.p) o.p = item(o.p);
+  if (typeof o.foto === 'string') o.foto = item(o.foto).img;
   if (typeof o.fundo === 'string' && !o.fundo.startsWith('file:')) o.fundo = item(o.fundo).img;
   for (const k of ['itens', 'fotos']) {
     if (o[k] !== undefined && (typeof o[k] === 'string' || (Array.isArray(o[k]) && o[k].some((x) => typeof x === 'string' && (PRODUTOS[x] || x.startsWith('mini:') || x.startsWith('@'))))))
@@ -141,6 +143,7 @@ function renderEstatico(template, dados, formato) {
     case 'cardapio': return T.cardapio(d, fmtT);
     case 'como-comprar': return T.comoComprar(d, fmtT);
     case 'interacao': return T.interacao(d);
+    case 'frase': return T.frase(d, fmtT);
     default: throw new Error('Template desconhecido: ' + template);
   }
 }
@@ -198,6 +201,19 @@ async function gerarReel(peca) {
   const tam = T.TAMANHOS.reel;
   const { page, fim } = await abrir(pagina(html, tam, T.RUNTIME), tam);
   await page.evaluate('window.__montar()');
+  if (previa) {
+    const dirP = path.join(TMP, 'previa');
+    fs.mkdirSync(dirP, { recursive: true });
+    let t0 = 0;
+    for (const [i, c] of cenas.entries()) {
+      await page.evaluate(`window.__ir(${t0 + c.dur * 0.7})`);
+      await page.screenshot({ path: path.join(dirP, `${peca.id}-${i + 1}.jpg`), type: 'jpeg', quality: 80 });
+      t0 += c.dur;
+    }
+    await fim();
+    console.log(`  ✓ prévia em .tmp/previa (${cenas.length} cenas, ${duracao.toFixed(1)}s)`);
+    return;
+  }
   const pastaQ = path.join(TMP, peca.id);
   fs.rmSync(pastaQ, { recursive: true, force: true });
   fs.mkdirSync(pastaQ, { recursive: true });
@@ -214,7 +230,7 @@ async function gerarReel(peca) {
   const saida = path.join(dir, `${peca.id}.mp4`);
   const mudo = path.join(TMP, `${peca.id}-mudo.mp4`);
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(fps), '-i', path.join(pastaQ, 'q%04d.jpg'),
-    '-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-pix_fmt', 'yuv420p', mudo]);
+    '-c:v', 'libx264', '-preset', 'slow', '-crf', String(peca.crf ?? 25), '-pix_fmt', 'yuv420p', mudo]);
   if (falas.length || peca.trilha) {
     const audio = path.join(TMP, `${peca.id}.m4a`);
     mixarAudio(peca, falas, duracao, audio);

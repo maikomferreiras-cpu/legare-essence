@@ -1,6 +1,6 @@
 # Criativos do Instagram · Legare Essence
 
-Artes de venda para o @legareessence: reels, posts de feed, carrosséis e stories, mais o calendário com as legendas até 24/12/2026. Nada aqui é publicado sozinho: as peças estão prontas para agendar.
+Artes de venda para o @legareessence: reels, posts de feed, carrosséis e stories, mais o calendário com as legendas até 05/01/2027 (de 07/12 em diante, 5 publicações por dia: story 10h de produto, feed ou carrossel 12h, story 15h de interação, reel 19h30 e story 21h de prova/oferta). Nada aqui é publicado sozinho: as peças estão prontas para agendar.
 
 ## O que tem aqui
 
@@ -27,6 +27,7 @@ npx playwright install chromium   # só se o Chromium do Playwright não estiver
 node gerar.mjs           # gera tudo (cerca de 5 a 8 minutos com os reels)
 node gerar.mjs --sem-video        # só as imagens (cerca de 2 minutos)
 node gerar.mjs reel-03 feed-01    # só as peças cujo id contém esses textos
+node gerar.mjs --previa reel-14    # reels: só 1 quadro por cena em gerador/.tmp/previa, para revisar sem gerar o vídeo
 node calendario.mjs      # refaz o calendario.md e avisa se alguma peça do calendário não existe
 ```
 
@@ -53,8 +54,8 @@ Os dados vêm do catálogo do site, então preço, foto e nome estão sempre igu
 
 Copie uma entrada de `pecas.json` e mude o `id` e os textos. Templates disponíveis:
 
-- Estáticos (`feed`, `story`, slides de `carrossel`): `produto`, `anuncio` (capa/aviso com até 3 fotos em arco), `grade` (2 a 15 produtos ou miniaturas), `como-comprar`, `interacao` (story com espaço para enquete, caixinha ou contagem).
-- Cenas de `reel`: `gancho` (texto grande nos 2 primeiros segundos), `produto` (foto com zoom lento, nome, notas e preço; aceita `rank` e `topo`), `escolha` (grade 2x2 numerada, "qual você levaria?"), `pontos` (3 motivos), `final` (logo e WhatsApp).
+- Estáticos (`feed`, `story`, slides de `carrossel`): `produto`, `anuncio` (capa/aviso com até 3 fotos em arco), `grade` (2 a 15 produtos ou miniaturas), `como-comprar` (também serve de slide de dicas: passe `titulo` e `passos`), `frase` (texto forte centralizado, fundo claro ou `escuro`, com `foto` opcional), `interacao` (story com espaço para enquete, caixinha, quiz ou contagem; aceita 1 a 3 `fotos` e `opcoes` em lista A/B/C/D).
+- Cenas de `reel`: `gancho` (texto grande nos 2 primeiros segundos), `produto` (foto com zoom lento, nome, notas e preço; aceita `rank` e `topo`), `escolha` (grade 2x2 numerada, "qual você levaria?"), `pontos` (3 motivos), `duelo` (dois produtos lado a lado com `VS`, `ou` ou `+` no meio; `rotulos` e `precos` opcionais), `detalhe` (zoom no frasco, com `origem`, `de` e `ate`), `final` (logo e WhatsApp).
 
 Referências: id do produto, `mini:<nome-do-arquivo-da-foto>` para miniaturas, ou os grupos `@100ml`, `@femininos`, `@masculinos`, `@minis-arabes`, `@minis-inspiradas` (com fatia: `@minis-arabes[0:12]`). Texto entre `*asteriscos*` fica dourado e `|` quebra a linha.
 
@@ -62,6 +63,8 @@ Referências: id do produto, `mini:<nome-do-arquivo-da-foto>` para miniaturas, o
 
 - **Narração:** cada cena do reel tem um campo `fala` em `pecas.json`. A voz é `pt-BR-FranciscaNeural` (ritmo +15%), gerada por `gerador/narrar.py`. A cena se estica sozinha até a fala terminar. Nomes estrangeiros vão escritos como se falam (`Atiêri`, `Náine pi ém`, `Rér Confécham`, `Assád`). A fala não aparece na tela.
 - **Trilha:** campo `trilha` do reel (`arquivo` em `gerador/trilhas/`, `inicio` em segundos, `volume`). A música abaixa sozinha quando a voz entra (ducking) e some no final. Faixas e licença em `gerador/trilhas/CREDITOS.md`.
+- Compressão: `crf` 25 por padrão (cada MP4 fica entre 2 e 5 MB); para um reel específico, use `"crf"` na peça.
+- Trilhas novas: só do Pixabay e sem o selo "Content ID Registered" na página da faixa (as faixas com esse selo podem gerar reivindicação de direitos no Instagram).
 - Para trocar a música por um áudio em alta do Instagram, basta baixar o volume do som original no editor do app ao postar. A narração continua.
 
 ## Identidade

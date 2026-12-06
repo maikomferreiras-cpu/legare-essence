@@ -140,3 +140,6 @@ body {
 /* ajustes de legibilidade */
 .serif, .nome, .selo b { font-variant-numeric: lining-nums; font-feature-settings: "lnum" 1; }
 .creme .dourado { background: linear-gradient(135deg, #7d5a1c 0%, #b8913f 45%, #a07a2c 70%, #7d5a1c 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* faixa do topo nas cenas de reel: dourado sólido para ler sobre qualquer foto */
+.topo-reel .dourado { background: none; color: var(--ouro2); -webkit-background-clip: initial; background-clip: initial; }

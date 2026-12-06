@@ -62,8 +62,8 @@ export function anuncio(o, formato = 'feed') {
   const story = formato === 'story';
   const H = story ? 1920 : 1350;
   const fotos = (o.fotos || []).map((f) => f.img || f);
-  const yTit = story ? 330 : 230;
-  const yFotos = story ? 860 : 640;
+  const yTit = story ? 410 : 230;
+  const yFotos = story ? 920 : 640;
   const hF = story ? 620 : 470;
   const lados = fotos.length === 3
     ? [{ img: fotos[1], x: -300, w: 330, h: hF * .78, y: yFotos + hF * .18 }, { img: fotos[2], x: 300, w: 330, h: hF * .78, y: yFotos + hF * .18 }, { img: fotos[0], x: 0, w: 420, h: hF, y: yFotos }]
@@ -96,7 +96,7 @@ export function grade(o, formato = 'feed') {
   const linhas = Math.ceil(n / cols);
   const W = 1080, gap = 22, margem = 80;
   const cw = (W - margem * 2 - gap * (cols - 1)) / cols;
-  const topoGrade = story ? 560 : (o.sub ? 380 : 330);
+  const topoGrade = story ? 620 : (o.sub ? 380 : 330);
   const espaco = (story ? 1520 : 1215) - topoGrade;
   const ch = Math.min(cw * (linhas === 1 ? 2.0 : 1.25), (espaco - gap * (linhas - 1)) / linhas);
   const cards = o.itens.map((it) => `<div style="width:${cw}px;height:${ch}px;position:relative;border-radius:${cw / 2}px ${cw / 2}px 12px 12px;overflow:hidden;outline:2px solid var(--ouro);outline-offset:5px">
@@ -108,7 +108,7 @@ export function grade(o, formato = 'feed') {
       </div></div>`).join('');
   return `<div class="tela creme moldura">
     ${topo({ y: story ? 150 : 62, tam: story ? 132 : 84, kicker: o.kicker ?? 'Árabes originais · Governador Valadares' })}
-    <div style="position:absolute;left:70px;right:70px;top:${story ? 360 : 222}px;text-align:center">
+    <div style="position:absolute;left:70px;right:70px;top:${story ? 410 : 222}px;text-align:center">
       <div class="nome" data-fit="940" style="font-size:${story ? 92 : 74}px">${rich(o.titulo)}</div>
       ${o.sub ? `<div style="font-size:${story ? 30 : 25}px;margin-top:14px;font-weight:500">${rich(o.sub)}</div>` : ''}
     </div>
@@ -159,6 +159,27 @@ export function comoComprar(o = {}, formato = 'feed') {
   </div>`;
 }
 
+// ---------------------------------------------------------------- frase (texto forte centralizado, com foto opcional)
+// o: {kicker, titulo, sub, foto, escuro, faixa, tamTitulo}
+export function frase(o, formato = 'feed') {
+  const story = formato === 'story';
+  const foto = o.foto ? (o.foto.img || o.foto) : null;
+  const H = story ? 1920 : 1350;
+  const fw = story ? 520 : 400, fh = story ? 640 : 470;
+  const yFoto = story ? 1020 : 760;
+  return `<div class="tela ${o.escuro ? 'noite' : 'creme'} moldura">
+    ${topo({ y: story ? 150 : 62, tam: story ? 132 : 92, kicker: o.kicker ?? 'Árabes originais · Governador Valadares' })}
+    <div style="position:absolute;left:90px;right:90px;top:${story ? 400 : 230}px;bottom:${foto ? H - yFoto + 30 : (story ? 300 : 150)}px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center">
+      <div class="nome" style="font-size:${o.tamTitulo || (story ? 124 : 100)}px;line-height:1">${rich(o.titulo)}</div>
+      ${o.sub ? `<div class="ornamento" style="margin:30px 0 24px;font-size:26px">✦</div>
+      <div style="font-size:${story ? 40 : 31}px;line-height:1.45;font-weight:500">${rich(o.sub)}</div>` : ''}
+    </div>
+    ${foto ? arco(foto, { top: yFoto, w: fw, h: fh }) : ''}
+    ${o.faixa ? `<div class="faixa" style="bottom:${story ? 200 : 64}px">${rich(o.faixa)}</div>` : ''}
+    ${o.dica ? `<div style="position:absolute;left:0;right:0;bottom:${story ? (foto ? 130 : 300) : 110}px;text-align:center;font-size:22px;letter-spacing:.3em;font-weight:700;color:var(--ouro)">${esc(o.dica)}</div>` : ''}
+  </div>`;
+}
+
 // ---------------------------------------------------------------- story de interação (enquete, caixinha, contagem)
 // o: {titulo, sub, fotos:[{img,nome}], sticker: 'enquete'|'caixinha'|'contagem'}
 export function interacao(o) {
@@ -170,12 +191,15 @@ export function interacao(o) {
       <div class="nome" style="font-size:${o.tamTitulo || (temFotos ? 96 : 120)}px;line-height:1">${rich(o.titulo)}</div>
       ${o.sub ? `<div style="font-size:${temFotos ? 32 : 40}px;margin-top:28px;font-weight:500;line-height:1.4">${rich(o.sub)}</div>` : ''}
     </div>
-    ${temFotos ? `<div style="position:absolute;left:0;right:0;top:${o.sub ? 700 : 640}px;display:flex;justify-content:center;gap:40px">
-      ${fotos.map((f) => `<div style="text-align:center"><div style="width:460px;height:660px;border-radius:230px 230px 16px 16px;overflow:hidden;outline:2px solid var(--ouro);outline-offset:8px"><img src="${f.img}" style="width:100%;height:100%;object-fit:cover"></div>
-        <div class="serif" style="font-size:46px;font-weight:600;margin-top:24px;color:var(--preto)">${esc(f.nome)}</div>
-        ${f.preco ? `<div style="font-size:26px;font-weight:700;color:var(--ouro)">${fmt(f.preco)}</div>` : ''}</div>`).join('')}
+    ${temFotos ? `<div style="position:absolute;left:0;right:0;top:${o.sub ? 700 : 640}px;display:flex;justify-content:center;gap:${fotos.length > 2 ? 26 : 40}px">
+      ${fotos.map((f) => { const fw = fotos.length > 2 ? 290 : fotos.length === 1 ? 560 : 460; const fh = fotos.length > 2 ? 480 : 660; return `<div style="text-align:center;width:${fw}px"><div style="width:${fw}px;height:${fh}px;border-radius:${fw / 2}px ${fw / 2}px 16px 16px;overflow:hidden;outline:2px solid var(--ouro);outline-offset:8px"><img src="${f.img}" style="width:100%;height:100%;object-fit:cover"></div>
+        <div class="serif" data-fit="${fw}" style="font-size:${fotos.length > 2 ? 38 : 46}px;font-weight:600;margin-top:24px;color:var(--preto)">${esc(f.nome)}</div>
+        ${f.preco && o.precos !== false ? `<div style="font-size:26px;font-weight:700;color:var(--ouro)">${fmt(f.preco)}</div>` : ''}</div>`; }).join('')}
     </div>` : ''}
-    <div style="position:absolute;left:0;right:0;top:${temFotos ? 1500 : 1180}px;text-align:center;font-size:22px;letter-spacing:.3em;font-weight:700;color:var(--ouro)">${esc(o.dica || '')}</div>
+    ${o.opcoes ? `<div style="position:absolute;left:120px;right:120px;top:${o.topoOpcoes || (temFotos ? 1290 : 860)}px;display:flex;flex-direction:column;gap:22px">
+      ${o.opcoes.map((t, i) => `<div style="border:2px solid var(--ouro);border-radius:999px;padding:20px 34px;font-size:36px;font-weight:600;color:var(--marrom);background:rgba(255,255,255,.4);display:flex;gap:22px;align-items:center"><span class="serif dourado" style="font-size:44px;font-weight:700">${'ABCDEF'[i]}</span><span>${rich(t)}</span></div>`).join('')}
+    </div>` : ''}
+    <div style="position:absolute;left:0;right:0;top:${o.topoDica || (temFotos ? 1500 : 1180)}px;text-align:center;font-size:22px;letter-spacing:.3em;font-weight:700;color:var(--ouro)">${esc(o.dica || '')}</div>
   </div>`;
 }
 
@@ -193,9 +217,9 @@ const cenaHTML = {
     </div>`,
   produto: (c) => `
     <img src="${c.p.img}" data-a="kb" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
-    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,11,8,.6) 0%,rgba(14,11,8,0) 20%,rgba(14,11,8,0) 40%,rgba(14,11,8,.9) 60%,rgba(14,11,8,.97) 72%,rgba(14,11,8,.98) 100%)"></div>
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,11,8,.85) 0%,rgba(14,11,8,.6) 16%,rgba(14,11,8,0) 30%,rgba(14,11,8,0) 40%,rgba(14,11,8,.9) 60%,rgba(14,11,8,.97) 72%,rgba(14,11,8,.98) 100%)"></div>
     ${c.topo ? `<div data-a="down" data-t=".05" data-d=".4" style="position:absolute;left:70px;right:70px;top:230px;text-align:center">
-       <div class="nome" data-fit="940" style="font-size:${c.tamTopo || 76}px;font-style:italic;font-weight:500;text-shadow:0 2px 6px rgba(0,0,0,.9),0 0 30px rgba(0,0,0,.8)">${rich(c.topo)}</div></div>` : ''}
+       <div class="nome topo-reel" data-fit="880" style="display:inline-block;font-size:${c.tamTopo || 76}px;font-style:italic;font-weight:500;padding:12px 40px 20px;border-radius:999px;background:rgba(14,11,8,.72);border:1.5px solid rgba(232,196,104,.55)">${rich(c.topo)}</div></div>` : ''}
     ${c.rank ? `<div data-a="pop" data-t=".05" data-d=".4" class="serif dourado" style="position:absolute;left:80px;top:210px;font-size:220px;font-weight:700;line-height:1">#${c.rank}</div>` : ''}
     <div style="position:absolute;left:60px;right:60px;top:1250px;text-align:center">
       <div class="label-marca" data-a="up" data-t=".2" data-d=".4" style="color:var(--ouro2)">${esc(c.p.marca)}${c.p.ml ? ' · ' + c.p.ml + 'ml' : ''}</div>
@@ -226,6 +250,29 @@ const cenaHTML = {
           ${p.preco ? `<div style="font-size:26px;font-weight:700;color:var(--ouro2)">${fmt(p.preco)}</div>` : ''}</div></div>`).join('')}
     </div>
     ${c.rodape ? `<div data-a="up" data-t="1.2" data-d=".4" style="position:absolute;left:0;right:0;top:1740px;text-align:center;font-size:40px;font-weight:600;color:#f3e7cf">${rich(c.rodape)}</div>` : ''}`,
+  duelo: (c) => `
+    <div style="position:absolute;left:60px;right:60px;top:${c.topoTitulo || 210}px;text-align:center">
+      ${c.kicker ? `<div class="kicker" data-a="fade" data-t="0" data-d=".3" style="margin-bottom:22px">${rich(c.kicker)}</div>` : ''}
+      <div class="nome" data-a="up" data-t="0" data-d=".4" style="font-size:${c.tam || 92}px;line-height:1">${rich(c.titulo)}</div></div>
+    <div style="position:absolute;left:60px;right:60px;top:600px;display:flex;justify-content:center;gap:60px">
+      ${c.itens.map((p, i) => `<div data-a="${i ? 'right' : 'left'}" data-t="${.25 + i * .2}" data-d=".4" style="width:440px;text-align:center">
+        <div style="height:820px;border-radius:220px 220px 14px 14px;overflow:hidden;outline:2px solid var(--ouro2);outline-offset:7px"><img src="${p.img}" style="width:100%;height:100%;object-fit:cover"></div>
+        <div class="serif" data-fit="440" style="font-size:62px;font-weight:600;color:#fbf3e2;margin-top:34px;line-height:1">${esc(p.nome)}</div>
+        ${c.rotulos ? `<div style="font-size:30px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--ouro2);margin-top:14px">${rich(c.rotulos[i])}</div>` : ''}
+        ${c.precos && p.preco ? `<div style="margin-top:20px"><span class="preco" style="font-size:36px;padding:10px 28px 12px">${fmt(p.preco)}</span></div>` : ''}
+      </div>`).join('')}
+    </div>
+    <div data-a="pop" data-t=".7" data-d=".35" class="serif" style="position:absolute;left:50%;top:930px;margin-left:-80px;width:160px;height:160px;border-radius:50%;background:var(--escuro);border:3px solid var(--ouro2);color:var(--ouro2);font-size:${(c.sinal || 'VS').length > 1 ? 66 : 96}px;font-weight:700;display:flex;align-items:center;justify-content:center;line-height:1">${esc(c.sinal || 'VS')}</div>
+    ${c.rodape ? `<div data-a="up" data-t="1.1" data-d=".4" style="position:absolute;left:60px;right:60px;top:1700px;text-align:center;font-size:44px;font-weight:600;color:#f3e7cf;line-height:1.3">${rich(c.rodape)}</div>` : ''}`,
+  detalhe: (c) => `
+    <img src="${c.p.img}" data-a="zd" data-de="${c.de ?? 1.25}" data-ate="${c.ate ?? 1.6}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:${c.origem || '50% 40%'}">
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,11,8,.8) 0%,rgba(14,11,8,.5) 15%,rgba(14,11,8,0) 28%,rgba(14,11,8,0) 62%,rgba(14,11,8,.85) 82%,rgba(14,11,8,.95) 100%)"></div>
+    ${c.topo ? `<div data-a="down" data-t=".05" data-d=".4" style="position:absolute;left:70px;right:70px;top:230px;text-align:center">
+       <div class="nome topo-reel" data-fit="880" style="display:inline-block;font-size:${c.tamTopo || 76}px;font-style:italic;font-weight:500;padding:12px 40px 20px;border-radius:999px;background:rgba(14,11,8,.72);border:1.5px solid rgba(232,196,104,.55)">${rich(c.topo)}</div></div>` : ''}
+    <div style="position:absolute;left:70px;right:70px;top:1560px;text-align:center">
+      <div class="label-marca" data-a="up" data-t=".2" data-d=".4" style="color:var(--ouro2)">${rich(c.kicker || (c.p.marca + ' · ' + c.p.nome))}</div>
+      <div class="nome" data-a="up" data-t=".35" data-d=".45" style="font-size:${c.tam || 80}px;margin-top:18px;line-height:1">${rich(c.texto || '')}</div>
+    </div>`,
   pontos: (c) => `
     ${c.fundo ? `<img src="${c.fundo}" data-a="zoom" style="position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(14px) brightness(.32)">` : ''}
     <div style="position:absolute;left:90px;right:90px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;gap:44px">
@@ -259,6 +306,7 @@ const K = {
   up: [{opacity:0,transform:'translateY(70px)'},{opacity:1,transform:'none'}],
   down: [{opacity:0,transform:'translateY(-50px)'},{opacity:1,transform:'none'}],
   left: [{opacity:0,transform:'translateX(-80px)'},{opacity:1,transform:'none'}],
+  right: [{opacity:0,transform:'translateX(80px)'},{opacity:1,transform:'none'}],
   pop: [{opacity:0,transform:'scale(.7)'},{opacity:1,transform:'scale(1)'}],
   nada: [{opacity:1},{opacity:1}],
 };
@@ -272,6 +320,7 @@ window.__montar = () => {
     c.querySelectorAll('[data-a]').forEach(el => {
       const a = el.dataset.a;
       if (a === 'zoom') return el.animate([{transform:'scale(1)'},{transform:'scale(1.12)'}], {duration: dur*1000, delay: ini*1000, fill:'both'});
+      if (a === 'zd') return el.animate([{transform:'scale('+el.dataset.de+')'},{transform:'scale('+el.dataset.ate+')'}], {duration: dur*1000, delay: ini*1000, fill:'both'});
       if (a === 'kb') return el.animate([{transform:'scale(1.04) translateY(0)'},{transform:'scale(1.16) translateY(-30px)'}], {duration: dur*1000, delay: ini*1000, fill:'both'});
       el.animate(K[a], {duration: (+el.dataset.d||.4)*1000, delay: (ini + (+el.dataset.t||0))*1000, fill:'both', easing: ease});
     });
