@@ -1,1532 +1,872 @@
 {
-  "_como_usar": "Uma entrada por publicação. De 07/12/2026 a 05/01/2027 são 5 por dia: story 10h (produto), feed ou carrossel 12h, story 15h (interação com sticker), reel 19h30 e story 21h (prova/oferta). status: pronto (arte e legenda prontas), agendado, publicado, reserva (usar se sobrar espaço ou se algo esgotar). Depois de editar: node gerador/calendario.mjs (refaz o calendario.md). Se um perfume esgotar, atualizar catalogo/estoque.json, gerar de novo e trocar as peças dele por outras da reserva.",
+  "_como_usar": "Lote v2 (aprovado pelo dono em 08/12/2026). De 09/12/2026 a 05/01/2027: 1 publicação de feed por dia (post ou carrossel 12h, reel 19h30), sem preço, e 2 stories com preço (10h e 20h). Nada é publicado nem agendado sem o OK do dono. Legendas também em LEGENDAS-V2.md. Depois de editar: node gerador/calendario.mjs (refaz o calendario.md). Se um perfume esgotar, tire os stories dele e avise antes de postar peças com ele.",
   "links": {
     "whatsapp": "https://wa.me/5533998056536",
     "catalogo": "https://legare-essence-projeto-4.vercel.app"
   },
-  "hashtags_base": "#perfumearabe #perfumesarabes #governadorvaladares #gv #valadares #perfumeoriginal #legareessence",
+  "hashtags_base": "#legareessence",
   "publicacoes": [
     {
-      "data": "2026-12-05",
+      "data": "2026-12-09",
       "hora": "19:30",
       "tipo": "reel",
-      "peca": "reels/reel-01-queridinhos.mp4",
-      "capa": "reels/reel-01-queridinhos-capa.jpg",
-      "status": "pronto",
-      "legenda": "Os perfumes que todo mundo está pedindo aqui na Legare 🔥\n\n💛 Her Confession: o queridinho delas\n✨ Atheeri: o que viralizou\n🖤 9PM: o preferido deles\n🦁 Asad: o que chama atenção por onde passa\n\nTodos árabes originais, 100ml, com entrega grátis em Governador Valadares.\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio\n\nQual desses é o seu? Comenta 👇",
-      "hashtags": "#maispedidos #lattafa #afnan #perfumeimportado #presentedenatal",
-      "cta": "WhatsApp + link da bio"
+      "peca": "reels/reel-v2-01-lembram-importados.mp4",
+      "capa": "reels/reel-v2-01-lembram-importados-capa.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Árabes originais que lembram importados caríssimos 👀\nAsad → lembra Sauvage Elixir\n9PM → lembra Ultra Male\nYeah! Man → lembra Y Eau de Parfum\nClub de Nuit Woman → lembra Coco Mademoiselle\n\nQual você levaria? Conta aqui embaixo 👇\nTodos originais e lacrados, com entrega grátis ou retirada em Governador Valadares. Chama no WhatsApp (33) 99805-6536 ou veja o catálogo: https://legare-essence-projeto-4.vercel.app\n\nAs inspirações são referência de estilo olfativo; não são os perfumes das marcas citadas.",
+      "hashtags": "#perfumearabe #perfumesarabes #lattafa #armaf #afnan #asad #governadorvaladares #gv #perfumeoriginal",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo",
+      "observacao": "Trilha Pixabay já no vídeo; dá para trocar por um áudio em alta no app."
     },
     {
-      "data": "2026-12-06",
+      "data": "2026-12-10",
+      "hora": "12:00",
+      "tipo": "feed",
+      "peca": "feed/feed-v2-01-asad.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Asad, da Lattafa. Pimenta, café e tabaco sobre uma base quente de baunilha e âmbar. Presença do começo ao fim do dia, perfeito para a noite e os dias mais frios.\nOriginal e lacrado, pronta entrega em Governador Valadares.\nQuer sentir antes? Chama no WhatsApp (33) 99805-6536 ✨\nCatálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#asad #lattafa #perfumearabe #perfumemasculino #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo"
+    },
+    {
+      "data": "2026-12-11",
       "hora": "12:00",
       "tipo": "carrossel",
-      "peca": "carrosseis/carrossel-03-femininos/",
-      "status": "pronto",
-      "legenda": "Femininos árabes originais que estão saindo muito por aqui 👇\n\nArrasta e escolhe o seu. Tem doce (Yara, Atheeri, Durrat), tem fresco (Mayar, Musamam), tem marcante (Club de Nuit Woman), tem o queridinho Her Confession e o disputado Club de Nuit Maleka.\n\nTodos com 100ml e entrega grátis em Governador Valadares.\n📲 (33) 99805-6536 · catálogo no link da bio",
-      "hashtags": "#perfumefeminino #yara #atheeri #herconfession #clubdenuit",
-      "cta": "WhatsApp + link da bio"
+      "peca": "carrosseis/carrossel-v2-01-original/",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Antes de pagar, confere esses 5 sinais 👇\n1. Lacre de fábrica\n2. Lote e código na caixa\n3. Acabamento de joia\n4. Borrifada fina\n5. Loja que mostra a cara\n\nSalva para conferir na hora da compra e manda para aquela amiga que vive comprando perfume 💛\nNa Legare, todos os perfumes chegam lacrados. Entrega grátis ou retirada em Governador Valadares. WhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#perfumeoriginal #perfumearabe #dicadeperfume #lattafa #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo"
     },
     {
-      "data": "2026-12-05",
+      "data": "2026-12-12",
+      "hora": "19:30",
+      "tipo": "reel",
+      "peca": "reels/reel-v2-02-golpe-dos-arabes.mp4",
+      "capa": "reels/reel-v2-02-golpe-dos-arabes-capa.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Ninguém avisa que perfume árabe vicia 😅 Começa com um Yara… e quando vê, a penteadeira virou coleção.\nMarca aqui quem já caiu nesse golpe 👇\n\nÁrabes originais, lacrados, com entrega grátis ou retirada em Governador Valadares. WhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#perfumearabe #yara #lattafa #mayar #clubdenuit #governadorvaladares #perfumeoriginal",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo",
+      "observacao": "Trilha Pixabay já no vídeo; dá para trocar por um áudio em alta no app."
+    },
+    {
+      "data": "2026-12-13",
+      "hora": "12:00",
+      "tipo": "feed",
+      "peca": "feed/feed-v2-02-natal.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Presente que ela vai lembrar toda vez que borrifar 🎁\nYara: doce, cremoso e floral. Club de Nuit Woman: elegante, de rosa e patchouli.\nOs dois originais, lacrados e prontos para presentear, com entrega grátis em Governador Valadares.\nGaranta o seu antes do Natal: WhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#presentedenatal #yara #clubdenuit #lattafa #armaf #perfumefeminino #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo"
+    },
+    {
+      "data": "2026-12-14",
+      "hora": "19:30",
+      "tipo": "reel",
+      "peca": "reels/reel-v2-03-ranking.mp4",
+      "capa": "reels/reel-v2-03-ranking-capa.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Top 5 mais pedidos da Legare 🏆\n5. Yeah! Man: fresco e versátil\n4. Club de Nuit Woman: elegante, de rosa e patchouli\n3. 9PM: doce e marcante\n2. Yara: doce e cremoso\n1. Asad: âmbar, café e baunilha\n\nQual é o seu número 1? Conta aqui 👇\nTodos originais e lacrados, com entrega grátis ou retirada em Governador Valadares. WhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#perfumearabe #maisvendidos #asad #yara #9pm #clubdenuit #lattafa #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo",
+      "observacao": "Trilha Pixabay já no vídeo; dá para trocar por um áudio em alta no app."
+    },
+    {
+      "data": "2026-12-15",
+      "hora": "12:00",
+      "tipo": "feed",
+      "peca": "feed/feed-v2-03-tharwah.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Tharwah Gold, da Lattafa. Lavanda e flores brancas luminosas sobre um fundo quente de baunilha e âmbar. Sofisticado, com presença marcante: feito para a noite e os eventos.\nOriginal e lacrado, pronta entrega em Governador Valadares.\nQuer conhecer? Chama no WhatsApp (33) 99805-6536 ✨\nCatálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#tharwahgold #lattafa #perfumearabe #perfumefeminino #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo"
+    },
+    {
+      "data": "2026-12-16",
+      "hora": "12:00",
+      "tipo": "carrossel",
+      "peca": "carrosseis/carrossel-v2-02-ocasioes/",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Um perfume pra cada ocasião 👇\nTrabalho: Yeah! Man\nEncontro: 9PM\nFesta: Atheeri\nDia a dia: Mayar\nPresente: Yara\n\nSalva para usar na hora de escolher e conta: qual é a sua ocasião?\nTodos originais e lacrados, com entrega grátis ou retirada em Governador Valadares. WhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#perfumearabe #dicadeperfume #yeahman #9pm #atheeri #mayar #yara #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo"
+    },
+    {
+      "data": "2026-12-17",
+      "hora": "19:30",
+      "tipo": "reel",
+      "peca": "reels/reel-v2-04-pra-ela.mp4",
+      "capa": "reels/reel-v2-04-pra-ela-capa.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Doce, floral ou elegante? Qual é a dela? 💛\nDoce: Yara\nFloral: Mayar\nElegante: Club de Nuit Woman\nQuente e envolvente: Durrat Al Aroos\n\nMarca quem precisa dessa dica antes do Natal 👇\nOriginais, lacrados e prontos para presentear, com entrega grátis ou retirada em Governador Valadares. WhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#presentedenatal #perfumefeminino #yara #mayar #clubdenuitwoman #durratalaroos #perfumearabe #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo",
+      "observacao": "Trilha Pixabay já no vídeo; dá para trocar por um áudio em alta no app."
+    },
+    {
+      "data": "2026-12-18",
+      "hora": "12:00",
+      "tipo": "feed",
+      "peca": "feed/feed-v2-04-musamam.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Musamam White Intense, da Lattafa. Abre cítrico, revela coco e ylang-ylang e termina num rastro limpo de sândalo e benjoim. Cremoso, luminoso e muito elegante, do trabalho ao encontro.\nOriginal e lacrado, pronta entrega em Governador Valadares.\nChama no WhatsApp (33) 99805-6536 ✨\nCatálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#musamam #lattafa #perfumearabe #perfumecompartilhavel #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo"
+    },
+    {
+      "data": "2026-12-19",
+      "hora": "19:30",
+      "tipo": "reel",
+      "peca": "reels/reel-v2-05-presente-sem-errar.mp4",
+      "capa": "reels/reel-v2-05-presente-sem-errar-capa.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Presente que não tem erro 🎁\nPerfume árabe original, lacrado de fábrica e entregue grátis em Governador Valadares.\nVocê escolhe, a gente ajuda a acertar no estilo de quem vai ganhar.\n\nGaranta o seu antes do Natal: WhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#presentedenatal #perfumearabe #yara #lattafa #presente #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo",
+      "observacao": "Trilha Pixabay já no vídeo; dá para trocar por um áudio em alta no app."
+    },
+    {
+      "data": "2026-12-20",
+      "hora": "12:00",
+      "tipo": "feed",
+      "peca": "feed/feed-v2-05-minis.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Presente pequeno, efeito grande ✨\nMiniaturas de 25 ml: cabem na bolsa, no amigo secreto e na lembrancinha de fim de ano. Várias fragrâncias para escolher.\nEntrega grátis ou retirada em Governador Valadares.\nPede a lista pelo WhatsApp (33) 99805-6536 ou veja no catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#amigosecreto #miniperfume #lembrancinha #perfumearabe #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo"
+    },
+    {
+      "data": "2026-12-21",
+      "hora": "12:00",
+      "tipo": "carrossel",
+      "peca": "carrosseis/carrossel-v2-03-fixacao/",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Como fazer o perfume durar o dia todo 👇\n1. Hidrate a pele antes\n2. Borrife nos pontos de pulsação\n3. Não esfregue os pulsos\n4. Um borrifo na roupa\n5. Guarde longe do sol e do calor\n\nSalva para não esquecer e manda para quem reclama que o perfume some 💛\nÁrabes de alta concentração e fixação, originais e lacrados. Entrega grátis ou retirada em Governador Valadares. WhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#dicadeperfume #fixacao #perfumearabe #lattafa #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo"
+    },
+    {
+      "data": "2026-12-22",
+      "hora": "19:30",
+      "tipo": "reel",
+      "peca": "reels/reel-v2-06-pra-ele.mp4",
+      "capa": "reels/reel-v2-06-pra-ele-capa.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Os 4 que mais rendem elogio nele 🔥\nAsad: âmbar, café e baunilha\nAsad Bourbon: baunilha e cacau\n9PM: doce e marcante\nYeah! Man: fresco e versátil\n\nQual deles é a cara dele? Marca aqui 👇\nOriginais e lacrados, com entrega grátis ou retirada em Governador Valadares até o Natal. WhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#perfumemasculino #presentedenatal #asad #asadbourbon #9pm #yeahman #perfumearabe #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo",
+      "observacao": "Trilha Pixabay já no vídeo; dá para trocar por um áudio em alta no app."
+    },
+    {
+      "data": "2026-12-23",
+      "hora": "12:00",
+      "tipo": "feed",
+      "peca": "feed/feed-v2-06-entrega-gv.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Entrega grátis em Governador Valadares 🚚\nEscolhe pelo WhatsApp, a gente separa, embala para presente e leva até você. Prefere buscar? Também pode retirar com a gente.\nTodos originais e lacrados.\nWhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#governadorvaladares #gv #entregagratis #presentedenatal #perfumearabe",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo"
+    },
+    {
+      "data": "2026-12-24",
+      "hora": "19:30",
+      "tipo": "reel",
+      "peca": "reels/reel-v2-07-ainda-da-tempo.mp4",
+      "capa": "reels/reel-v2-07-ainda-da-tempo-capa.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Ficou sem presente de Natal? Ainda dá tempo! 🎄\nChama a gente hoje: o presente sai pronto, original, lacrado e embalado, com entrega ou retirada em Governador Valadares.\n\nWhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#presentedeultimahora #natal #presentedenatal #perfumearabe #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo",
+      "observacao": "Trilha Pixabay já no vídeo; dá para trocar por um áudio em alta no app."
+    },
+    {
+      "data": "2026-12-25",
+      "hora": "12:00",
+      "tipo": "feed",
+      "peca": "feed/feed-v2-07-feliz-natal.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Feliz Natal! 🎄✨\nObrigado a cada cliente que escolheu a Legare para presentear e se presentear neste ano. Que a sua noite tenha mesa cheia, abraço apertado e um cheirinho bom no ar.\nCom carinho, Legare Essence.\n\nWhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#feliznatal #legareessence #perfumearabe #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo"
+    },
+    {
+      "data": "2026-12-26",
+      "hora": "12:00",
+      "tipo": "feed",
+      "peca": "feed/feed-v2-08-atheeri.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Atheeri, da Lattafa. Flor da paixão e orquídea sobre um fundo cremoso de baunilha e madeira âmbar. Suave, feminino e fácil de usar, do dia ao encontro.\nOriginal e lacrado, pronta entrega em Governador Valadares.\nChama no WhatsApp (33) 99805-6536 ✨\nCatálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#atheeri #lattafa #perfumearabe #perfumefeminino #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo"
+    },
+    {
+      "data": "2026-12-27",
+      "hora": "19:30",
+      "tipo": "reel",
+      "peca": "reels/reel-v2-08-parecem-de-nicho.mp4",
+      "capa": "reels/reel-v2-08-parecem-de-nicho-capa.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Árabes que parecem perfume de nicho 👀\nAfeef: pêssego, flores brancas e praliné\nAtheeri: orquídea e baunilha\nTharwah Gold: lavanda e flores brancas\nDurrat Al Aroos: almíscar e açafrão\n\nQual você sentiria primeiro? 👇\nOriginais e lacrados, com entrega grátis ou retirada em Governador Valadares. WhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#perfumedenicho #perfumearabe #afeef #atheeri #tharwahgold #durratalaroos #lattafa #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo",
+      "observacao": "Trilha Pixabay já no vídeo; dá para trocar por um áudio em alta no app. Sem \"lembra\": o catálogo não traz inspiração para esses quatro, então o reel fala só das notas e não precisa do aviso legal."
+    },
+    {
+      "data": "2026-12-28",
+      "hora": "12:00",
+      "tipo": "carrossel",
+      "peca": "carrosseis/carrossel-v2-04-reveillon/",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Qual perfume combina com a sua virada? ✨\nPraia: Yeah! Man\nFesta até de manhã: 9PM\nJantar em família: Tharwah Gold\nVirada a dois: Durrat Al Aroos\nLook de brilho: Club de Nuit Woman\n\nMarca quem vai virar o ano com você 👇\nOriginais e lacrados, com entrega grátis ou retirada em Governador Valadares. WhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#reveillon #anonovo #perfumearabe #9pm #yeahman #tharwahgold #clubdenuitwoman #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo"
+    },
+    {
+      "data": "2026-12-29",
+      "hora": "12:00",
+      "tipo": "feed",
+      "peca": "feed/feed-v2-09-asad-bourbon.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Asad Bourbon, da Lattafa. Baunilha bourbon, cacau e noz-moscada com um toque de pimenta rosa e lavanda. Quente, levemente adocicado e marcante, feito para a noite.\nOriginal e lacrado, pronta entrega em Governador Valadares.\nChama no WhatsApp (33) 99805-6536 ✨\nCatálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#asadbourbon #lattafa #perfumearabe #perfumemasculino #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo"
+    },
+    {
+      "data": "2026-12-30",
+      "hora": "19:30",
+      "tipo": "reel",
+      "peca": "reels/reel-v2-09-brilhar-na-virada.mp4",
+      "capa": "reels/reel-v2-09-brilhar-na-virada-capa.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "4 perfumes pra brilhar na virada ✨\nAtheeri: floral e luminoso\nTharwah Gold: elegante à mesa\n9PM: marcante na festa\nClub de Nuit Woman: sofisticado e romântico\n\nEscolha o seu pra 2027 🥂\nOriginais e lacrados, com entrega grátis ou retirada em Governador Valadares. WhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#reveillon #anonovo #perfumearabe #atheeri #tharwahgold #9pm #clubdenuitwoman #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo",
+      "observacao": "Trilha Pixabay já no vídeo; dá para trocar por um áudio em alta no app."
+    },
+    {
+      "data": "2026-12-31",
+      "hora": "12:00",
+      "tipo": "feed",
+      "peca": "feed/feed-v2-10-feliz-ano-novo.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Feliz 2027! 🥂✨\nQue o ano novo venha com saúde, conquistas e o seu perfume favorito por perto. Obrigado por fazer parte da história da Legare.\n\nWhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#felizanonovo #2027 #legareessence #perfumearabe #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo"
+    },
+    {
+      "data": "2027-01-01",
+      "hora": "12:00",
+      "tipo": "feed",
+      "peca": "feed/feed-v2-11-mayar.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Mayar Natural Intense, da Lattafa. Framboesa e lichia sobre rosas e peônia, com um fundo macio de baunilha e almíscar. Leve e alegre, para começar o ano do jeito certo.\nOriginal e lacrado, pronta entrega em Governador Valadares.\nChama no WhatsApp (33) 99805-6536 ✨\nCatálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#mayar #lattafa #perfumearabe #perfumefeminino #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo"
+    },
+    {
+      "data": "2027-01-02",
+      "hora": "19:30",
+      "tipo": "reel",
+      "peca": "reels/reel-v2-10-mais-pedidos-2026.mp4",
+      "capa": "reels/reel-v2-10-mais-pedidos-2026-capa.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Os mais pedidos de 2026 na Legare 🏆\n5. Yeah! Man\n4. Club de Nuit Woman\n3. 9PM\n2. Yara\n1. Asad\n\nObrigado por 2026 💛 Qual deles vai com você em 2027?\nOriginais e lacrados, com entrega grátis ou retirada em Governador Valadares. WhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#maisvendidos #retrospectiva2026 #perfumearabe #asad #yara #9pm #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo",
+      "observacao": "Trilha Pixabay já no vídeo; dá para trocar por um áudio em alta no app."
+    },
+    {
+      "data": "2027-01-03",
+      "hora": "12:00",
+      "tipo": "feed",
+      "peca": "feed/feed-v2-12-yeah.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Yeah! Man, da Maison Alhambra. Maçã, bergamota e gengibre na saída, madeiras e vetiver no fundo. Fresco, moderno e versátil: vai do trabalho ao fim de semana.\nOriginal e lacrado, pronta entrega em Governador Valadares.\nChama no WhatsApp (33) 99805-6536 ✨\nCatálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#yeahman #maisonalhambra #perfumearabe #perfumemasculino #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo"
+    },
+    {
+      "data": "2027-01-04",
+      "hora": "12:00",
+      "tipo": "carrossel",
+      "peca": "carrosseis/carrossel-v2-05-arabe-x-importado/",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Perfume árabe x importado: vale a pena? 👇\n1. Concentração: muitos são Eau de Parfum\n2. Fixação: bases de âmbar, baunilha e madeiras\n3. Preço justo: você paga pelo perfume, não pela fama da grife\n4. Original de verdade: marca árabe, lacrado, com lote na caixa\n\nSalva para comparar depois 💛\nNa Legare: Lattafa, Armaf, Afnan e Maison Alhambra, todos originais e lacrados. Entrega grátis ou retirada em Governador Valadares. WhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#perfumearabe #perfumeimportado #dicadeperfume #lattafa #armaf #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo"
+    },
+    {
+      "data": "2027-01-05",
+      "hora": "19:30",
+      "tipo": "reel",
+      "peca": "reels/reel-v2-11-perfume-assinatura.mp4",
+      "capa": "reels/reel-v2-11-perfume-assinatura-capa.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Comece 2027 com o seu perfume assinatura ✨\nDoce? Yara\nMarcante? Asad\nLeve? Yeah! Man\nRomântica? Atheeri\n\nConta o seu estilo nos comentários que a gente indica 💬\nOriginais e lacrados, com entrega grátis ou retirada em Governador Valadares. WhatsApp (33) 99805-6536 · catálogo: https://legare-essence-projeto-4.vercel.app",
+      "hashtags": "#perfumeassinatura #2027 #perfumearabe #yara #asad #atheeri #governadorvaladares",
+      "cta": "WhatsApp (33) 99805-6536 e catálogo",
+      "observacao": "Trilha Pixabay já no vídeo; dá para trocar por um áudio em alta no app."
+    },
+    {
+      "data": "2026-12-09",
       "hora": "10:00",
       "tipo": "story",
-      "peca": "stories/story-produto-atheeri.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp. Compartilhar o reel do dia em seguida.",
+      "peca": "stories/story-v2-01-asad.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Asad R$ 249,90 (Pronta entrega). Figurinha de link para o WhatsApp + Enquete \"Já sentiu o Asad? Sim / Quero sentir\".",
+      "hashtags": "",
       "cta": "Link WhatsApp"
     },
     {
-      "data": "2026-12-05",
+      "data": "2026-12-09",
       "hora": "20:00",
       "tipo": "story",
-      "peca": "stories/story-04-como-comprar.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo antes.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-06",
-      "hora": "18:00",
-      "tipo": "story",
-      "peca": "stories/story-01-enquete-arvore.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de enquete no espaço de baixo: \"Her Confession\" x \"Atheeri\". Depois, responder quem votou.",
-      "cta": "Enquete"
-    },
-    {
-      "data": "2026-12-07",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-asad.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-07",
-      "hora": "12:00",
-      "tipo": "carrossel",
-      "peca": "carrosseis/carrossel-08-presente-por-faixa-de-preco/",
-      "status": "pronto",
-      "legenda": "Presente de Natal por faixa de preço 🎁 Do amigo secreto ao presente dos sonhos.\n\n🎀 Até R$ 80: miniaturas de 25ml\n💗 Até R$ 250: Yara, Asad\n🌹 Até R$ 300: Club de Nuit Woman, 9PM\n✨ Até R$ 350: Tharwah Gold\n🐝 Presente dos sonhos: Atheeri\n\nSalva e manda pra quem vai te dar presente 😉\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#presentedenatal #natal2026 #presenteporpreco #amigosecreto",
-      "cta": "Salvar + compartilhar"
-    },
-    {
-      "data": "2026-12-07",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-02-caixinha-parecido.jpg",
-      "status": "pronto",
-      "legenda": "Caixinha de perguntas: \"Qual perfume você ama?\". Responder cada uma em story com o árabe de vibe parecida + link do WhatsApp.",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-07",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-02-lembra-sauvage-elixir.mp4",
-      "capa": "reels/reel-02-lembra-sauvage-elixir-capa.jpg",
-      "status": "pronto",
-      "legenda": "Ama Sauvage Elixir mas não quer pagar preço de grife? 👀\n\nO Asad, da Lattafa, é um dos árabes mais comparados com ele por quem testou os dois: pimenta, tabaco, café e baunilha, com aquela presença forte de perfume árabe. (Não é cópia: é outro perfume, com a mesma vibe.)\n\n🦁 Asad · Lattafa · 100ml original · R$ 249,90\n📍 Entrega grátis em GV\n📲 Chama no WhatsApp (33) 99805-6536\n\nVocê já sentiu o Asad? Conta aqui 👇",
-      "hashtags": "#asad #lattafa #perfumemasculino #sauvage #dupe",
-      "cta": "WhatsApp + comentário"
-    },
-    {
-      "data": "2026-12-07",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-04-como-comprar.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-08",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-atheeri.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-08",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-produto-yara.jpg",
-      "status": "pronto",
-      "legenda": "Yara, da Lattafa: o frasco rosa mais famoso dos perfumes árabes 💗\n\nOrquídea, tangerina e baunilha. Doce, fofo e cheiroso o dia inteiro, do tipo que faz perguntarem \"que cheiro bom é esse?\".\n\n100ml original · R$ 229,90\n📍 Entrega grátis em GV · Pix ou cartão\n📲 (33) 99805-6536",
-      "hashtags": "#yara #lattafa #perfumefeminino #perfumedoce",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-08",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-09-enquete-doce-fresco.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de enquete no espaço de baixo: \"Doce (Yara)\" x \"Fresco (Mayar)\".",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-08",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-08-pov-que-perfume-e-esse.mp4",
-      "capa": "reels/reel-08-pov-que-perfume-e-esse-capa.jpg",
-      "status": "pronto",
-      "legenda": "POV: você passou e alguém perguntou \"que perfume é esse?\" 👀\n\nOs 4 árabes que mais causam essa pergunta:\n✨ Atheeri: doce elegante, que não enjoa\n💛 Her Confession: canela, tuberosa e baunilha\n🦁 Asad: pimenta, tabaco e café\n🖤 9PM: o doce perfeito pra noite\n\nTodos originais, 100ml.\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio\n\nQual desses você quer ouvir perguntarem? 👇",
-      "hashtags": "#pov #queperfumeeesse #atheeri #herconfession #asad #9pm",
-      "cta": "Comentário + WhatsApp"
-    },
-    {
-      "data": "2026-12-08",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-30-entrega-gratis.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-09",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-her-confession.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-09",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-04-identidade.jpg",
-      "status": "pronto",
-      "legenda": "Perfume não é só cheiro: é identidade ✨\n\nÉ o que fica na memória de quem você abraça, no carro, na roupa, no ambiente. Na Legare Essence você encontra perfumes árabes originais pra achar o cheiro que é a sua cara.\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#perfumeeidentidade #perfumearabe #lattafa #armaf",
-      "cta": "WhatsApp + link da bio"
-    },
-    {
-      "data": "2026-12-09",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-01-enquete-arvore.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de enquete: \"Her Confession\" x \"Atheeri\".",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-09",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-03-top5-femininos.mp4",
-      "capa": "reels/reel-03-top5-femininos-capa.jpg",
-      "status": "pronto",
-      "legenda": "Top 5 femininos que mais arrancam elogio ✨\n\n5. Yara: o rosa fofo e doce\n4. Tharwah Gold: luxo dourado\n3. Her Confession: delicado e inesquecível\n2. Atheeri: o queridinho das redes\n1. Club de Nuit Maleka: lichia, íris e praliné, o mais disputado do momento\n\nQual seria o seu nº 1? Comenta aqui 👇\n\n📍 Entrega grátis em GV · 📲 (33) 99805-6536",
-      "hashtags": "#perfumefeminino #top5 #yara #atheeri #maleka #herconfession",
-      "cta": "Comentário + WhatsApp"
-    },
-    {
-      "data": "2026-12-09",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-33-originais.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-10",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-07-miniaturas.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Texto: \"amigo secreto resolvido\".",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-10",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-03-miniaturas.jpg",
-      "status": "pronto",
-      "legenda": "Ainda falta o presente do amigo secreto? 🎀\n\nMiniaturas de 25ml inspiradas nos perfumes famosos por R$ 79,90. Cheirosas, lindas e cabem no bolso (e no orçamento).\n\n📍 Entrega grátis em GV\n📲 (33) 99805-6536",
-      "hashtags": "#amigosecreto #lembrancinhadenatal #miniaturas",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-10",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-14-caixinha-presente.jpg",
-      "status": "pronto",
-      "legenda": "Caixinha de perguntas: \"Pra quem é o presente?\". Responder indicando o perfume + link do WhatsApp.",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-10",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-22-amigo-secreto.mp4",
-      "capa": "reels/reel-22-amigo-secreto-capa.jpg",
-      "status": "pronto",
-      "legenda": "Amigo secreto com limite de R$ 80? Resolvido 🎀\n\nMiniaturas de 25ml inspiradas nos árabes mais desejados, por R$ 79,90. Cabem na bolsa, cabem no limite do amigo secreto e são mais de 40 opções, pra ela e pra ele.\n\nPergunta pela sua no WhatsApp (33) 99805-6536\n📍 Entrega grátis em GV",
-      "hashtags": "#amigosecreto #amigosecreto2026 #miniaturas #lembrancinhadenatal #perfumebarato",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-10",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-31-pagamento.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-11",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-yara.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-11",
-      "hora": "12:00",
-      "tipo": "carrossel",
-      "peca": "carrosseis/carrossel-09-presente-por-perfil/",
-      "status": "pronto",
-      "legenda": "Um presente pra cada pessoa da sua lista 🎄\n\n🤍 Mãe: Afeef\n🌹 Sogra: Club de Nuit Woman\n💛 Namorada: Her Confession\n💗 Irmã ou amiga: Yara\n🌿 Pai: Yeah!\n🍫 Namorado: Asad Bourbon\n🎀 Amigo secreto: miniaturas de 25ml por R$ 79,90\n\nMarca aqui quem precisa dessa lista 👇\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#presentedenatal #natal2026 #presenteparamae #presenteparaele #amigosecreto",
-      "cta": "Salvar + marcar amigos"
-    },
-    {
-      "data": "2026-12-11",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-13-slider-doce.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de slider com emoji 😍 no espaço de baixo. No dia seguinte, story com o resultado e o Yara pra quem ama doce.",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-11",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-07-miniaturas-79.mp4",
-      "capa": "reels/reel-07-miniaturas-79-capa.jpg",
-      "status": "pronto",
-      "legenda": "Cheiro de perfume árabe por R$ 79,90? Sim! 😍\n\nNossas miniaturas de 25ml são o presente perfeito pro amigo secreto, pra lembrancinha de Natal ou pra levar na bolsa. São mais de 40 opções inspiradas nos árabes mais desejados (Khamrah, Fakhar, Club de Nuit, Asad Bourbon…) e nos importados famosos.\n\nPergunta pelo seu favorito:\n📲 (33) 99805-6536\n📍 Entrega grátis em GV",
-      "hashtags": "#amigosecreto #miniaturas #perfumebarato #lembrancinhadenatal #khamrah",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-11",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-32-catalogo.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: catálogo https://legare-essence-projeto-4.vercel.app.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-12",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-asad-bourbon.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-12",
-      "hora": "12:00",
-      "tipo": "carrossel",
-      "peca": "carrosseis/carrossel-04-masculinos/",
-      "status": "pronto",
-      "legenda": "Presente pra ele resolvido 🖤\n\nOs 4 masculinos árabes que eles mais pedem:\n• 9PM (Afnan): doce e noturno, sempre lembrado quando se fala de Ultra Male\n• Asad (Lattafa): forte, a comparação famosa com Sauvage Elixir\n• Asad Bourbon (Lattafa): baunilha bourbon e cacau\n• Yeah! (Maison Alhambra): fresco, perfeito pro calor de GV\n\nTodos com 100ml, originais e com entrega grátis em Governador Valadares.\n📲 (33) 99805-6536",
-      "hashtags": "#perfumemasculino #presenteparaele #9pm #asad #asadbourbon",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-12",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-19-enquete-encontro.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de enquete: \"Doce leve (Atheeri)\" x \"Cremoso (Her Confession)\".",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-12",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-15-primeiro-encontro.mp4",
-      "capa": "reels/reel-15-primeiro-encontro-capa.jpg",
-      "status": "pronto",
-      "legenda": "Perfume pro primeiro encontro: o que deixa saudade quando você vai embora 💌\n\nPra ela: Atheeri (doce leve) ou Her Confession (cremoso e marcante)\nPra ele: Asad Bourbon (baunilha e cacau) ou 9PM (doce e noturno)\n\nDica de ouro: pescoço e pulsos, na pele hidratada. Duas ou três borrifadas bastam.\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#primeiroencontro #date #perfumeparaencontro #atheeri #herconfession #9pm",
-      "cta": "Compartilhar + WhatsApp"
-    },
-    {
-      "data": "2026-12-12",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-06-pedido-saindo.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Quando houver venda de verdade, trocar por foto real do pedido saindo (com autorização do cliente).",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-13",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-9pm.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-13",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-produto-atheeri.jpg",
-      "status": "pronto",
-      "legenda": "Atheeri, da Lattafa: o queridinho que conquistou as redes 🐝✨\n\nFlor da paixão, orquídea e baunilha cremosa. Doce elegante, nada enjoativo, daqueles que fazem perguntarem \"que perfume é esse?\".\n\n100ml original · R$ 449,90\n📍 Entrega grátis em GV · Pix ou cartão\n📲 (33) 99805-6536",
-      "hashtags": "#atheeri #lattafa #perfumefeminino #perfumedoce",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-13",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-08-enquete-masculino.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de enquete: \"Doce (Asad Bourbon)\" x \"Fresco (Yeah!)\".",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-13",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-04-qual-voce-levaria.mp4",
-      "capa": "reels/reel-04-qual-voce-levaria-capa.jpg",
-      "status": "pronto",
-      "legenda": "Qual você levaria? Comenta 1, 2, 3 ou 4 👇\n\n1. 9PM: doce e noturno · R$ 299,90\n2. Asad: forte e marcante · R$ 249,90\n3. Asad Bourbon: baunilha e cacau · R$ 299,90\n4. Yeah!: fresco pro calor · R$ 227,90\n\nTodos originais, 100ml, entrega grátis em GV.\n📲 (33) 99805-6536",
-      "hashtags": "#perfumemasculino #qualvocelevaria #9pm #asad #lattafa",
-      "cta": "Comentário",
-      "observacao": "Responder cada comentário com a descrição do número escolhido e o convite para o WhatsApp."
-    },
-    {
-      "data": "2026-12-13",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-39-a-gente-indica.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-14",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-mayar.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-14",
-      "hora": "12:00",
-      "tipo": "carrossel",
-      "peca": "carrosseis/carrossel-10-perfume-durar-mais/",
-      "status": "pronto",
-      "legenda": "Como fazer o perfume durar mais no calor de GV ☀️ Salva esse post!\n\n📍 Onde passar: pescoço, pulsos (sem esfregar), atrás da orelha e na roupa (cuidado com tecido claro)\n💧 O que ajuda: pele hidratada, aplicar depois do banho, guardar longe do sol e do calor do carro\n🧪 E prefira Eau de Parfum, que é mais concentrado: todos os nossos 100ml são EDP\n\nOs que combinam com o calor: Mayar, Yeah!, Club de Nuit Woman e Atheeri.\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#dicadeperfume #fixacao #perfumeparaocalor #eaudeparfum",
-      "cta": "Salvar + compartilhar"
-    },
-    {
-      "data": "2026-12-14",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-18-enquete-dia-noite.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de enquete: \"De dia\" x \"De noite\".",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-14",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-10-calor-de-gv.mp4",
-      "capa": "reels/reel-10-calor-de-gv-capa.jpg",
-      "status": "pronto",
-      "legenda": "Calor de 40 graus em GV? Perfume pesado não dá: vai de fresco 🌿☀️\n\n🌿 Yeah! (pra ele): maçã, gengibre e sálvia\n🍓 Mayar (pra ela): framboesa, lichia e flores\n🌹 Club de Nuit Woman: cítricos com rosa, clássico de dia\n✨ Atheeri: o doce leve do verão\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio\n\nQual é o seu perfume de verão? 👇",
-      "hashtags": "#perfumefresco #perfumeparaocalor #verao #yeah #mayar #clubdenuit",
-      "cta": "Comentário + WhatsApp"
-    },
-    {
-      "data": "2026-12-14",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-43-retirada.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-15",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-durrat-al-aroos.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-15",
-      "hora": "12:00",
-      "tipo": "carrossel",
-      "peca": "carrosseis/carrossel-05-miniaturas/",
-      "status": "pronto",
-      "legenda": "Todas as miniaturas de 25ml em um só lugar 👇 R$ 79,90 cada.\n\nVersões dos árabes femininos e masculinos e inspiradas nos importados famosos. Arrasta, escolhe e me chama no WhatsApp para confirmar se o seu ainda está disponível.\n\n🎁 Ideal pro amigo secreto\n📍 Entrega grátis em GV\n📲 (33) 99805-6536",
-      "hashtags": "#amigosecreto #miniaturas #perfumearabe #lembrancinha",
-      "cta": "Salvar + WhatsApp"
-    },
-    {
-      "data": "2026-12-15",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-03-contagem-natal.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de contagem regressiva \"Natal\" (25/12) no espaço de baixo + sticker de link do WhatsApp.",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-15",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-16-presente-ate-250.mp4",
-      "capa": "reels/reel-16-presente-ate-250-capa.jpg",
-      "status": "pronto",
-      "legenda": "Presente de Natal até R$ 250, e árabe original de 100ml 🎁\n\n💗 Pra ela que ama doce: Yara\n🍓 Pra ela que ama fresco: Mayar\n🔥 Pra quem ama presença: Durrat Al Aroos\n🌿 Pra ele do dia a dia: Yeah!\n🦁 Pra ele que é marcante: Asad\n\nO preço de cada um está na arte.\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#presentedenatal #natal2026 #presenteate250 #yara #asad #yeah",
-      "cta": "Salvar + WhatsApp"
-    },
-    {
-      "data": "2026-12-15",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-40-presente-ate-250.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-16",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-afeef.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-16",
-      "hora": "12:00",
-      "tipo": "carrossel",
-      "peca": "carrosseis/carrossel-01-guia-presente-natal/",
-      "status": "pronto",
-      "legenda": "Guia de Natal: o perfume certo pra cada pessoa 🎁\n\nSalva pra não esquecer e manda pra quem vai te dar presente 😉\n\n💗 Ela que ama doce → Yara\n🤍 Ela que é chique → Afeef\n✨ Ela que ama luxo → Tharwah Gold\n🖤 Ele que quer ser notado → 9PM\n🌿 Ele que é discreto → Yeah!\n🍫 Ele que ama baunilha → Asad Bourbon\n🎀 Amigo secreto → miniaturas de 25ml por R$ 79,90\n\nEntrega grátis em Governador Valadares.\n📲 (33) 99805-6536",
-      "hashtags": "#presentedenatal #natal2026 #amigosecreto #presenteperfeito",
-      "cta": "Salvar + compartilhar + WhatsApp"
-    },
-    {
-      "data": "2026-12-16",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-15-quiz-ultra-male.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de quiz: 9PM (correta) · Yeah! · Asad. Depois, story: \"o 9PM é o árabe mais lembrado quando o assunto é Ultra Male\".",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-16",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-05-presente-de-natal.mp4",
-      "capa": "reels/reel-05-presente-de-natal-capa.jpg",
-      "status": "pronto",
-      "legenda": "Não sabe o que dar de Natal? Eu escolho pra você 🎄\n\n💗 Pra ela que ama doce: Yara\n🤍 Pra ela que é chique: Afeef\n🖤 Pra ele que gosta de chamar atenção: 9PM\n🌿 Pra ele que é discreto: Yeah!\n🎀 Pro amigo secreto: miniaturas de R$ 79,90\n\nManda pra quem precisa dessa ajuda 😉\n📍 Entrega grátis em GV · 📲 (33) 99805-6536",
-      "hashtags": "#presentedenatal #natal2026 #amigosecreto #governadorvaladares",
-      "cta": "Compartilhar + WhatsApp"
-    },
-    {
-      "data": "2026-12-16",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-42-olha-esse-frasco.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-17",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-club-de-nuit-woman.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-17",
-      "hora": "12:00",
-      "tipo": "carrossel",
-      "peca": "carrosseis/carrossel-02-doce-fresco-marcante/",
-      "status": "pronto",
-      "legenda": "Doce, fresco ou marcante? Descubra o seu time 👇\n\n🍯 Doce: Yara, Atheeri, Durrat Al Aroos\n🌿 Fresco: Mayar, Yeah!, Musamam White Intense\n🔥 Marcante: Asad, 9PM, Club de Nuit Woman\n\nDica: no calor de GV, os doces brilham mais à noite e os frescos seguram o dia.\n\nComenta seu time e eu te indico o perfume certo!\n📲 (33) 99805-6536",
-      "hashtags": "#perfumearabe #perfumedoce #perfumefresco #lattafa",
-      "cta": "Comentário + WhatsApp"
-    },
-    {
-      "data": "2026-12-17",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-10-enquete-yara-atheeri.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de enquete: \"Yara\" x \"Atheeri\".",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-17",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-19-yara-ou-atheeri.mp4",
-      "capa": "reels/reel-19-yara-ou-atheeri-capa.jpg",
-      "status": "pronto",
-      "legenda": "Só pode levar um: Yara ou Atheeri? 👀\n\n💗 Yara: orquídea, frutas tropicais e baunilha. Fofo e cremoso.\n🐝 Atheeri: flor da paixão, orquídea e baunilha. Doce, mas elegante.\n\nComenta YARA ou ATHEERI 👇\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#yara #atheeri #lattafa #perfumefeminino #essououesse",
-      "cta": "Comentário"
-    },
-    {
-      "data": "2026-12-17",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-30-entrega-gratis.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-18",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-yeah.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-18",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-produto-asad-bourbon.jpg",
-      "status": "pronto",
-      "legenda": "Asad Bourbon, da Lattafa: o Asad mais gostoso 🍫\n\nPimenta rosa, lavanda, cacau e baunilha bourbon. Masculino doce e marcante, perfeito pra noite e pras festas de fim de ano.\n\n100ml original · R$ 299,90\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#asadbourbon #lattafa #perfumemasculino #presenteparaele",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-18",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-17-caixinha-duvidas.jpg",
-      "status": "pronto",
-      "legenda": "Caixinha de perguntas: \"Sua dúvida sobre perfume árabe\". Responder 2 ou 3 em stories.",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-18",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-06-lembra-ultra-male.mp4",
-      "capa": "reels/reel-06-lembra-ultra-male-capa.jpg",
-      "status": "pronto",
-      "legenda": "Ama Ultra Male? Então precisa conhecer o 9PM 🖤\n\nO 9PM, da Afnan, é sempre lembrado quando o assunto é Ultra Male: maçã, canela, lavanda e baunilha. Doce na medida certa, perfeito pra noite e pras festas de fim de ano. (Não é cópia: é outro perfume, com a mesma vibe.)\n\n100ml original · R$ 299,90\n📍 Entrega grátis em GV\n📲 (33) 99805-6536",
-      "hashtags": "#9pm #afnan #ultramale #perfumemasculino #dupe",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-18",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-41-presente-dos-sonhos.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-19",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-05-maleka.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Texto opcional: \"o mais disputado\".",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-19",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-produto-club-de-nuit-maleka.jpg",
-      "status": "pronto",
-      "legenda": "Club de Nuit Maleka: o mais disputado do momento 👑\n\nLichia, íris e praliné. Um dos lançamentos árabes mais comentados, e o hit do momento aqui na Legare.\n\nR$ 299,90 · 100ml original\n📍 Entrega grátis em GV\n📲 Garanta o seu: (33) 99805-6536",
-      "hashtags": "#maleka #clubdenuit #armaf #perfumefeminino #lancamento",
-      "cta": "WhatsApp",
-      "observacao": "Se a Maleka já tiver sido vendida, trocar por feed/feed-produto-durrat-al-aroos.jpg (legenda na reserva)."
-    },
-    {
-      "data": "2026-12-19",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-12-enquete-maleka-her-confession.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de enquete: \"Maleka\" x \"Her Confession\". Se a Maleka já tiver sido vendida, usar story-10.",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-19",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-09-elogio-garantido.mp4",
-      "capa": "reels/reel-09-elogio-garantido-capa.jpg",
-      "status": "pronto",
-      "legenda": "Perfumes de elogio garantido: anota esses 4 ✍️\n\n✨ Tharwah Gold: cheiro de festa cara\n👑 Club de Nuit Maleka: o mais disputado do momento\n🍫 Asad Bourbon: pra ele, doce e marcante\n💗 Yara: o rosa fofo que todo mundo ama\n\nÁrabes originais de 100ml.\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#perfumequeelogia #tharwahgold #maleka #asadbourbon #yara",
-      "cta": "Salvar + WhatsApp"
-    },
-    {
-      "data": "2026-12-19",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-04-como-comprar.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-20",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-musamam.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-20",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-01-arabes-originais.jpg",
-      "status": "pronto",
-      "legenda": "Os árabes que GV inteira está usando 🔥\n\nPerfume árabe original, com cheiro de importado de luxo, presença e fixação de quem não passa despercebido. Pra dar de presente no Natal ou pra se dar de presente.\n\n📍 Entrega grátis em Governador Valadares\n💳 Pix, link de cartão ou cartão na entrega\n📲 (33) 99805-6536 · catálogo no link da bio",
-      "hashtags": "#perfumeimportado #presentedenatal #natal2026",
-      "cta": "WhatsApp + link da bio"
-    },
-    {
-      "data": "2026-12-20",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-14-caixinha-presente.jpg",
-      "status": "pronto",
-      "legenda": "Caixinha de perguntas: \"Pra quem é o presente?\". Responder indicando o perfume + link do WhatsApp.",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-20",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-17-presente-ate-300.mp4",
-      "capa": "reels/reel-17-presente-ate-300-capa.jpg",
-      "status": "pronto",
-      "legenda": "Presente até R$ 300 que impressiona 🎄\n\n🌹 Pra ela clássica: Club de Nuit Woman\n🥥 Pra quem ama cremoso: Musamam White Intense\n👑 Pra ela que quer o hit do momento: Club de Nuit Maleka\n🖤 Pra ele da noite: 9PM\n🍫 Pra ele que ama baunilha: Asad Bourbon\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#presentedenatal #natal2026 #presenteparaela #presenteparaele #9pm #maleka",
-      "cta": "Salvar + WhatsApp"
-    },
-    {
-      "data": "2026-12-20",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-40-presente-ate-250.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-21",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-tharwah-gold.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-21",
-      "hora": "12:00",
-      "tipo": "carrossel",
-      "peca": "carrosseis/carrossel-06-guia-por-ocasiao/",
-      "status": "pronto",
-      "legenda": "Um perfume pra cada ocasião: salva pra consultar antes de sair de casa 📌\n\n💼 Trabalho (ele): Yeah!\n💼 Trabalho (ela): Club de Nuit Woman\n💌 Encontro: Her Confession\n🎉 Balada: 9PM\n☀️ Dia quente: Mayar\n🥂 Festa de fim de ano: Tharwah Gold\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#guiadeperfume #perfumeporocasiao #yeah #herconfession #9pm #mayar",
-      "cta": "Salvar + compartilhar"
-    },
-    {
-      "data": "2026-12-21",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-24-caixinha-estilo.jpg",
-      "status": "pronto",
-      "legenda": "Caixinha de perguntas: \"Seu estilo em 3 palavras\". Responder com o perfume indicado + link do WhatsApp.",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-21",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-14-detalhe-do-frasco.mp4",
-      "capa": "reels/reel-14-detalhe-do-frasco-capa.jpg",
-      "status": "pronto",
-      "legenda": "Repara no frasco 😍 Perfume árabe já chega com cara de presente caro.\n\n✨ Tharwah Gold: o dourado que brilha na penteadeira\n🐝 Atheeri: elegância em cada detalhe\n💗 Yara: o rosa mais famoso dos árabes\n🦁 Asad: o leão no frasco\n\nPresente que impressiona antes mesmo de abrir.\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#frascodeperfume #presentedenatal #tharwahgold #atheeri #afeef #asad",
-      "cta": "Compartilhar + WhatsApp"
-    },
-    {
-      "data": "2026-12-21",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-31-pagamento.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-22",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-her-confession.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-22",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-08-entrega-gv.jpg",
-      "status": "pronto",
-      "legenda": "Pediu, chegou 🛵\n\nEscolhe o seu perfume árabe pelo catálogo ou aqui no perfil, chama no WhatsApp e a gente entrega grátis em Governador Valadares. Prefere buscar? Retire com a gente.\n\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#entregagratis #governadorvaladares #perfumearabe #presentedenatal",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-22",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-03-contagem-natal.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de contagem regressiva \"Natal\" (25/12) no espaço de baixo + sticker de link do WhatsApp.",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-22",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-18-presente-dos-sonhos.mp4",
-      "capa": "reels/reel-18-presente-dos-sonhos-capa.jpg",
-      "status": "pronto",
-      "legenda": "Pra quem merece o melhor presente do ano ✨\n\n🤍 Afeef: pêssego, flores brancas e praliné\n🐝 Atheeri: o queridinho que viralizou\n💛 Her Confession: delicado de perto, inesquecível de longe\n✨ Tharwah Gold: luxo dourado\n\nOs mais sofisticados da Legare, originais, 100ml.\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#presentedenatal #presentedeluxo #afeef #atheeri #herconfession #tharwahgold",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-22",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-34-ainda-da-tempo-natal.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Se o dono definir horário-limite de entrega na véspera, escrever por cima (ex.: \"pedidos até 14h\").",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-23",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-atheeri.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-23",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-produto-tharwah-gold.jpg",
-      "status": "pronto",
-      "legenda": "Tharwah Gold: luxo dourado em forma de perfume ✨\n\nFlores brancas, lavanda, baunilha e âmbar. Aquele cheiro de festa e de presente caro, perfeito para a ceia de Natal e para o Ano-Novo.\n\n100ml original · R$ 349,90\n📍 Entrega grátis em GV\n📲 (33) 99805-6536",
-      "hashtags": "#tharwahgold #lattafa #perfumefeminino #presentedenatal",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-23",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-23-quiz-mais-doce.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de quiz: Mayar · Yara (correta) · Atheeri.",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-23",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-21-ainda-da-tempo-natal.mp4",
-      "capa": "reels/reel-21-ainda-da-tempo-natal-capa.jpg",
-      "status": "pronto",
-      "legenda": "Ainda dá tempo de presentear 🎄\n\nEscolhe um (Her Confession, 9PM, Yara, Asad ou qualquer outro do catálogo), chama no WhatsApp e a gente combina a entrega grátis em Valadares. Ou retire com a gente.\n\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#presentedenatal #natal2026 #presentedeultimahora #governadorvaladares",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-23",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-06-pedido-saindo.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Quando houver venda de verdade, trocar por foto real do pedido saindo (com autorização do cliente).",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-24",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-9pm.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-24",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-produto-afeef.jpg",
-      "status": "pronto",
-      "legenda": "Afeef, da Lattafa: o mais sofisticado da loja 🤍\n\nPêssego, flores brancas, sândalo e praliné. Elegância do café da manhã ao jantar, e um presente que fala por você.\n\n100ml original · R$ 459,90\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#afeef #lattafa #perfumedeluxo #presentedenatal",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-24",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-01-enquete-arvore.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de enquete: \"Her Confession\" x \"Atheeri\".",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-24",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-12-perfume-do-seu-estilo.mp4",
-      "capa": "reels/reel-12-perfume-do-seu-estilo-capa.jpg",
-      "status": "pronto",
-      "legenda": "Me diz seu estilo que eu digo seu perfume 💫\n\n💗 Romântica: Yara\n🌹 Clássica: Club de Nuit Woman\n🔥 Poderosa: Her Confession\n🤍 Chique e discreta: Afeef\n\nQual é você? Comenta aqui 👇\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#estilo #perfumefeminino #yara #clubdenuit #herconfession #afeef",
-      "cta": "Comentário + WhatsApp"
-    },
-    {
-      "data": "2026-12-24",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-34-ainda-da-tempo-natal.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Se o dono definir horário-limite de entrega na véspera, escrever por cima (ex.: \"pedidos até 14h\").",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-25",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-yara.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-25",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-05-feliz-natal.jpg",
-      "status": "pronto",
-      "legenda": "Feliz Natal! 🎄\n\nQue sua casa tenha cheiro de amor, de festa e de família. Obrigado por estar com a Legare Essence.\n\nE se ainda falta o seu presente, a gente está por aqui 😉\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#feliznatal #natal2026 #boasfestas",
-      "cta": "Engajamento"
-    },
-    {
-      "data": "2026-12-25",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-02-caixinha-parecido.jpg",
-      "status": "pronto",
-      "legenda": "Caixinha de perguntas: \"Qual perfume você ama?\". Responder cada uma em story com o árabe de vibe parecida + link do WhatsApp.",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-25",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-23-feliz-natal.mp4",
-      "capa": "reels/reel-23-feliz-natal-capa.jpg",
-      "status": "pronto",
-      "legenda": "Feliz Natal! 🎄✨\n\nDa Legare Essence pra você e pra sua família: que a sua casa tenha cheiro de amor e de festa.\n\nE se você ganhou um dinheirinho de Natal, que tal se dar um presente? Her Confession pra ela, Asad pra ele, ou o que combinar com você.\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#feliznatal #natal2026 #boasfestas #presenteparavoce",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-25",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-35-feliz-natal.jpg",
-      "status": "pronto",
-      "legenda": "Sem link. Pode marcar a localização \"Governador Valadares\".",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-26",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-musamam.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-26",
-      "hora": "12:00",
-      "tipo": "carrossel",
-      "peca": "carrosseis/carrossel-11-perfume-da-virada/",
-      "status": "pronto",
-      "legenda": "O perfume da virada 🥂 Branco, dourado ou rosa: qual é o seu 2027?\n\n🤍 Branco, pra paz: Musamam White Intense\n✨ Dourado, pra prosperidade: Tharwah Gold\n🌹 Rosa, pro amor: Club de Nuit Woman\n🖤 Pra ele, festa: 9PM\n🌿 Pra ele, leve: Yeah!\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#reveillon2027 #anonovo #perfumedavirada #musamam #tharwahgold",
-      "cta": "Comentário + WhatsApp"
-    },
-    {
-      "data": "2026-12-26",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-20-contagem-reveillon.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de contagem regressiva \"Virada 2027\" (31/12, 23h59) + sticker de link do WhatsApp.",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-26",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-24-cores-da-virada.mp4",
-      "capa": "reels/reel-24-cores-da-virada-capa.jpg",
-      "status": "pronto",
-      "legenda": "Já escolheu a cor da virada? Agora escolhe o perfume 🥂\n\n🤍 Branco, pra paz: Musamam White Intense\n✨ Dourado, pra prosperidade: Tharwah Gold\n🌹 Rosa, pro amor: Club de Nuit Woman\n🌿 Pra ele, leve e fresco: Yeah!\n\nQual é a sua cor de 2027? Comenta 👇\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#reveillon #reveillon2027 #anonovo #cordavirada #musamam #tharwahgold",
-      "cta": "Comentário + WhatsApp"
-    },
-    {
-      "data": "2026-12-26",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-36-agora-e-sua-vez.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-27",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-durrat-al-aroos.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-27",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-produto-musamam.jpg",
-      "status": "pronto",
-      "legenda": "Musamam White Intense, da Lattafa Pride 🥥\n\nCoco, ylang-ylang, sândalo e almíscar: cheiro de pele limpa, cremoso e sofisticado. Combina com o branco da virada e serve pra ele e pra ela.\n\n100ml original · R$ 299,90\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#musamam #lattafapride #perfumecompartilhavel #reveillon",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-27",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-16-enquete-elemento.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de enquete com 4 opções: Fogo · Terra · Ar · Água. Compartilhar o reel do signo em seguida.",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-27",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-11-perfume-do-signo.mp4",
-      "capa": "reels/reel-11-perfume-do-signo-capa.jpg",
-      "status": "pronto",
-      "legenda": "Qual perfume árabe combina com o seu signo? ✨\n\n🔥 Fogo (Áries, Leão, Sagitário): Durrat Al Aroos, açafrão e baunilha\n🌿 Terra (Touro, Virgem, Capricórnio): Musamam White Intense, cremoso e sofisticado\n🌬️ Ar (Gêmeos, Libra, Aquário): Mayar, leve e frutado\n💧 Água (Câncer, Escorpião, Peixes): Her Confession, intenso e envolvente\n\nComenta seu signo que eu confirmo o seu 👇\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#signos #perfumeesigno #astrologia #durratalaroos #musamam #mayar #herconfession",
-      "cta": "Comentário + compartilhar"
-    },
-    {
-      "data": "2026-12-27",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-37-perfume-da-virada.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-28",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-tharwah-gold.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-28",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-produto-9pm.jpg",
-      "status": "pronto",
-      "legenda": "9PM, da Afnan: doce, noturno e impossível de ignorar 🖤\n\nMaçã, canela, lavanda e baunilha. O perfume da virada pra quem quer ser lembrado na festa.\n\n100ml original · R$ 299,90\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#9pm #afnan #perfumemasculino #reveillon",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-28",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-21-enquete-cor-virada.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de enquete: \"Branco (Musamam)\" x \"Dourado (Tharwah Gold)\".",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-28",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-25-perfume-da-virada.mp4",
-      "capa": "reels/reel-25-perfume-da-virada-capa.jpg",
-      "status": "pronto",
-      "legenda": "Qual vai ser o perfume da sua virada? 🎆\n\nPra ela: Tharwah Gold (dourado e festivo) ou Her Confession (cremoso e intenso)\nPra ele: 9PM (doce e noturno) ou Asad (forte e marcante)\n\nEntra em 2027 sendo lembrado.\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#reveillon #reveillon2027 #perfumedavirada #9pm #tharwahgold #asad",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-28",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-32-catalogo.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: catálogo https://legare-essence-projeto-4.vercel.app.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-29",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-asad-bourbon.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-29",
-      "hora": "12:00",
-      "tipo": "carrossel",
-      "peca": "carrosseis/carrossel-07-layering/",
-      "status": "pronto",
-      "legenda": "Layering: misture dois árabes e crie o seu cheiro 🧪\n\n🥥 Musamam + Yara: pele limpa com baunilha\n🦁 Asad + Asad Bourbon: pimenta e tabaco com cacau\n🍓 Club de Nuit Woman + Mayar: rosa e cítricos com fruta fresca\n\nComo fazer: o mais intenso por baixo, espera secar, o mais leve por cima. Arrasta pra ver o passo a passo.\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#layering #misturadeperfume #dicadeperfume #lattafa",
-      "cta": "Salvar + comentário"
-    },
-    {
-      "data": "2026-12-29",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-11-enquete-asad.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de enquete: \"Asad\" x \"Asad Bourbon\".",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-29",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-31-layering.mp4",
-      "capa": "reels/reel-31-layering-capa.jpg",
-      "status": "pronto",
-      "legenda": "Já misturou dois perfumes? A técnica das camadas (layering) deixa o cheiro só seu 🧪\n\nPra testar:\n🥥 Musamam por baixo + Yara por cima: cremoso e fofo\n🦁 Asad por baixo + Asad Bourbon por cima: pimenta com baunilha\n\nComo fazer: primeiro o mais intenso, espera secar, depois o mais leve.\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio\n\nJá testou alguma combinação? Conta aqui 👇",
-      "hashtags": "#layering #misturadeperfume #musamam #yara #asad #asadbourbon",
-      "cta": "Comentário + salvar"
-    },
-    {
-      "data": "2026-12-29",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-37-perfume-da-virada.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-30",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-club-de-nuit-woman.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-30",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-07-yara-ou-atheeri.jpg",
-      "status": "pronto",
-      "legenda": "Só pode levar um: Yara ou Atheeri? 👀\n\n💗 Yara: fofo e cremoso, com orquídea e baunilha\n🐝 Atheeri: doce elegante, com flor da paixão e baunilha\n\nComenta qual você leva 👇\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#yara #atheeri #lattafa #perfumefeminino #essououesse",
-      "cta": "Comentário"
-    },
-    {
-      "data": "2026-12-30",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-20-contagem-reveillon.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de contagem regressiva \"Virada 2027\" (31/12, 23h59) + sticker de link do WhatsApp.",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-30",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-20-asad-ou-asad-bourbon.mp4",
-      "capa": "reels/reel-20-asad-ou-asad-bourbon-capa.jpg",
-      "status": "pronto",
-      "legenda": "Asad ou Asad Bourbon: qual é o seu? 🦁\n\n1. Asad: pimenta, tabaco e café (o que lembra Sauvage Elixir; não é cópia, é outro perfume com a mesma vibe)\n2. Asad Bourbon: baunilha bourbon, cacau e noz-moscada\n\nComenta 1 ou 2 👇\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#asad #asadbourbon #lattafa #perfumemasculino #presenteparaele",
-      "cta": "Comentário"
-    },
-    {
-      "data": "2026-12-30",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-30-entrega-gratis.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-31",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-asad.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2026-12-31",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-produto-asad.jpg",
-      "status": "pronto",
-      "legenda": "Asad, da Lattafa: o leão 🦁\n\nPimenta preta, tabaco, café e baunilha. Presença forte pra virada: um dos árabes mais comparados ao Sauvage Elixir (não é cópia, é outro perfume com a mesma vibe).\n\n100ml original · R$ 249,90\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#asad #lattafa #perfumemasculino #reveillon2027",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-31",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-21-enquete-cor-virada.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de enquete: \"Branco (Musamam)\" x \"Dourado (Tharwah Gold)\".",
-      "cta": "Interação"
-    },
-    {
-      "data": "2026-12-31",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-26-ainda-da-tempo-virada.mp4",
-      "capa": "reels/reel-26-ainda-da-tempo-virada-capa.jpg",
-      "status": "pronto",
-      "legenda": "Ainda dá tempo de garantir o perfume da virada 🥂\n\n1. Musamam White Intense\n2. Tharwah Gold\n3. 9PM\n4. Yeah!\n\nChama no WhatsApp, paga no Pix ou no cartão, e a gente combina a entrega grátis em Valadares (ou você retira com a gente).\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio\n\nFeliz 2027! ✨",
-      "hashtags": "#reveillon2027 #anonovo #perfumedavirada #governadorvaladares",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2026-12-31",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-37-perfume-da-virada.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2027-01-01",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-afeef.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2027-01-01",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-06-feliz-2027.jpg",
-      "status": "pronto",
-      "legenda": "Feliz 2027! 🥂✨\n\nQue o ano novo chegue com cheiro de conquista, de presença e de coisa boa. Bora começar cheiroso?\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#felizanonovo #2027 #anonovo #perfumenovo",
-      "cta": "Engajamento"
-    },
-    {
-      "data": "2027-01-01",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-22-caixinha-2027.jpg",
-      "status": "pronto",
-      "legenda": "Caixinha de perguntas: \"O que você quer sentir em 2027?\". Responder com o perfume indicado.",
-      "cta": "Interação"
-    },
-    {
-      "data": "2027-01-01",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-27-ano-novo-perfume-novo.mp4",
-      "capa": "reels/reel-27-ano-novo-perfume-novo-capa.jpg",
-      "status": "pronto",
-      "legenda": "Ano novo, perfume novo ✨ Começa 2027 com cheiro de conquista.\n\n🤍 Pra começar com classe: Afeef\n🐝 Pra ser a mais comentada: Atheeri\n🦁 Pra ele chegar chegando: Asad\n🌿 Pro dia a dia no calor: Yeah!\n\nFeliz 2027! 🥂\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#anonovo #2027 #perfumenovo #afeef #atheeri #asad #yeah",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2027-01-01",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-38-feliz-2027.jpg",
-      "status": "pronto",
-      "legenda": "Sem link. Pode marcar a localização \"Governador Valadares\".",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2027-01-02",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-club-de-nuit-maleka.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2027-01-02",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-produto-mayar.jpg",
-      "status": "pronto",
-      "legenda": "Mayar Natural Intense, da Lattafa 🍓\n\nFramboesa, lichia, peônia e baunilha. Fruta fresca com flor: leve, viciante e perfeito pro calor de GV.\n\n100ml original · R$ 229,90\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#mayar #lattafa #perfumefeminino #perfumefresco",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2027-01-02",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-09-enquete-doce-fresco.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de enquete no espaço de baixo: \"Doce (Yara)\" x \"Fresco (Mayar)\".",
-      "cta": "Interação"
-    },
-    {
-      "data": "2027-01-02",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-28-agora-e-sua-vez.mp4",
-      "capa": "reels/reel-28-agora-e-sua-vez-capa.jpg",
-      "status": "pronto",
-      "legenda": "Deu presente pra todo mundo. E pra você? 🎁\n\nAgora é a sua vez:\n1. Atheeri\n2. Her Confession\n3. 9PM\n4. Asad Bourbon\n\nComenta 1, 2, 3 ou 4 👇\n\nÁrabe original, 100ml.\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#sepresenteie #autocuidado #perfumearabe #atheeri #9pm #asadbourbon",
-      "cta": "Comentário + WhatsApp"
-    },
-    {
-      "data": "2027-01-02",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-36-agora-e-sua-vez.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2027-01-03",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-mayar.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2027-01-03",
-      "hora": "12:00",
-      "tipo": "carrossel",
-      "peca": "carrosseis/carrossel-12-dia-ou-noite/",
-      "status": "pronto",
-      "legenda": "Perfume de dia ou de noite? Arrasta e veja quando usar cada um ☀️🌙\n\n☀️ De dia (frescos e limpos): Yeah!, Mayar, Club de Nuit Woman, Atheeri, Musamam, Afeef\n🌙 De noite (doces e marcantes): 9PM, Asad, Asad Bourbon, Her Confession, Tharwah Gold, Durrat Al Aroos\n\nNo calor de GV, os doces brilham mais à noite e os frescos seguram o dia.\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#guiadeperfume #perfumedia #perfumenoite #perfumearabe",
-      "cta": "Salvar"
-    },
-    {
-      "data": "2027-01-03",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-18-enquete-dia-noite.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de enquete: \"De dia\" x \"De noite\".",
-      "cta": "Interação"
-    },
-    {
-      "data": "2027-01-03",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-13-ranking-mais-doces.mp4",
-      "capa": "reels/reel-13-ranking-mais-doces-capa.jpg",
-      "status": "pronto",
-      "legenda": "Ranking dos mais doces da Legare, do mais leve ao mais docinho 🍯\n\n5. Mayar: frutado e levinho\n4. Atheeri: doce elegante\n3. Durrat Al Aroos: baunilha com açafrão\n2. Asad Bourbon: baunilha e cacau\n1. Yara: o mais docinho de todos\n\nQual é o seu nível de doce? Comenta de 1 a 5 👇\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#perfumedoce #ranking #yara #asadbourbon #atheeri #gourmand",
-      "cta": "Comentário"
-    },
-    {
-      "data": "2027-01-03",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-33-originais.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2027-01-04",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-produto-yeah.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Compartilhar o reel do dia logo depois.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2027-01-04",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-produto-yeah.jpg",
-      "status": "pronto",
-      "legenda": "Yeah!, da Maison Alhambra: fresco de verdade 🌿\n\nMaçã, gengibre, sálvia e cedro. Pro trabalho, pro dia a dia e pro calor de Valadares.\n\n100ml original · R$ 227,90\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#yeah #maisonalhambra #perfumemasculino #perfumefresco",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2027-01-04",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-24-caixinha-estilo.jpg",
-      "status": "pronto",
-      "legenda": "Caixinha de perguntas: \"Seu estilo em 3 palavras\". Responder com o perfume indicado + link do WhatsApp.",
-      "cta": "Interação"
-    },
-    {
-      "data": "2027-01-04",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-29-perfume-pro-trabalho.mp4",
-      "capa": "reels/reel-29-perfume-pro-trabalho-capa.jpg",
-      "status": "pronto",
-      "legenda": "Voltou ao trabalho? Perfume cheiroso sem incomodar ninguém 💼\n\n🌿 Ele: Yeah!, limpo e fresco\n🤍 Ela: Afeef, elegante do café da manhã ao jantar\n🌹 Ela: Club de Nuit Woman, clássico de dia\n🥥 Pra todos: Musamam White Intense, cheiro de pele limpa\n\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#perfumeparatrabalhar #perfumedeescritorio #yeah #afeef #musamam",
-      "cta": "Salvar + WhatsApp"
-    },
-    {
-      "data": "2027-01-04",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-31-pagamento.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2027-01-05",
-      "hora": "10:00",
-      "tipo": "story",
-      "peca": "stories/story-07-miniaturas.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536. Texto: \"amigo secreto resolvido\".",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "data": "2027-01-05",
-      "hora": "12:00",
-      "tipo": "feed",
-      "peca": "feed/feed-produto-club-de-nuit-woman.jpg",
-      "status": "pronto",
-      "legenda": "Club de Nuit Woman, da Armaf: o clássico árabe que nunca sai de moda 🌹\n\nCítricos, rosa, patchouli e baunilha. Marcante e elegante, de dia ou de noite.\n\n100ml original · R$ 299,90\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#clubdenuit #armaf #perfumefeminino #perfumeclassico",
-      "cta": "WhatsApp"
-    },
-    {
-      "data": "2027-01-05",
-      "hora": "15:00",
-      "tipo": "story",
-      "peca": "stories/story-13-slider-doce.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de slider com emoji 😍 no espaço de baixo. No dia seguinte, story com o resultado e o Yara pra quem ama doce.",
-      "cta": "Interação"
-    },
-    {
-      "data": "2027-01-05",
-      "hora": "19:30",
-      "tipo": "reel",
-      "peca": "reels/reel-30-perfume-que-dura-no-calor.mp4",
-      "capa": "reels/reel-30-perfume-que-dura-no-calor-capa.jpg",
-      "status": "pronto",
-      "legenda": "Seu perfume some em 1 hora no calor de GV? Faz assim 👇\n\n1. Passe na pele hidratada\n2. Pescoço, pulsos e atrás da orelha\n3. Não esfregue os pulsos\n4. Prefira Eau de Parfum, que é mais concentrado (todos os nossos 100ml são EDP)\n\nPro calor: Mayar pra ela, Yeah! pra ele.\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#dicadeperfume #fixacao #perfumeparaocalor #mayar #yeah #eaudeparfum",
-      "cta": "Salvar + compartilhar"
-    },
-    {
-      "data": "2027-01-05",
-      "hora": "21:00",
-      "tipo": "story",
-      "peca": "stories/story-04-como-comprar.jpg",
-      "status": "pronto",
-      "legenda": "Sticker de link: WhatsApp https://wa.me/5533998056536.",
-      "cta": "Link WhatsApp"
-    },
-    {
-      "tipo": "feed",
-      "peca": "feed/feed-produto-durrat-al-aroos.jpg",
-      "status": "reserva",
-      "legenda": "Durrat Al Aroos, da Al Wataniah 🔥\n\nAlmíscar branco, baunilha, cardamomo e açafrão. Doce quente, com presença, perfeito pras noites de festa.\n\n100ml original · R$ 229,90\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#durratalaroos #alwataniah #perfumefeminino #perfumedoce",
-      "cta": "WhatsApp"
-    },
-    {
-      "tipo": "feed",
-      "peca": "feed/feed-produto-her-confession.jpg",
-      "status": "reserva",
-      "legenda": "Her Confession, da Lattafa: delicado de perto, inesquecível de longe 💛\n\nCanela, tuberosa, jasmim e baunilha. Cremoso, envolvente e perfeito pra noite.\n\n100ml original · R$ 359,90\n📍 Entrega grátis em Governador Valadares (ou retire com a gente)\n💳 Pix, link de cartão ou cartão na entrega\n📲 Chama no WhatsApp (33) 99805-6536 ou toca no link da bio",
-      "hashtags": "#herconfession #lattafa #perfumefeminino",
-      "cta": "WhatsApp"
-    },
-    {
-      "tipo": "carrossel",
-      "peca": "carrosseis/carrossel-03-femininos/",
-      "status": "reserva",
-      "legenda": "Carrossel com os 10 femininos (já publicado em 06/12). Usar de novo só se sobrar espaço depois de 05/01.",
+      "peca": "stories/story-v2-02-maleka.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Club de Nuit Maleka R$ 299,90 (Última unidade). Figurinha de link para o WhatsApp + Contagem \"Reserva do Maleka\".",
       "hashtags": "",
-      "cta": "WhatsApp"
+      "cta": "Link WhatsApp"
     },
     {
-      "tipo": "reel",
-      "peca": "reels/reel-01-queridinhos.mp4",
-      "status": "reserva",
-      "legenda": "Reel publicado em 05/12. Repostar só depois de 05/01.",
+      "data": "2026-12-10",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-03-yara.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Yara R$ 229,90 (Presente de Natal). Figurinha de link para o WhatsApp + Caixa \"Pra quem é o presente?\".",
       "hashtags": "",
-      "cta": "WhatsApp"
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-10",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-04-9pm.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "9PM R$ 299,90 (Pronta entrega). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-11",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-05-cdnw.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Club de Nuit Woman R$ 299,90 (Presente de Natal). Figurinha de link para o WhatsApp + Enquete \"Pra você ou pra presente?\".",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-11",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-06-yeah.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Yeah! Man R$ 227,90 (Pronta entrega). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-12",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-07-bourbon.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Asad Bourbon R$ 299,90 (Pronta entrega). Figurinha de link para o WhatsApp + Enquete \"Asad ou Asad Bourbon?\".",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-12",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-08-mayar.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Mayar R$ 229,90 (Presente de Natal). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-13",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-09-tharwah.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Tharwah Gold R$ 349,90 (Pronta entrega). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-13",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-10-durrat.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Durrat Al Aroos R$ 229,90 (Presente de Natal). Figurinha de link para o WhatsApp + Caixa \"Doce ou floral?\".",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-14",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-11-asad.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Asad R$ 249,90 (Mais pedido). Figurinha de link para o WhatsApp + Link para o reel do ranking.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-14",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-12-atheeri.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Atheeri R$ 449,90 (Pronta entrega). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-15",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-13-musamam.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Musamam R$ 299,90 (Pronta entrega). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-15",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-14-yara.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Yara R$ 229,90 (Mais pedido). Figurinha de link para o WhatsApp + Enquete \"Já tem o seu Yara?\".",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-16",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-15-afeef.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Afeef R$ 459,90 (Pronta entrega). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-16",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-16-mini.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Miniaturas 25 ml R$ 79,90 cada (Amigo secreto). Figurinha de link para o WhatsApp + Caixa \"Qual mini você quer?\".",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-17",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-17-mayar.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Mayar R$ 229,90 (Presente de Natal). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-17",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-18-maleka.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Club de Nuit Maleka R$ 299,90 (Última unidade). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-18",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-19-musamam.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Musamam R$ 299,90 (Pronta entrega). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-18",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-20-9pm.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "9PM R$ 299,90 (Presente de Natal). Figurinha de link para o WhatsApp + Enquete \"Pra ele: 9PM ou Asad?\".",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-19",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-21-yara.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Yara R$ 229,90 (Presente de Natal). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-19",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-22-asad.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Asad R$ 249,90 (Entrega grátis em GV). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-20",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-23-mini.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Miniaturas 25 ml R$ 79,90 cada (Presente de Natal). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-20",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-24-cdnw.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Club de Nuit Woman R$ 299,90 (Presente de Natal). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-21",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-25-tharwah.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Tharwah Gold R$ 349,90 (Pronta entrega). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-21",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-26-yeah.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Yeah! Man R$ 227,90 (Presente de Natal). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-22",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-27-bourbon.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Asad Bourbon R$ 299,90 (Presente de Natal). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-22",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-28-durrat.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Durrat Al Aroos R$ 229,90 (Pronta entrega). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-23",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-29-atheeri.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Atheeri R$ 449,90 (Entrega grátis em GV). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-23",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-30-yara.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Yara R$ 229,90 (Entrega grátis em GV). Figurinha de link para o WhatsApp + Contagem \"Natal\".",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-24",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-31-asad.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Asad R$ 249,90 (Presente pronto hoje). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-24",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-32-mayar.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Mayar R$ 229,90 (Presente pronto hoje). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-25",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-33-afeef.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Afeef R$ 459,90 (Feliz Natal). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-25",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-34-tharwah.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Tharwah Gold R$ 349,90 (Feliz Natal). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-26",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-35-atheeri.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Atheeri R$ 449,90 (Para o Réveillon). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-26",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-36-9pm.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "9PM R$ 299,90 (Para o Réveillon). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-27",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-37-musamam.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Musamam R$ 299,90 (Pronta entrega). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-27",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-38-cdnw.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Club de Nuit Woman R$ 299,90 (Para o Réveillon). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-28",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-39-yeah.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Yeah! Man R$ 227,90 (Para o Réveillon). Figurinha de link para o WhatsApp + Enquete \"Virada na praia ou na festa?\".",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-28",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-40-durrat.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Durrat Al Aroos R$ 229,90 (Para o Réveillon). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-29",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-41-bourbon.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Asad Bourbon R$ 299,90 (Pronta entrega). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-29",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-42-tharwah.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Tharwah Gold R$ 349,90 (Para o Réveillon). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-30",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-43-asad.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Asad R$ 249,90 (Para o Réveillon). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-30",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-44-afeef.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Afeef R$ 459,90 (Pronta entrega). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-31",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-45-atheeri.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Atheeri R$ 449,90 (Para o Réveillon). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2026-12-31",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-46-yara.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Yara R$ 229,90 (Pronta entrega). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2027-01-01",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-47-mayar.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Mayar R$ 229,90 (Feliz 2027). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2027-01-01",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-48-9pm.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "9PM R$ 299,90 (Feliz 2027). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2027-01-02",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-49-cdnw.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Club de Nuit Woman R$ 299,90 (Mais pedido). Figurinha de link para o WhatsApp + Link para o reel de 2026.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2027-01-02",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-50-yeah.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Yeah! Man R$ 227,90 (Mais pedido). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2027-01-03",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-51-musamam.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Musamam R$ 299,90 (Pronta entrega). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2027-01-03",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-52-mini.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Miniaturas 25 ml R$ 79,90 cada (Pronta entrega). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2027-01-04",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-53-durrat.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Durrat Al Aroos R$ 229,90 (Perfume assinatura). Figurinha de link para o WhatsApp + Caixa \"Qual é o seu estilo?\".",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2027-01-04",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-54-bourbon.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Asad Bourbon R$ 299,90 (Pronta entrega). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2027-01-05",
+      "hora": "10:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-55-asad.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Asad R$ 249,90 (Perfume assinatura). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
+    },
+    {
+      "data": "2027-01-05",
+      "hora": "20:00",
+      "tipo": "story",
+      "peca": "stories/story-v2-56-atheeri.jpg",
+      "status": "pronto (aguarda OK do dono)",
+      "legenda": "Atheeri R$ 449,90 (Perfume assinatura). Figurinha de link para o WhatsApp.",
+      "hashtags": "",
+      "cta": "Link WhatsApp"
     }
   ]
 }

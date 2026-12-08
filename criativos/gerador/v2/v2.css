@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600;700;800&display=block');
+
+:root {
+  --creme: #f4ecdf;
+  --creme2: #e9dcc6;
+  --ouro: #a8822f;
+  --ouro1: #d4af37;
+  --ouro2: #e8c468;
+  --marrom: #2e241b;
+  --preto: #121010;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: var(--w); height: var(--h); overflow: hidden; background: var(--creme); }
+body { font-family: 'Montserrat', sans-serif; color: var(--marrom); -webkit-font-smoothing: antialiased; }
+.serif { font-family: 'Cormorant Garamond', serif; }
+.abs { position: absolute; }
+.cheia { position: absolute; inset: 0; }
+.foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.creme-bg {
+  background:
+    radial-gradient(ellipse at 50% 0%, #fbf7f0 0%, rgba(251,247,240,0) 60%),
+    radial-gradient(ellipse at 100% 100%, #e6d6bb 0%, rgba(230,214,187,0) 55%),
+    var(--creme);
+}
+.logo { width: 150px; height: 150px; border-radius: 50%; box-shadow: 0 6px 24px rgba(0,0,0,.18); }
+.ouro-txt { color: var(--ouro); }
+.kicker { font-size: 24px; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: var(--ouro); }
+.fio { width: 120px; height: 2px; background: linear-gradient(90deg, transparent, var(--ouro1), transparent); }
+
+/* ---------- reels: texto nativo do app ---------- */
+.cena { position: absolute; inset: 0; overflow: hidden; opacity: 0; }
+.cena .foto { transform-origin: 50% 50%; will-change: transform; }
+.cena .veu { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 62%, rgba(0,0,0,.45) 100%); }
+.txt { position: absolute; left: 70px; right: 70px; text-align: center; opacity: 0; }
+.txt.topo { top: 250px; }
+.txt.meio { top: 50%; transform: translateY(-50%); }
+.txt.base { bottom: 330px; }
+.caixa span {
+  display: inline; font-weight: 700; font-size: 58px; line-height: 1.42;
+  background: var(--creme); color: var(--marrom); padding: 6px 22px; border-radius: 14px;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.caixa.escura span { background: rgba(18,16,16,.86); color: #fff3dc; }
+.caixa b { color: var(--ouro); font-weight: 800; }
+.caixa.escura b { color: var(--ouro2); }
+.nome { color: #fff; text-shadow: 0 4px 24px rgba(0,0,0,.6); }
+.nome .n { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 92px; line-height: .95; }
+.nome .m { font-size: 26px; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: var(--ouro2); margin-top: 10px; }
+.nome .l { display: inline-block; margin-top: 26px; font-size: 40px; font-weight: 600; background: rgba(244,236,223,.95); color: var(--marrom); padding: 12px 26px; border-radius: 14px; text-shadow: none; }
+.nome .l b { color: var(--ouro); }
+.num { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 150px; color: var(--ouro2); line-height: 1; text-shadow: 0 4px 20px rgba(0,0,0,.5); }
+
+/* cena de marca (fim do reel) */
+.marca { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 34px; text-align: center; padding: 0 90px; }
+.marca .logo { width: 260px; height: 260px; }
+.marca h2 { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 82px; line-height: 1.05; color: var(--marrom); }
+.marca p { font-size: 34px; font-weight: 500; line-height: 1.5; color: var(--marrom); }
+.marca .zap { font-size: 40px; font-weight: 700; color: var(--marrom); background: #fff8ec; border: 2px solid var(--ouro1); padding: 18px 34px; border-radius: 60px; }
+
+/* ---------- feed editorial ---------- */
+.ed-topo { position: absolute; left: 0; right: 0; top: 70px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.ed-topo .logo { width: 96px; height: 96px; box-shadow: none; }
+.ed-topo h1 { font-family: 'Cormorant Garamond', serif; font-weight: 600; color: var(--marrom); line-height: .92; }
+.ed-topo .sub { font-size: 25px; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: var(--ouro); }
+.atributos { position: absolute; left: 60px; right: 60px; bottom: 54px; display: flex; justify-content: center; gap: 0; }
+.atributos div { flex: 1; text-align: center; padding: 18px 10px; color: var(--marrom); background: rgba(244,236,223,.9); font-size: 21px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; line-height: 1.35; }
+.atributos div:first-child { border-radius: 18px 0 0 18px; }
+.atributos div:last-child { border-radius: 0 18px 18px 0; }
+.atributos div + div { border-left: 1.5px solid var(--ouro1); }
+.atributos svg { display: block; margin: 0 auto 8px; width: 38px; height: 38px; stroke: var(--ouro); fill: none; stroke-width: 1.6; }
+
+/* ---------- carrossel ---------- */
+.painel { position: absolute; left: 0; right: 0; bottom: 0; padding: 56px 80px 70px; background: var(--creme); }
+.painel::before { content: ''; position: absolute; left: 0; right: 0; top: -120px; height: 120px; background: linear-gradient(180deg, rgba(244,236,223,0), var(--creme)); }
+.painel .n { font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 600; font-style: italic; color: var(--ouro); }
+.painel h3 { font-family: 'Cormorant Garamond', serif; font-size: 76px; font-weight: 700; line-height: 1; margin: 6px 0 22px; }
+.painel p { font-size: 31px; line-height: 1.5; font-weight: 500; }
+.painel p b { color: var(--ouro); }
+.seta { position: absolute; right: 60px; top: 60px; font-size: 22px; font-weight: 700; letter-spacing: .2em; color: #fff; background: rgba(18,16,16,.55); padding: 12px 20px; border-radius: 40px; }
+.assin { position: absolute; left: 60px; top: 56px; display: flex; align-items: center; gap: 14px; font-size: 22px; font-weight: 700; letter-spacing: .14em; color: #fff; text-shadow: 0 2px 10px rgba(0,0,0,.6); }
+.assin img { width: 64px; height: 64px; border-radius: 50%; }
+
+/* ---------- story com preço ---------- */
+.st { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 190px 80px 0; }
+.st .logo { width: 110px; height: 110px; box-shadow: none; }
+.st .cartao { margin-top: 34px; width: 860px; height: 900px; border-radius: 34px; overflow: hidden; position: relative; box-shadow: 0 20px 50px rgba(46,36,27,.25); border: 3px solid var(--ouro1); }
+.st .selo { position: absolute; top: 26px; left: 26px; background: var(--creme); color: var(--marrom); font-size: 24px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; padding: 12px 22px; border-radius: 40px; }
+.st h2 { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 92px; line-height: 1; margin-top: 36px; }
+.st .marca-p { font-size: 24px; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: var(--ouro); margin-top: 10px; }
+.st .preco { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 120px; line-height: 1; margin-top: 22px; color: var(--marrom); }
+.st .preco small { font-size: 56px; vertical-align: 38px; margin-right: 6px; }
+.st .cond { font-size: 26px; font-weight: 600; margin-top: 8px; color: var(--ouro); letter-spacing: .04em; }
+.st .zap { margin-top: 30px; font-size: 34px; font-weight: 700; background: var(--marrom); color: #fff3dc; padding: 22px 40px; border-radius: 60px; }
+.st .gv { margin-top: 16px; font-size: 24px; font-weight: 500; }
